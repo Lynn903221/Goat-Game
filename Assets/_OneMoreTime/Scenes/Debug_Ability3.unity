@@ -303,83 +303,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1001 &54844724
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 2132901921}
-    m_Modifications:
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5994949147239587448, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_Name
-      value: Independent shutter copy
-      objectReference: {fileID: 0}
-    - target: {fileID: 5994949147239587448, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
---- !u!114 &54844725 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3953000021287269614, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-  m_PrefabInstance: {fileID: 54844724}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e0b4f23aa9b1a4ad3b641e17771d1e4b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: OneMoreTime.Runtime::OneMoreTime.EchoSurface
---- !u!4 &54844726 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
-  m_PrefabInstance: {fileID: 54844724}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &204727077
 GameObject:
   m_ObjectHideFlags: 0
@@ -4536,7 +4459,7 @@ MonoBehaviour:
   externalCamera: 0
   externalHud: 1
   hudFooter: Push crates or stand on the plate while recording. Hold Q for 0.25 seconds to record again.
-  pauseTitle: Record & Replay+ practice
+  pauseTitle: "\u9032\u968E\u56DE\u653E practice"
   participants: []
   spawn: {x: 3, y: 0}
   bounds:
@@ -4574,7 +4497,7 @@ Transform:
   - {fileID: 1163279412}
   - {fileID: 1448240657}
   - {fileID: 1704998695}
-  - {fileID: 54844726}
+  - {fileID: 2139772683}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2132901922
@@ -4589,6 +4512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a17c22cdb10549b6998b83cd66a9943, type: 3}
   m_Name: 
   m_EditorClassIdentifier: OneMoreTime.Runtime::OneMoreTime.AbilityLab
+  photoflash: {fileID: 0}
   tier: 3
   replay: {fileID: 2132901920}
   shutter: {fileID: 2132901923}
@@ -4606,9 +4530,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: OneMoreTime.Runtime::OneMoreTime.ShutterAbility
   room: {fileID: 2132901924}
+  standalonePlayer: {fileID: 0}
   unlockedOnEntry: 1
   pickup: {fileID: 0}
-  echo: {fileID: 54844725}
+  echo: {fileID: 2139772682}
 --- !u!114 &2132901924
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4650,6 +4575,83 @@ MonoBehaviour:
   deathY: -5
   nextRoomScene: 
   AutoTick: 0
+--- !u!1001 &2139772681
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2132901921}
+    m_Modifications:
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5994949147239587448, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_Name
+      value: Independent shutter copy
+      objectReference: {fileID: 0}
+    - target: {fileID: 5994949147239587448, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+--- !u!114 &2139772682 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3953000021287269614, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+  m_PrefabInstance: {fileID: 2139772681}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0b4f23aa9b1a4ad3b641e17771d1e4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: OneMoreTime.Runtime::OneMoreTime.EchoSurface
+--- !u!4 &2139772683 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3142342210559400378, guid: 6d28e3093494d4c1ba2a98f4c363b3d0, type: 3}
+  m_PrefabInstance: {fileID: 2139772681}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -237,6 +237,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
  public override void Tick(float dt){}
  void Say(string text){Notice=text;noticeTime=4;}
  void CompleteTransition(){
+  if(chapterFinale&&MainGameProgress.IsMainJourney){GameStructure.StartArea(3);return;}
   CurrentPhase=Phase.Complete;Fade=1;
   if(!chapterFinale&&!string.IsNullOrEmpty(nextRoomScene)&&Application.CanStreamedLevelBeLoaded(nextRoomScene))SceneManager.LoadScene(GameStructure.Next(nextRoomScene));
  }
@@ -266,13 +267,13 @@ public sealed class ChapterOneRoom : RewindParticipant {
   if(CurrentPhase==Phase.Playing&&!replay.Paused&&ReplayAvailable)replay.DrawHUD();
   room.shutter?.DrawOverlay();GameUI.Begin(room.font);
   if(!string.IsNullOrEmpty(Notice))GameUI.ControlText(new Rect(60,440,840,35),Notice,20,GameUI.Cream,TextAnchor.MiddleCenter);
-  else if(CurrentPhase==Phase.Entering||CurrentPhase==Phase.Playing&&phaseTime<3)GameUI.Text(new Rect(50,400,860,40),"Room "+roomNumber+" · "+roomTitle,24,GameUI.Cream,TextAnchor.MiddleCenter);
+  else if(CurrentPhase==Phase.Entering||CurrentPhase==Phase.Playing&&phaseTime<3)GameUI.Text(new Rect(50,400,860,40),GameStructure.CurrentLabel+" · "+roomTitle,24,GameUI.Cream,TextAnchor.MiddleCenter);
   if(Fade>0){GUI.matrix=Matrix4x4.identity;GameUI.Panel(new Rect(0,0,Screen.width,Screen.height),new Color(0,0,0,Fade));}
   // Pause remains usable even when the entry/exit fade is fully black.
   if(replay.Paused){replay.DrawHUD();return;}
   if(CurrentPhase==Phase.Complete){
-   GameUI.Begin(room.font);GameUI.Text(new Rect(150,180,660,50),chapterFinale?"Chapter 1 complete":"Room "+roomNumber+" complete",32,GameUI.Cream,TextAnchor.MiddleCenter);
-   GameUI.Text(new Rect(150,235,660,50),chapterFinale?"Beyond the waterfall, Chapter 2 awaits.":"The next room is still being developed.",22,GameUI.Muted,TextAnchor.MiddleCenter);
+   GameUI.Begin(room.font);GameUI.Text(new Rect(150,180,660,50),chapterFinale?"第二區完成":GameStructure.CurrentLabel+" 完成",32,GameUI.Cream,TextAnchor.MiddleCenter);
+   GameUI.Text(new Rect(150,235,660,50),chapterFinale?"下一區：洞窟 · 進階回放":"本房練習完成",22,GameUI.Muted,TextAnchor.MiddleCenter);
    if(GameUI.Button(new Rect(330,320,300,45),"Main menu",true))SceneFlow.Load(0);
   }
  }

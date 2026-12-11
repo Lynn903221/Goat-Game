@@ -4,7 +4,7 @@ namespace OneMoreTime {
 // Legacy scene instructions keep their authored text. Resolve only at a control
 // prompt's draw boundary so binding swaps never cascade into another action.
 public static class ControlPrompt {
- const string Tokens=@"(?<move>\[A\]\s*\[D\]\s+or\s+\[←\]\s*\[→\]|A\s*/\s*D|A\s+D)|(?<all>WASD)|(?<drop>Down\s*\+\s*Jump)|(?<down>\[↓\]|Down(?:\s*Arrow)?)|(?<key>Left\s+Shift|Right\s+Shift|Shift|SPACE|Space|空白鍵|Escape|Esc|[EQFXR])";
+ const string Tokens=@"(?<move>\[A\]\s*\[D\]\s+or\s+\[←\]\s*\[→\]|A\s*/\s*D|A\s+D)|(?<all>WASD)|(?<drop>Down\s*\+\s*Jump)|(?<down>\[↓\]|Down(?:\s*Arrow)?)|(?<key>Left\s+Shift|Right\s+Shift|Shift|SPACE|Space|空白鍵|Escape|Esc|[EQFXRI])";
  static readonly Regex PromptTokens=new Regex(@"(?<![A-Za-z0-9_])(?:"+Tokens+@")(?![A-Za-z0-9_])",RegexOptions.CultureInvariant);
  static readonly Regex KeyTokens=new Regex(@"(?<![A-Za-z0-9_])(?:"+Tokens+@"|(?<direction>[WASD]))(?![A-Za-z0-9_])",RegexOptions.CultureInvariant);
  public static string Format(string text)=>string.IsNullOrEmpty(text)?text:PromptTokens.Replace(text,Resolve);
@@ -31,6 +31,7 @@ public static class ControlPrompt {
    case "F":return KeyBindings.Label(GameAction.Filter);
    case "X":return KeyBindings.Label(GameAction.Interact);
    case "R":return KeyBindings.Label(GameAction.Retry);
+   case "I":return KeyBindings.Label(GameAction.Flashlight);
    case "SPACE":case "Space":case "空白鍵":return KeyBindings.Label(GameAction.Jump);
    case "Escape":case "Esc":return KeyBindings.Label(GameAction.Pause);
    default:return KeyBindings.Label(GameAction.ReplayDirection);

@@ -6,7 +6,7 @@ public sealed class AssetFreeSpace:MonoBehaviour {
  public Sprite[] sprites;public Texture2D[] textures;public string[] labels;public string[] inventory;
  readonly KeyboardPlayerInput input=new KeyboardPlayerInput();bool inventoryOpen;Vector2 inventoryScroll;string query="";bool flying=true;Vector2 home=new Vector2(0,0);
  void Start(){player.Init();player.ResetAt(home);}
- void Update(){if(Keyboard.current==null)return;if(Keyboard.current.f1Key.wasPressedThisFrame)inventoryOpen=!inventoryOpen;if(inventoryOpen){input.ClearActions();return;}if(Keyboard.current.tabKey.wasPressedThisFrame){flying=!flying;player.ResetAt(player.Position);input.Clear();}
+ void Update(){if(Keyboard.current==null)return;if(KeyBindings.WasPressed(GameAction.Pause)){SceneFlow.Load(0);return;}if(Keyboard.current.f1Key.wasPressedThisFrame)inventoryOpen=!inventoryOpen;if(inventoryOpen){input.ClearActions();return;}if(Keyboard.current.tabKey.wasPressedThisFrame){flying=!flying;player.ResetAt(player.Position);input.Clear();}
   if(KeyBindings.WasPressed(GameAction.Pause)){SceneFlow.Load(0);return;}input.Poll();}
  void FixedUpdate(){if(inventoryOpen)return;var command=input.Consume();if(flying){var direction=new Vector2((KeyBindings.IsHeld(GameAction.MoveRight)?1:0)-(KeyBindings.IsHeld(GameAction.MoveLeft)?1:0),(KeyBindings.IsHeld(GameAction.MoveUp)?1:0)-(KeyBindings.IsHeld(GameAction.MoveDown)?1:0));player.ResetAt(player.Position+Vector2.ClampMagnitude(direction,1)*12*Time.fixedDeltaTime);}else player.Step(command,Time.fixedDeltaTime);
   if(player.Position.y<-2000)player.ResetAt(home);visual.Pose(player.Position,player.Facing,player.VisualState,player.VisualFrame,Color.white);}

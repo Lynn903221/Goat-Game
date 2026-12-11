@@ -13,18 +13,20 @@ public sealed class PlayerMotor2D : MonoBehaviour {
  bool onStationaryEcho;
  public int VisualState{get;private set;}public int VisualFrame{get;private set;}float poseTime,landingTime;
  Collider2D droppedPlatform,carriedCollider;
+ bool mushroomFlight;
+ public void Launch(Vector2 velocity){Velocity=velocity;Grounded=OnEcho=false;GroundCollider=null;coyote=buffer=0;mushroomFlight=true;}
  Rigidbody2D body; readonly RaycastHit2D[] hits=new RaycastHit2D[16]; float coyote,buffer;
  public struct RewindState {
-  public Vector2 position,velocity;public bool grounded,onEcho,onStationaryEcho;public int facing,visualState,visualFrame;
+  public Vector2 position,velocity;public bool grounded,onEcho,onStationaryEcho,mushroomFlight;public int facing,visualState,visualFrame;
   public Collider2D ground,dropped;public float coyote,buffer,poseTime,landingTime;
  }
- public RewindState CaptureRewind()=>new RewindState{position=Position,velocity=Velocity,grounded=Grounded,onEcho=OnEcho,onStationaryEcho=onStationaryEcho,facing=Facing,visualState=VisualState,visualFrame=VisualFrame,ground=GroundCollider,dropped=droppedPlatform,coyote=coyote,buffer=buffer,poseTime=poseTime,landingTime=landingTime};
+ public RewindState CaptureRewind()=>new RewindState{position=Position,velocity=Velocity,grounded=Grounded,onEcho=OnEcho,onStationaryEcho=onStationaryEcho,mushroomFlight=mushroomFlight,facing=Facing,visualState=VisualState,visualFrame=VisualFrame,ground=GroundCollider,dropped=droppedPlatform,coyote=coyote,buffer=buffer,poseTime=poseTime,landingTime=landingTime};
  public void RestoreRewind(RewindState s){
-  if(body==null)Init();Position=s.position;Velocity=s.velocity;Grounded=s.grounded;OnEcho=s.onEcho;onStationaryEcho=s.onEcho&&s.onStationaryEcho;Facing=s.facing;VisualState=s.visualState;VisualFrame=s.visualFrame;
+  if(body==null)Init();Position=s.position;Velocity=s.velocity;mushroomFlight=s.mushroomFlight;Grounded=s.grounded;OnEcho=s.onEcho;onStationaryEcho=s.onEcho&&s.onStationaryEcho;Facing=s.facing;VisualState=s.visualState;VisualFrame=s.visualFrame;
   GroundCollider=s.ground;droppedPlatform=s.dropped;carriedCollider=null;coyote=s.coyote;buffer=s.buffer;poseTime=s.poseTime;landingTime=s.landingTime;body.position=Position;transform.position=Position;
  }
  public void Init(){body=GetComponent<Rigidbody2D>();body.bodyType=RigidbodyType2D.Kinematic;body.gravityScale=0;body.freezeRotation=true;var c=GetComponent<BoxCollider2D>();c.size=new Vector2(tuning.width,tuning.height);c.offset=new Vector2(0,tuning.height/2);Position=body.position;}
- public void ResetAt(Vector2 p){if(body==null)Init();Position=p;Velocity=Vector2.zero;Grounded=OnEcho=onStationaryEcho=false;GroundCollider=null;droppedPlatform=null;coyote=buffer=poseTime=landingTime=0;VisualState=VisualFrame=0;body.position=p;transform.position=p;}
+ public void ResetAt(Vector2 p){if(body==null)Init();Position=p;Velocity=Vector2.zero;mushroomFlight=false;Grounded=OnEcho=onStationaryEcho=false;GroundCollider=null;droppedPlatform=null;coyote=buffer=poseTime=landingTime=0;VisualState=VisualFrame=0;body.position=p;transform.position=p;}
  public void ReleaseEchoSupport(bool stationaryOnly=false){if(!OnEcho||stationaryOnly&&!onStationaryEcho)return;OnEcho=onStationaryEcho=false;Grounded=false;GroundCollider=null;carriedCollider=null;coyote=0;}
  // A single motor owns every displacement, including platform carry. Echo has no solid side collider.
  public void Step(InputFrame input,float dt, bool echoActive=false,Vector2 echoOld=default,Vector2 echoNew=default,RoomPlatform[] platforms=null,bool stationaryEchoActive=false,Vector2 stationaryEcho=default){
@@ -44,7 +46,12 @@ public sealed class PlayerMotor2D : MonoBehaviour {
   bool wasGrounded=Grounded;float previousY=Velocity.y;
   coyote=Grounded?tuning.coyoteTime:Mathf.Max(0,coyote-dt);
   buffer=input.jump?tuning.bufferTime:Mathf.Max(0,buffer-dt);
-  var v=Velocity;v.x=Mathf.MoveTowards(v.x,input.move*tuning.speed,(input.move==0?tuning.deceleration:tuning.acceleration)*dt);
+  var v=Velocity;
+  if(Grounded)mushroomFlight=false;
+  var moss=GroundCollider!=null?GroundCollider.GetComponent<CaveMoss>():null;
+  float acceleration=moss!=null?moss.acceleration:tuning.acceleration,braking=moss!=null?moss.braking:tuning.deceleration;
+  if(mushroomFlight){if(input.move!=0)v.x=Mathf.MoveTowards(v.x,input.move*tuning.speed,tuning.acceleration*.08f*dt);}
+  else v.x=Mathf.MoveTowards(v.x,input.move*tuning.speed,(input.move==0?braking:acceleration)*dt);
   if(input.move!=0)Facing=input.move>0?1:-1;
   bool takeoff=buffer>0&&coyote>0;
   if(OnEcho){
@@ -54,7 +61,7 @@ public sealed class PlayerMotor2D : MonoBehaviour {
    else if(!takeoff){var wanted=newSupport-oldSupport;var start=Position;MoveAxis(wanted.x,true);MoveAxis(wanted.y,false);if((Position-start-wanted).sqrMagnitude>.0001f)OnEcho=false;}
   }
   if(takeoff){v.y=tuning.jumpSpeed;buffer=coyote=0;Grounded=OnEcho=false;}
-  else if(!input.held&&v.y>0)v.y*=.5f;
+  else if(!mushroomFlight&&!input.held&&v.y>0)v.y*=.5f;
   v.y=Mathf.Max(-tuning.terminalSpeed,v.y-tuning.gravity*dt);
   Vector2 prior=Position;
   if(MoveAxis(v.x*dt,true))v.x=0;

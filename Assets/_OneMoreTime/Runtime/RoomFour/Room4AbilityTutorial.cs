@@ -29,7 +29,7 @@ public sealed class Room4AbilityTutorial:MonoBehaviour {
  float time,zoomBlend;bool held,releaseRequired;WorldOneSequence drowning;
  float promptBlend;bool replayHint,replayHintDismissed;
  void Awake(){AbilityArt.ReplacePickup(pickup,AbilityArt.ReplayTape);room.AutoTick=false;room.enabled=false;replay.AutoTick=false;replay.externalCamera=true;replay.externalHud=true;CurrentPhase=Phase.Arriving;CameraSize=NormalSize;
-  replay.pauseTitle="Room 5";
+  replay.pauseTitle="瀑布 2-1";
   if(room.lift==null){room.player.ResetAt(room.entrance);if(room.entranceBarrier!=null)room.entranceBarrier.enabled=false;}
   replay.PauseResetRequested+=ResetFromPause;
   if(crateSource!=null)crateSource.spawningEnabled=Unlocked;
@@ -149,7 +149,7 @@ public sealed class Room4AbilityTutorial:MonoBehaviour {
   room.shutter?.DrawOverlay();
   GameUI.Begin(room.font);
   if(!replay.Paused&&TutorialPromptAlpha>0)GameUI.Text(new Rect(70,455,820,45),TutorialPrompt,23,new Color(1,1,1,TutorialPromptAlpha),TextAnchor.MiddleCenter);
-  if(CurrentPhase==Phase.Complete){GameUI.Frame(new Rect(240,180,480,180));GameUI.Text(new Rect(265,200,430,50),"Room 5 complete — more to come",25,GameUI.Cream,TextAnchor.MiddleCenter);if(GameUI.Button(new Rect(300,280,360,45),"Main menu"))SceneFlow.Load(0);}
+  if(CurrentPhase==Phase.Complete){GameUI.Frame(new Rect(240,180,480,180));GameUI.Text(new Rect(265,200,430,50),"瀑布 2-1 完成",25,GameUI.Cream,TextAnchor.MiddleCenter);if(GameUI.Button(new Rect(300,280,360,45),"Main menu"))SceneFlow.Load(0);}
   if(Fade>0){GUI.matrix=Matrix4x4.identity;GameUI.Panel(new Rect(0,0,Screen.width,Screen.height),new Color(0,0,0,Fade));}
   if(replay.Paused)replay.DrawHUD();
  }

@@ -30,6 +30,7 @@ public class ShutterClearanceTests {
   var before=Player.Position;Act(freeze:true);Assert.IsTrue(Shutter.Snapping);Assert.IsTrue(Shutter.HasSnapshot);
   for(int i=0;i<25&&Shutter.Snapping;i++)Act();
   Assert.IsFalse(Shutter.Snapping);Assert.AreEqual(before,Player.Position);Assert.IsTrue(Shutter.echo.SupportPendingClearance);Assert.IsFalse(Shutter.SupportReady);
+  Act(); // The current campaign requires a real ground contact before the new copy can support.
  }
 
  [UnityTest]public IEnumerator ReplacingCopyUnderStationaryFeetNeverRaisesGoatInEitherMainClock(){
@@ -67,13 +68,13 @@ public class ShutterClearanceTests {
   Player.ResetAt((Vector2)plate.transform.position+Vector2.right*3);plate.Evaluate(Player,Shutter.echo);Assert.AreEqual(1,plate.Sources);Assert.IsTrue(plate.Pressed);
  }
 
- [UnityTest]public IEnumerator RecordedReplayRemainsImmediatelyUsableAndSwitchingToShutterStartsNewClearance(){
+ [UnityTest]public IEnumerator RecordedReplayIsPreservedWhenShutterStartsNewClearance(){
   yield return Load(6);var replay=chapter.replay;
   for(int i=0;i<13;i++)Act(record:true);Act();for(int i=0;i<20;i++)Act();Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);
   Act(record:true);Act();for(int i=0;i<100&&replay.State==RewindPlaytest.Mode.Rewinding;i++)Act();Assert.AreEqual(RewindPlaytest.Mode.Ready,replay.State);
   Act(record:true);Act();Assert.IsTrue(replay.echo.Active);Player.ResetAt(replay.echo.Pose.position);
   Assert.IsTrue(replay.echo.CanSupport(Player));Assert.IsFalse(replay.echo.SupportPendingClearance,"Recorded replay keeps its existing support semantics.");
-  Snap();Assert.IsFalse(replay.echo.Active);Assert.IsNull(replay.Memory);Assert.IsTrue(Shutter.echo.Active);Assert.IsFalse(Shutter.SupportReady);
+  var memory=replay.Memory;Snap();Assert.IsTrue(replay.echo.Active);Assert.AreSame(memory,replay.Memory);Assert.IsTrue(Shutter.echo.Active);Assert.IsFalse(Shutter.SupportReady);
  }
 }
 }

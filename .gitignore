@@ -127,3 +127,8 @@ __pycache__/
 *.key
 *.p12
 *.pfx
+
+# Unity regenerates VS Code settings with the local solution name.
+/.vscode/settings.json
+# Reviewed distributable terrain packages
+!/AssetPacks/Tileable/20261210/*.unitypackage

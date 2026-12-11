@@ -15,6 +15,8 @@ public sealed class RewindPlaytest:MonoBehaviour {
  public event System.Action RetryRestored;
  public event System.Action WorldRewindFinished;
  public event System.Action Died;
+ public event System.Action<InputFrame,float> MotorStepped;
+ public bool ExternalDeath {get;set;}
  public Mode State{get;private set;}public MemorySnapshot Memory{get;private set;}public bool Paused{get;private set;}
  public readonly KeyBindingMenu Controls=new KeyBindingMenu();
  // Ready also describes a replay parked at its last frame. Only the interval
@@ -72,8 +74,9 @@ public sealed class RewindPlaytest:MonoBehaviour {
   playbackRestarted=false;EvaluateDoor();Physics2D.SyncTransforms();
   bool stationaryActive=fallbackSupport!=null&&fallbackSupport.CanSupport(player);
   player.Step(command,StepSeconds,echo.CanSupport(player),oldEcho,echo.Active?echo.Pose.position:Vector2.zero,platforms,stationaryActive,stationaryActive?fallbackSupport.Pose.position:Vector2.zero);
+  MotorStepped?.Invoke(command,StepSeconds);
   EvaluatePlate();EvaluateDoor();echo.TickFade(StepSeconds);
-  bool fell=player.Position.y<deathY;
+  bool fell=player.Position.y<deathY||ExternalDeath;ExternalDeath=false;
   if(fell)Died?.Invoke();
   if(State==Mode.Recording){frames.Add(Capture(frames.Count*StepSeconds));objectPaths.Sample();if(frames.Count>=501||fell)FinishRecording();}
   else if(fell){Retry();return;}

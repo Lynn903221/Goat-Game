@@ -173,6 +173,7 @@ public sealed class MainRoom : MonoBehaviour {
   GameUI.Panel(new Rect(0,0,r.x,Screen.height),Color.black);
   GameUI.Panel(new Rect(r.xMax,0,Screen.width-r.xMax,Screen.height),Color.black);
   GameUI.Begin(font);
+  if(!Paused&&GameStructure.CurrentLabel!="")GameUI.Text(new Rect(22,12,650,28),GameStructure.CurrentLabel,20,GameUI.Gold);
   if(showTips&&Phase==RoomPhase.Playing&&!Paused&&!string.IsNullOrEmpty(Prompt)){
    GameUI.Frame(new Rect(230,440,500,54));GameUI.ControlText(new Rect(245,448,470,38),Prompt,21,GameUI.Cream,TextAnchor.MiddleCenter);
   }

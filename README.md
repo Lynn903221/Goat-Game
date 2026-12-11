@@ -1,6 +1,8 @@
+> 2026-12-11：目前為五區旅程整合版，前四區十二房，第五區未開放。啟動 MainMenu.unity；[五區規格與備份](Docs/Codex/FIVE_AREAS.md)。Web 已重建，交付包與測試範圍見 [BUILD.md](Docs/Codex/BUILD.md)；尚未更新 itch.io。
+
 # GTA · Goat Tower Again
 
-Unity 2D 平台解謎遊戲，專案代號 One More Time。主線 Room 1 已依新布局建立，從開場接入；現有「回聲山麓」與四個記憶解謎小關改由主選單「教學關卡 / Tutorials」進入。回聲山麓內容：扮演攝影山羊，使用懷舊濾鏡切換現在與過去，留下定格、錄影回放分工，搭乘自己的跳躍登山拍照。原四個記憶解謎小關保留作獨立測試。
+Unity 2D 平台解謎遊戲，專案代號 One More Time。現行旅程為森林、瀑布、洞窟、宅邸各三房，第五區雪地／櫻花林尚未開放。主選單「五區選關／玩法測試」可選區域、單房與能力練習。
 
 ## 多人協作與第一次下載
 
@@ -10,15 +12,23 @@ Unity 2D 平台解謎遊戲，專案代號 One More Time。主線 Room 1 已依�
 
 1. 使用 Unity Hub 安裝 **Unity 6000.6.0f1**，加入此儲存庫的根目錄。
 2. 等待 Unity 匯入素材與套件。
-3. 開啟 `Assets/_OneMoreTime/Scenes/MainMenu.unity`，按 Play 顯示開始畫面；按「開始旅程」後播放攝影大賽劇情，再進入 Room 1，山羊走入鏡頭後可操作。現有關卡請從「教學關卡 / Tutorials」選擇。
+3. 開啟 `Assets/_OneMoreTime/Scenes/MainMenu.unity`，按 Play。主按鈕或 Enter 經現有開場從森林開始；「五區選關／玩法測試」可直接進第三、第四區。
 
 Web 建置另需該版本的 WebGL Build Support。
 
-## 第一大關操作
+## 現行操作
 
-A / D 或方向鍵移動、Space 跳躍、F 切換年代、E 定格、Q 錄影／保存／播放、X 操作機關／拍照、R 回到最近旗幟、Esc 暫停，H 重看目前機關教學。三個機關入口會自動顯示短教學，E/Q 鍵名隨狀態改變。開場有主持人對話框；Enter／Space 下一句、Esc 略過。
+A / D 移動、Space 跳躍、J 定格；長按 K 0.25 秒開始錄影，短按保存／播放／重播。第三區起 Right Shift 短按倒播、按住暫停回放；W 互動、I 閃光、R 重試、Esc 暫停。定格與錄影各一份可共存，最多錄影十秒，R／死亡保留。鍵位可在選單自訂。
 
-第一大關場景：`Assets/_OneMoreTime/Scenes/Chapter01_EchoFoothills.unity`。可直接開啟後按 Play；主選單「教學關卡 / Tutorials」第五項也會進入；「開始旅程」不再進入此關。目標首次遊玩約 4–5 分鐘，尚待新手試玩確認；原版使用者實測 2 分 7 秒；記憶解謎改版的已知解法自動路線約 101 秒，首次遊玩需重測。詳見 [第一大關設計與驗證](Docs/Codex/CHAPTER_ONE.md)。
+## 歷史第一大關操作（非現行主線）
+
+A / D 或方向鍵移動、Space 跳躍、F 切換年代、E 定格、Q 錄影／保存／播放、X 操作機關／拍照、R 回到最近旗幟、Esc 暫停，H 重看目前機關教學。三個機關入口會自動顯示短教學，E/Q 鍵名隨狀態改變。
+
+第一大關場景：`Assets/_OneMoreTime/Scenes/Chapter01_EchoFoothills.unity`。可直接開啟後按 Play；主選單「玩法測試 / Debug Mode」第五項也會進入。目標首次遊玩約 4–5 分鐘，尚待新手試玩確認；原版使用者實測 2 分 7 秒；記憶解謎改版的已知解法自動路線約 101 秒，首次遊玩需重測。詳見 [第一大關設計與驗證](Docs/Codex/CHAPTER_ONE.md)。
+
+## 歷史第二大關操作（改編來源）
+
+場景：`Assets/_OneMoreTime/Scenes/Cave/Cave_Select.unity`。七房依序1→7，也可獨立練習。E定格／清除，Q開始錄影／保存／播放／清除，R保留記憶重試；同時只存一份記憶，最多最近10秒。第六房按 X 取得閃光燈，F 暫時驅霧；第七房水晶吊燈踩後搖晃墜落。詳見 [第六、七房](Docs/Codex/ROOMS_06_07.md) 與 [第二大關](Docs/Codex/CHAPTER_TWO.md)。
 
 ## 舊四小關操作
 
@@ -63,11 +73,3 @@ python3 Tools/omt.py package-web
 ## 素材來源
 
 Sunny Land：ansimuz；音樂：Pascal Belisle；Noto Sans TC 字型：SIL OFL。山羊及部分介面插畫為本專案生成素材。完整來源與授權紀錄見 [LICENSES.md](Docs/Codex/LICENSES.md)，字型授權原文隨素材保留。
-
-## 主線 Room 1
-
-場景：`Assets/_OneMoreTime/Scenes/Main_Room01.unity`。A/D 或左右方向鍵移動、Space 跳躍、下方向鍵＋Space 穿過草平台往下落、R 回檢查點、Esc 暫停。靠近山羊石像後眼睛變綠；落坑回到石像。出口走出鏡頭並淡出，接入 Room 2。Room 2 紫色相機解鎖 E 快門：立即在原位留下山羊，每次 E 取代舊影像；短暫停表與快門聲、無白閃光，支撐面不可見。Room 2 依一點距離一單位配置，9 單位坑的完整通關尚未驗證。完整標記慣例與編輯入口見 [ROOM_LAYOUTS.md](Docs/Codex/ROOM_LAYOUTS.md)。
-
-## 主線 Room 3 與升降機
-
-`Assets/_OneMoreTime/Scenes/Main_Room03.unity` 可直接開啟按 Play（已解鎖 E）。已按 IMG_8884.jpg 重建：留下定格山羊踩住下方踏板，啟動垂直往返平台；上方踏板控制 3 秒平台（踩住維持 3.0，離開倒數），包含兩個灰色山羊檢查點；頂部踏板開啟老升降機門，入內後向上升起並淡入下一房間的空白抵達區。Room 2 出口已接入 Room 3。主線共用教學的森林山景，Room 1 草平台改用草葉貼圖；素材與可重用 Prefab 詳見 `Docs/Codex/ROOM_LAYOUTS.md`。

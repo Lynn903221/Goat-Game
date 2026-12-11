@@ -3,13 +3,15 @@ namespace OneMoreTime {
 // Main-game shutter: capture in place. Legacy tutorial memory rules remain separate.
 public sealed class ShutterAbility : MonoBehaviour {
  public MainRoom room;
+ public PlayerMotor2D standalonePlayer;
+ PlayerMotor2D Player=>room!=null?room.player:standalonePlayer;
  public bool unlockedOnEntry;
  public Transform pickup;
  public EchoSurface echo;
  public bool Unlocked {get;private set;}
  public bool Snapping {get;private set;}
  public bool HasSnapshot=>echo!=null&&echo.Active;
- public bool SupportReady=>HasSnapshot&&echo.CanSupport(room.player);
+ public bool SupportReady=>HasSnapshot&&echo.CanSupport(Player);
  public const float SnapDuration=.32f;
  public float SnapProgress=>Mathf.Clamp01(snapTime/SnapDuration);
  public Vector2 Position=>HasSnapshot?echo.Pose.position:Vector2.zero;
@@ -23,7 +25,7 @@ public sealed class ShutterAbility : MonoBehaviour {
   click=AudioClip.Create("Synthesized camera shutter",samples.Length,1,rate,false);click.SetData(samples,0);
  }
  void OnDestroy(){if(click!=null)Destroy(click);}
- public void CheckPickup(){if(!Unlocked&&pickup!=null&&Vector2.Distance(room.player.Position,pickup.position)<1.3f){Unlocked=true;pickup.gameObject.SetActive(false);notice=4;}}
+ public void CheckPickup(){if(!Unlocked&&pickup!=null&&Vector2.Distance(Player.Position,pickup.position)<1.3f){Unlocked=true;pickup.gameObject.SetActive(false);notice=4;}}
  // Returns true while the room simulation must remain frozen, including the finish tick.
  public bool Tick(float dt){notice=Mathf.Max(0,notice-dt);if(!Snapping)return false;snapTime+=dt;
   if(snapTime>=SnapDuration)Snapping=false;
@@ -31,10 +33,10 @@ public sealed class ShutterAbility : MonoBehaviour {
  }
  public bool Press(){
   if(!Unlocked||Snapping)return false;
-  captured=new RecordedFrame(0,room.player);echo.Show(captured,true);echo.WaitForPlayerToExit(room.player);echo.WaitForGroundContact(room.player);echo.support.enabled=false;
+  captured=new RecordedFrame(0,Player);echo.Show(captured,true);echo.WaitForPlayerToExit(Player);echo.WaitForGroundContact(Player);echo.support.enabled=false;
   // Replacing the deck under our feet must not carry its old grounded flag
   // onto the new, higher copy before the clearance gate has armed.
-  room.player.ReleaseEchoSupport(room.GetComponent<RewindPlaytest>()!=null);
+  Player.ReleaseEchoSupport(GetComponent<RewindPlaytest>()!=null);
   snapTime=0;Snapping=true;notice=0;sound.PlayOneShot(click,GameAudio.EffectsVolume);return true;
  }
  public void CancelSnap(){Snapping=false;snapTime=0;sound?.Stop();}

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
 
 namespace OneMoreTime {
@@ -70,7 +71,7 @@ public static class KeyBindings {
  // version 2 appends Flashlight so existing custom keys keep their meaning.
  public static void Reload(){
   bindings=Preset(0);suppressed.Clear();suppressedKeyboard=Keyboard.current;
-  InputSystem.onAfterUpdate-=ReleaseSuppressedKeys;InputSystem.onAfterUpdate+=ReleaseSuppressedKeys;
+  InputSystem.onEvent-=ReleaseSuppressedKeys;InputSystem.onEvent+=ReleaseSuppressedKeys;
   if(PlayerPrefs.HasKey(PreferencesKey))try{
    var data=JsonUtility.FromJson<SavedMap>(PlayerPrefs.GetString(PreferencesKey));
    bool legacy=data!=null&&data.version==1&&data.keys!=null&&data.keys.Length==editable.Length-1;
@@ -96,12 +97,13 @@ public static class KeyBindings {
   foreach(Key key in Enum.GetValues(typeof(Key)))if(IsBindable(key)&&!used.Contains(key))return key;
   return Key.None; // Unreachable: ten legacy bindings cannot exhaust the keyboard.
  }
- static void ReleaseSuppressedKeys(){
+ static void ReleaseSuppressedKeys(InputEventPtr inputEvent,InputDevice device){
   if(suppressed.Count==0)return;
   var keyboard=Keyboard.current;if(keyboard!=suppressedKeyboard||keyboard==null){suppressed.Clear();suppressedKeyboard=keyboard;return;}
-  // Entry animations and menus may not poll gameplay at all. Observe releases
-  // on the existing Input System clock so the next fresh press still works.
-  foreach(var key in keyboard.allKeys)if(!key.isPressed)suppressed.Remove(key.keyCode);
+  // Read the incoming state instead of cached controls in onAfterUpdate. Editor
+  // input updates can otherwise read a cache owned by a different update type.
+  if(device!=keyboard||!inputEvent.IsA<StateEvent>()&&!inputEvent.IsA<DeltaStateEvent>())return;
+  foreach(var key in keyboard.allKeys)if(suppressed.Contains(key.keyCode)&&key.ReadValueFromEvent(inputEvent,out float value)&&!key.IsValueConsideredPressed(value))suppressed.Remove(key.keyCode);
  }
  public static void SuppressUntilRelease(){
   // Refresh the snapshot: a captured key may have been released while the menu

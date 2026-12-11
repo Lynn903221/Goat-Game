@@ -15,6 +15,9 @@ public class KeyBindingTests : InputTestFixture {
  static readonly GameAction[] LegacyActions={GameAction.MoveLeft,GameAction.MoveRight,GameAction.MoveUp,GameAction.MoveDown,GameAction.Jump,GameAction.Shutter,GameAction.RecordReplay,GameAction.Filter,GameAction.ReplayDirection,GameAction.Retry};
  [SetUp]public override void Setup(){
   base.Setup();
+  // Match the project's uncached input reads. The fixture otherwise enables an
+  // experimental cache that becomes stale across manual pumps and scene loads.
+  InputSystem.settings.SetInternalFeatureFlag("USE_READ_VALUE_CACHING",false);
   hadPreferences=PlayerPrefs.HasKey(KeyBindings.PreferencesKey);savedPreferences=PlayerPrefs.GetString(KeyBindings.PreferencesKey,"");
   keyboard=InputSystem.AddDevice<Keyboard>();keyboard.MakeCurrent();
   PlayerPrefs.DeleteKey(KeyBindings.PreferencesKey);KeyBindings.Reload();
@@ -108,7 +111,7 @@ public class KeyBindingTests : InputTestFixture {
 #if UNITY_EDITOR
  [UnityTest,Category("ChapterOneRegression")]public IEnumerator MainRoomPauseSettingsCaptureEscapeAndApplyWithoutUnpausing(){yield return ExercisePauseSettings("Main_Room01");}
  [UnityTest,Category("ChapterOneRegression")]public IEnumerator RoomFivePauseSettingsCaptureEscapeAndApplyWithoutUnpausing(){yield return ExercisePauseSettings("Main_Room05");}
- [UnityTest,Category("ChapterOneRegression")]public IEnumerator ShutterOnlyRoomPauseSettingsPreserveTheReplayLock(){yield return ExercisePauseSettings("Main_Room04");}
+ [UnityTest,Category("ChapterOneRegression")]public IEnumerator ShutterOnlyRoomPauseSettingsPreserveTheReplayLock(){yield return ExercisePauseSettings("Main_Room03");}
  [UnityTest,Category("ChapterOneRegression")]public IEnumerator ChapterRoomPauseSettingsCaptureEscapeAndApplyWithoutUnpausing(){yield return ExercisePauseSettings("Main_Room08");}
  [UnityTest,Category("ChapterOneRegression")]public IEnumerator ReplayDebugPauseSettingsCaptureEscapeAndApplyWithoutUnpausing(){yield return ExercisePauseSettings("Debug_Rewind");}
  IEnumerator ExercisePauseSettings(string scene){
@@ -205,6 +208,17 @@ public class KeyBindingTests : InputTestFixture {
   Assert.IsTrue(room.PlaybackHeld);Assert.AreEqual(cursor,room.PlaybackSeconds);Assert.AreEqual(echoPosition,room.echo.Pose.position);
   Assert.AreNotEqual(platformPosition,room.platforms[0].transform.position,"The remapped hold pauses the replay timeline, not live machinery");
   Pump();Assert.IsFalse(room.PlaybackHeld);Assert.AreNotEqual(cursor,room.PlaybackSeconds,"Releasing the custom hold key must resume the cursor");
+ }
+ [UnityTest]public IEnumerator NewCavernUsesConfiguredRecordReverseAndHoldKeys(){
+  MainGameProgress.BeginDebug();CaveChapter.Leave();EditorSceneManager.LoadSceneInPlayMode(GameStructure.ScenePath("Area03_Room01"),new LoadSceneParameters(LoadSceneMode.Single));yield return null;
+  var cave=Object.FindAnyObjectByType<CaveRoom>();cave.enabled=false;cave.AutoTick=true;cave.SetPaused(false);cave.player.ResetAt(new Vector2(27,9));
+  KeyBindings.SetBinding(GameAction.RecordReplay,Key.Tab);KeyBindings.SetBinding(GameAction.ReplayDirection,Key.RightCtrl);
+  void Pump(params Key[] keys){Keys(keys);cave.SendMessage("Update");cave.SendMessage("FixedUpdate");}
+  Pump();for(int i=0;i<13;i++)Pump(Key.Tab);Pump();Assert.IsTrue(cave.Recording);
+  for(int i=0;i<35;i++)Pump();Pump(Key.Tab);Pump();for(int i=0;i<70;i++)Pump();Assert.AreEqual(RewindPlaytest.Mode.Ready,cave.replay.State);
+  Pump(Key.Tab);Pump();Assert.AreEqual(RewindPlaytest.Mode.Playing,cave.replay.State);float time=cave.replay.PlaybackSeconds;
+  for(int i=0;i<20;i++)Pump(Key.RightCtrl);Assert.IsTrue(cave.replay.PlaybackHeld);Assert.AreEqual(time,cave.replay.PlaybackSeconds);
+  Pump();Pump(Key.RightCtrl);Pump();Assert.IsTrue(cave.replay.PlaybackBackwards);Assert.IsFalse(cave.replay.PlaybackHeld);
  }
 #endif
 }

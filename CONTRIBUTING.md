@@ -1,3 +1,5 @@
+> 2026-12-11 五區整合：正式流程、能力共存及新場景以 [五區說明](Docs/Codex/FIVE_AREAS.md) 為準；舊八房／第二章編號保留為歷史。
+
 # 關卡設計協作與第一次下載
 
 儲存庫：https://github.com/cpcap1214/Goat-Game
@@ -8,7 +10,7 @@
 2. 只想試玩：在 GitHub Desktop 使用 File → Clone repository → URL，貼上 `https://github.com/cpcap1214/Goat-Game.git`。
 3. 要提交關卡：先登入 GitHub，在上述儲存庫按 **Fork** 建立自己帳號下的副本，再以 GitHub Desktop Clone 自己的 Fork。公開存取不等於有原儲存庫的推送權限。
 4. 在 Unity Hub 選 Add project from disk，選 Clone 下來、同時包含 `Assets`、`Packages`、`ProjectSettings` 的根目錄。不要建立空白專案再複製零散檔案。
-5. 等待第一次套件下載與素材匯入；需要網路。開啟 `Assets/_OneMoreTime/Scenes/MainMenu.unity` 後按 Play 顯示開始畫面，按「開始旅程」才播放開場劇情，結束後進入主線 Room 1。現有五個關卡改由主選單「教學關卡 / Tutorials」選擇；主線 Room 1 的布局與標記慣例見 `Docs/Codex/ROOM_LAYOUTS.md`，後續房間等待新布局。也可直接開啟 `Assets/_OneMoreTime/Scenes/Chapter01_EchoFoothills.unity` 試玩。
+5. 等待第一次套件下載與素材匯入；需要網路。開啟 `Assets/_OneMoreTime/Scenes/MainMenu.unity` 按 Play；主按鈕或 Enter 開始第二大關，Debug Mode 第五項進入回聲山麓、第九項進入洞窟選關。舊森林主線已移除。
 
 沒有原作者電腦上的任何檔案也能使用此流程。`Library`、`Temp` 等由 Unity 重建；歷史測試截圖與建置產物 `Artifacts` 不隨 Clone 提供。
 

@@ -11,8 +11,9 @@ public static class DebugStructureBuilder {
  [MenuItem("Tools/One More Time/Build structured debug rooms")]
  public static void Build(){
   if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode first.");
+  if(Application.isBatchMode)EditorSceneManager.OpenScene(R+"/Scenes/MainMenu.unity",OpenSceneMode.Single);
   var previous=SceneManager.GetActiveScene();
-  foreach(int tier in new[]{1,2,3,5}){
+  foreach(int tier in new[]{1,2,3,4,5}){
    string path=R+"/Scenes/Debug_Ability"+tier+".unity";
    var scene=EditorSceneManager.OpenScene(R+"/Scenes/Debug_Rewind.unity",OpenSceneMode.Additive);SceneManager.SetActiveScene(scene);
    var replay=scene.GetRootGameObjects().SelectMany(x=>x.GetComponentsInChildren<RewindPlaytest>(true)).Single();
@@ -21,6 +22,12 @@ public static class DebugStructureBuilder {
    var shutter=root.AddComponent<ShutterAbility>();room.shutter=shutter;shutter.room=room;shutter.unlockedOnEntry=true;
    var ghost=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(R+"/Prefabs/FreezeEcho.prefab"),scene);ghost.transform.SetParent(root.transform);ghost.name="Independent shutter copy";shutter.echo=ghost.GetComponent<EchoSurface>();ghost.SetActive(false);
    var lab=root.AddComponent<AbilityLab>();lab.tier=tier;lab.replay=replay;lab.shutter=shutter;
+   if(tier>=4){
+    var flash=root.AddComponent<CaveExploration>();lab.photoflash=flash;flash.labReplay=replay;flash.startsWithFlash=true;flash.chandeliers=new CaveChandelier[0];
+    var mist=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(R+"/Prefabs/Cave/FlashMist.prefab"),scene);mist.transform.SetParent(root.transform);
+    var fog=mist.GetComponent<CaveFog>();var area=new Rect(9,0,12,7);var delta=area.center-fog.area.center;mist.transform.position+=(Vector3)delta;fog.area=new Rect(fog.area.position+delta,fog.area.size);flash.fog=new[]{fog};
+    var glow=PresentationBuilder.Image(root.transform,"Photoflash illumination",AssetDatabase.LoadAssetAtPath<Sprite>(R+"/Art/Cave/AmberGlow.png"),replay.spawn,new Vector2(24,24),69,Color.clear);flash.flashLight=glow.GetComponent<SpriteRenderer>();
+   }
    var groups=new System.Collections.Generic.List<ChapterEraGroup>();
    if(tier==5){
     foreach(var data in new[]{new Vector3(13,2,0),new Vector3(18,4,1)}){

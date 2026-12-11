@@ -1,0 +1,32 @@
+{
+  "Current": {
+    "pngs": 796,
+    "animationGroups": 147,
+    "zip": "最新_1u_PNG.zip",
+    "crc": "PASS",
+    "unityExportPaths": 1665,
+    "unexpectedExportPaths": []
+  },
+  "Historical": {
+    "pngs": 99,
+    "animationGroups": 18,
+    "zip": "歷史共用_1u_PNG.zip",
+    "crc": "PASS",
+    "unityExportPaths": 215,
+    "unexpectedExportPaths": []
+  },
+  "Large": {
+    "pngs": 328,
+    "animationGroups": 41,
+    "zip": "大型弧形瀑布_原尺寸_PNG.zip",
+    "crc": "PASS",
+    "unityExportPaths": 427,
+    "unexpectedExportPaths": []
+  },
+  "originalProtection": {
+    "checked": 6565,
+    "changed": [],
+    "missing": []
+  },
+  "largeByteIdentical": 328
+}

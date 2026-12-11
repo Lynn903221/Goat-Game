@@ -165,8 +165,6 @@ MonoBehaviour:
   font: {fileID: 12800000, guid: e45bf12f015314c218edcb914f6fda88, type: 3}
   artwork: {fileID: 2800000, guid: 508bdd144861242138fd07922f09b34b, type: 3}
   ending: 0
-  dialogueFrame: {fileID: 2800000, guid: a30bef1b17eb340bbb841bff64b4e1f2, type: 3}
-  goatPortrait: {fileID: 2800000, guid: 97ae99645fc59498c91758a092e39f37, type: 3}
 --- !u!4 &943307571
 Transform:
   m_ObjectHideFlags: 0

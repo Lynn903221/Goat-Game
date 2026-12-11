@@ -1,3 +1,31 @@
+# 2026-12-11 — 五區 Web 重建與推送準備
+
+使用者追加授權「先重新建置，然後再 push」。本段取代下方舊日期段落的本輪不建 Web／不推送狀態；未授權更新 itch.io。
+
+- PASS：真實 Unity 6000.6.0f1 WebBuilder.Build，最終 BuildReport Succeeded、0 errors／3 warnings。明確包含 19 場景：MainMenu、十二正式房、Ending 與五個能力／素材 Debug 場景；第五區仍未開放。
+- PASS：Arc 瀏覽器載入本機新版 Web，主選單／五區列表、3-1 與 4-1 場景入口、3-1 移動／定格／錄影畫面／保存後播放提示、R 重試及 Esc 暫停／返回選單。此為限定操作抽查，未在瀏覽器完整通關十二房；未宣稱瀏覽器 Console 全無錯誤。
+- PASS：ZIP CRC、全檔內容與 Web 目錄一致、載入檔案存在。交付 `Artifacts/itch-release/Goat-Tower-Again-Five-Areas-Web-20261211.zip`，79,907,197 bytes；SHA-256 `f823b1e788ac807bd1b88142e9a71fe36d05e05b433b6d3092c46d5520f0bc40`；版本 `FCB24457DC3A1388`。
+- 原五區整合測試：PlayMode 79/79、EditMode 36/36；本次 Web 場景清單修正後再由真實 Editor 編譯建置。未重跑完整測試集。
+- Git 已整合 origin/main 的地形素材包，.gitignore 保留雙方規則。提交僅含此次整合所需來源／場景／素材／文件；Recovery、既有 URP 全域設定變動、其他稽核文件與 ROOM_LAYOUTS 刪除保持本機原狀。
+
+證據：`Artifacts/Logs/web-build.txt`、`Artifacts/QA/FiveAreasWeb-20261211/scenes.txt`、`package-validation.json`、`browser-smoke.json`、`staging-audit.json`。建置命令使用 Unity Pipeline `eval --detach` 執行 `OneMoreTime.EditorTools.WebBuilder.Build()`；打包命令 `python3 Tools/omt.py package-web`。預覽 `http://127.0.0.1:8775/`（本機伺服器需保持執行）。Web 產物放在本機 Artifacts，不納入 Git；公開網站維持原已發布版本。
+
+---
+
+> 已發布 2026-11-24 合併版：https://cpcap.itch.io/goat-tower-again 。本次 ZIP：Artifacts/itch-release/Goat-Tower-Again-Web-20261124.zip；0 build errors / 9 warnings。
+
+> 2026-11-24 主線整合：MainMenu → 現有劇情 → Main_Room01–08 → Cave_Room01–07；WebBuilder 使用 SceneFlow.CampaignScenePaths。正式入口為 MainMenu.unity。預設按鍵 J 定格、長按 K 錄影／短按保存回溯與播放、W 互動、I 閃光、R 重試；兩章共用自訂設定。
+
+> 2026-11-23 現行第二大關：Cave_Room01→07，選關可直接進第六／七房。新增場景、生成器及操作詳 [ROOMS_06_07.md](ROOMS_06_07.md)；以下日期段落保留歷史狀態。
+
+# 2026-11-03 itch.io release
+
+Published current fork HEAD ee84146 at https://cpcap.itch.io/goat-tower-again. Build command: `unity run '/Users/cpcap/Goat Game' --timeout 1800 --log-file '/Users/cpcap/Goat Game/Artifacts/Logs/itch-build-20261103.log' --no-tail -- -executeMethod OneMoreTime.EditorTools.WebBuilder.Build`. WebBuilder includes the new Main_Room01/02/03 and Main_LiftLanding.
+
+Upload ZIP: `Artifacts/itch-release/Goat-Tower-Again-Web-20261103.zip` (40,182,500 bytes). Root index.html + Build/* + ThirdPartyNotices.txt. Package evidence and SHA-256: `Artifacts/Logs/itch-package-20261103.json`. Compression disabled by existing builder for itch compatibility. Existing 960x540 embed retained. Old September ZIP hidden, not deleted. See latest STATUS/TEST_REPORT for verification scope.
+
+---
+
 ## 2026-10-31 記憶解謎更新
 
 現行第一大關已加入ChapterMemory：定格庭院、雙影水閘、搭上昨天三種解謎，E/Q記憶、F年代、X互動。場景入口與生成器不變；詳CHAPTER_ONE.md及最新TEST_REPORT.md，以下為舊版歷史。
@@ -172,3 +200,12 @@ A/D 或左右鍵移動；Space 跳躍，放開可短跳。E 保存定格並回�
 純按鍵瀏覽器驗證頁：以 Artifacts 為 HTTP 根目錄時，開啟 /QA/browser.html。按 Enter 開始，依序使用各關 Play inputs，確認可見過關畫面後再 Enter。QA 只輸入方向、跳躍、E/Q/R/P，不注入遊戲狀態；L03 使用人工按鍵時間軸錄製，若第二跳太早可按 Retry L03 inputs 使用已通過的保留記憶重試時間軸；其他關依 solution-L0x.json。這些輔助檔不會進入 ZIP。
 
 建置外框依WASM SHA256加入資源版本query，避免更新後混用瀏覽器中的舊framework／data與新WASM。
+
+
+## 2026-11-21 洞窟獨立試玩入口
+
+Editor 直接開 Assets/_OneMoreTime/Scenes/Cave/Cave_Select.unity 按 Play，或 MainMenu → Debug Mode → 09。重建：Tools → One More Time → Build Designer Cave Rooms。WebBuilder 的明確清單已加入 Cave_Select 與三個 Cave_Room 場景，但本次沒有重建既有 Web 成品。詳 [CAVE_ROOMS.md](CAVE_ROOMS.md)。
+
+## 2026-11-21 第二大關五房
+
+Editor Build Settings 與 WebBuilder 明確場景清單皆包含 Cave_Select 和 Cave_Room01–05。可從選關 Play 啟動整章；Web 成品未重建，瀏覽器 NOT RUN。BuildLaterRooms 僅生成第四／五房及選關，完整 Build 才生成五房。 詳 [CHAPTER_TWO.md](CHAPTER_TWO.md)。

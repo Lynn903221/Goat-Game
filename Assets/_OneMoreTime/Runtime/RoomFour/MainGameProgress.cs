@@ -7,7 +7,7 @@ public static class MainGameProgress {
  public static bool IsDebugMode {get;private set;}
  public static int DeathCount {get;private set;}
  public static void GrantReplay(){BasicReplayUnlocked=true;}
- public static void GrantReplayUpgrade(){if(!IsDebugMode)return;BasicReplayUnlocked=true;ReplayUpgradeUnlocked=true;}
+ public static void GrantReplayUpgrade(){BasicReplayUnlocked=true;ReplayUpgradeUnlocked=true;}
  public static void BeginDebug(){IsMainJourney=false;IsDebugMode=true;BasicReplayUnlocked=false;ReplayUpgradeUnlocked=false;}
  public static void StartOver(){BasicReplayUnlocked=false;ReplayUpgradeUnlocked=false;DeathCount=0;IsMainJourney=true;IsDebugMode=false;}
  public static void EndJourney(){IsMainJourney=false;}

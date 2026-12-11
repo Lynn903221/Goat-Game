@@ -2,6 +2,12 @@ using UnityEngine;using UnityEngine.SceneManagement;
 namespace OneMoreTime {
 public static class SceneFlow {
  public static readonly string[] Scenes={"MainMenu","L01_Freeze","L02_Pressure","L03_Trace","L04_Timing","Ending"};
+ public static string[] CampaignScenePaths {get{
+  var paths=new System.Collections.Generic.List<string>{"Assets/_OneMoreTime/Scenes/MainMenu.unity"};
+  foreach(var scene in GameStructure.RoomScenes)paths.Add(GameStructure.ScenePath(scene));
+  paths.Add("Assets/_OneMoreTime/Scenes/Ending.unity");return paths.ToArray();
+ }}
+ public static void LoadSecondChapter(){GameStructure.StartArea(3);}
  public static void LoadWorldOneGallery(){MainGameProgress.EndJourney();Time.timeScale=1;SceneManager.LoadScene("Debug_WorldOneArt");}
  static bool upgradedReplayRequested;
  public static bool ConsumeReplayUpgrade(){bool requested=upgradedReplayRequested;upgradedReplayRequested=false;return requested;}

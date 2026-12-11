@@ -50,9 +50,9 @@ public class VerticalRoomTests {
  [UnityTest]public IEnumerator SharedPlateControlsIndependentThreeAndTwentySecondTimers(){
   yield return Load();var shortTimer=room.mechanisms.platforms[1];var longTimer=room.mechanisms.platforms[2];
   Assert.AreSame(shortTimer.plate,longTimer.plate);Assert.AreEqual(39,room.lift.dock.y);Assert.AreEqual(44,room.roomBounds.yMax);
-  Place(new Vector2(19.5f,22));Assert.AreEqual(3,shortTimer.Remaining);Assert.AreEqual(20,longTimer.Remaining);
+  Place(new Vector2(19.5f,22));Assert.AreEqual(3,shortTimer.Remaining);Assert.AreEqual(15,longTimer.Remaining);
   Place(new Vector2(13,32));for(int i=0;i<160;i++)Step();
-  Assert.IsFalse(shortTimer.Active);Assert.IsTrue(longTimer.Active);Assert.That(longTimer.Remaining,Is.InRange(16.7f,16.9f));
+  Assert.IsFalse(shortTimer.Active);Assert.IsTrue(longTimer.Active);Assert.That(longTimer.Remaining,Is.InRange(11.7f,11.9f));
   Assert.IsFalse(shortTimer.counter.gameObject.activeSelf);Assert.IsTrue(longTimer.counter.gameObject.activeSelf);
   for(int i=0;i<850;i++)Step();Assert.IsFalse(longTimer.Active);Assert.IsFalse(longTimer.solid.enabled);Assert.IsFalse(longTimer.counter.gameObject.activeSelf);Assert.AreEqual("",longTimer.counter.text);
  }

@@ -1,3 +1,5 @@
+> 2026-12-11：五區配置已整合本機洞窟與宅邸，正式以 [FIVE_AREAS.md](FIVE_AREAS.md) 為準。下文保留 PR #3 的規劃來源，後九房皆 planned 的敘述已過時。
+
 # Game structure - authoritative update, 2026-12-09
 
 This structure supersedes the earlier single eight-room Chapter 1 plan. Five parts, three rooms each: 15 rooms total. Abilities accumulate in this order:

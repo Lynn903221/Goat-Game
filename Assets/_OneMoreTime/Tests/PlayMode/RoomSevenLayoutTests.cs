@@ -127,21 +127,12 @@ public class RoomSevenLayoutTests {
   Assert.Greater(Vector3.Distance(positions[0],source.pool[0].transform.position),.2f);
  }
 
- [UnityTest]public IEnumerator FinishedDispatchedDeckSupportsTheGoatUntilItsLaunchPlateIsPressedAgain(){
-  yield return Load();var source=Dispatcher;
-  Place(new Vector2(source.activationPlate.transform.position.x,42.6f));Wait(1000);
-  var deck=source.pool[0];var endpoint=new Vector2(2.2f,60);
-  Assert.IsFalse(deck.InTransit);Assert.IsTrue(deck.Active);Assert.IsTrue(deck.solid.enabled);
-  Assert.IsTrue(deck.artwork.All(art=>art.enabled));
-  Assert.That(deck.solid.bounds.center.x,Is.EqualTo(endpoint.x).Within(.001f));
-  Assert.That(deck.solid.bounds.max.y,Is.EqualTo(endpoint.y).Within(.001f));
-  GroundAt(endpoint);Wait(100);
-  Assert.IsTrue(Player.Grounded);Assert.That(Vector2.Distance(endpoint,Player.Position),Is.LessThan(.05f));
-  Assert.IsTrue(deck.Active);Assert.AreEqual(Vector2.zero,deck.Delta);
-  Place(new Vector2(source.activationPlate.transform.position.x,42.6f));
-  Assert.IsTrue(deck.InTransit);Assert.IsTrue(deck.Active);
-  Assert.That(deck.solid.bounds.max.y,Is.EqualTo(45.5f).Within(.001f));
-  Assert.That(deck.transform.position.x,Is.InRange(1.2f,1.6f));
+ [UnityTest]public IEnumerator FinishedDispatchedDeckCountsDownFiveSecondsThenDisappears(){
+  yield return Load();var source=Dispatcher;Place(new Vector2(source.activationPlate.transform.position.x,42.6f));
+  var deck=source.pool[0];for(int i=0;i<1000&&deck.InTransit;i++)Wait(1);
+  Assert.IsFalse(deck.InTransit);Assert.IsTrue(deck.Active);Assert.That(deck.EndRemaining,Is.EqualTo(5).Within(.021f));
+  GroundAt(new Vector2(2.2f,60));Wait(100);Assert.IsTrue(Player.Grounded);Assert.IsTrue(deck.Active);Assert.That(deck.EndRemaining,Is.InRange(2.9f,3.1f));
+  Place(new Vector2(7.6f,42.6f));Wait(160);Assert.IsFalse(deck.Active);Assert.IsFalse(deck.solid.enabled);Assert.AreEqual(0,deck.EndRemaining);
  }
 
  [UnityTest]public IEnumerator TrapdoorRevealPausesRecordingPlayerAndEveryDeckThenRestoresTheCamera(){
@@ -216,7 +207,7 @@ public class RoomSevenLayoutTests {
    Assert.Greater(deck.transform.position.x,obstacle.bounds.max.x+.45f,"The empty deck passes the obstruction.");
    Assert.LessOrEqual(furthest,obstacle.bounds.min.x-Player.tuning.width/2+.02f,"Platform carry must not push the goat through the wall.");
   }
-  foreach(string name in new[]{"07 Upper west small deck","07 Upper middle small deck"})Assert.That(Box(name).bounds.max.y,Is.EqualTo(56.1f).Within(.001f));
+  Assert.That(Box("07 Upper west small deck").bounds.max.y,Is.EqualTo(58.1f).Within(.001f));Assert.That(Box("07 Upper middle small deck").bounds.max.y,Is.EqualTo(56.1f).Within(.001f));
   Assert.That(chapter.trapdoor.leftCollider.bounds.max.y,Is.EqualTo(62.7f).Within(.001f));
   Assert.That(Box("07 Exit shaft stepping deck").bounds.max.y,Is.EqualTo(63.7f).Within(.001f));
  }

@@ -42,12 +42,11 @@ public class CameraEquipmentTests {
 
  [UnityTest] public IEnumerator FilterAndFlashModulesFollowTheirOwnRoomAvailability(){
   MainGameProgress.BeginDebug();
-  yield return Load("Main_Room08",fixture:true);
-  var chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
-  Assert.IsTrue((CameraEquipment.For(chapter)&CameraModules.PastLens)!=0);
-  Assert.IsTrue((CameraEquipment.For(chapter)&CameraModules.Replay)!=0);
-  chapter.filterEnabled=false;
-  Assert.IsFalse((CameraEquipment.For(chapter)&CameraModules.PastLens)!=0);
+  yield return Load("Debug_Ability5");
+  var lab=Object.FindFirstObjectByType<AbilityLab>();lab.enabled=false;lab.replay.AutoTick=false;
+  Assert.IsTrue((CameraEquipment.For(lab)&CameraModules.PastLens)!=0);
+  Assert.IsTrue((CameraEquipment.For(lab)&CameraModules.Replay)!=0);
+  Assert.IsFalse((CameraEquipment.For(lab)&CameraModules.Flashlight)!=0,"Filter practice does not invent an uncollected photoflash");
   yield return Load("Debug_ChapterTwoFlashlight");
   var flashlight=Object.FindFirstObjectByType<ChapterTwoFlashlightPlaytest>();flashlight.AutoTick=false;
   Assert.AreEqual(CameraModules.Flashlight,CameraEquipment.For(flashlight));

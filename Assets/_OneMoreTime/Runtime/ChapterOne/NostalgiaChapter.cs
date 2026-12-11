@@ -107,7 +107,7 @@ public sealed class NostalgiaChapter:MonoBehaviour {
    if(GameUI.Button(new Rect(500,425,300,40),Guidance.HasNext?"下一頁：如何搭乘":"開始嘗試",true,"Enter"))AdvanceGuidance();
    GameUI.ControlText(new Rect(150,434,330,26),"教學中遊戲暫停 · Esc 關閉",14,GameUI.Muted);
   }
-  if(Complete){GameUI.Shade();GameUI.Frame(new Rect(210,110,540,330));GameUI.Text(new Rect(245,140,470,55),"第一大關完成！",34,GameUI.Gold);GameUI.Text(new Rect(245,212,470,110),$"三張風景，兩個年代，一段新的旅程。\n探索時間 {Mathf.FloorToInt(Elapsed/60)} 分 {Mathf.FloorToInt(Elapsed%60)} 秒\n年代切換 {Switches} 次 · 重試 {Deaths} 次",22);if(GameUI.Button(new Rect(245,365,470,42),"帶著照片回到主選單",true,"Enter"))SceneFlow.Load(0);}
+  if(Complete){GameUI.Shade();GameUI.Frame(new Rect(210,110,540,330));GameUI.Text(new Rect(245,140,470,55),"第一大關完成！",34,GameUI.Gold);GameUI.Text(new Rect(245,212,470,110),$"三張風景，兩個年代，一段新的旅程。\n探索時間 {Mathf.FloorToInt(Elapsed/60)} 分 {Mathf.FloorToInt(Elapsed%60)} 秒\n年代切換 {Switches} 次 · 重試 {Deaths} 次",22);if(GameUI.Button(new Rect(245,365,470,42),"前往第二大關 · 螢晶洞窟",true,"Enter"))SceneFlow.LoadSecondChapter();}
  }
 }
 }

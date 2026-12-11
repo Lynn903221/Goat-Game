@@ -14,7 +14,7 @@ public sealed class KeyBindingMenu {
   "向左 / Left", "向右 / Right", "向上・互動 / Up・Interact",
   "向下 / Down", "跳躍 / Jump", "重試 / Retry",
   "定格 / Shutter", "錄影・回放 / Record・Replay", "濾鏡 / Filter",
-  "倒播・暫停 / Reverse・Hold", "手電筒 / Flashlight (Ch. 2)", "暫停 / Pause"
+  "倒播・暫停 / Reverse・Hold", "閃光 / Photoflash (Area 4)", "暫停 / Pause"
  };
  public bool IsOpen { get; private set; }
  public GameAction? CapturingAction { get; private set; }
