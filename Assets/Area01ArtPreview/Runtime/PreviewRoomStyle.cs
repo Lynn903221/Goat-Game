@@ -1,0 +1,10 @@
+using System.Linq;using UnityEngine;using UnityEngine.InputSystem;using OneMoreTime;namespace Area01ArtPreview{
+[DefaultExecutionOrder(900)]public sealed class PreviewRoomStyle:MonoBehaviour{
+ public GameObject Overlay{get;private set;}public bool ShowingNew=>PreviewSession.NewArt;public int HiddenCount=>hidden.Length;
+ SpriteRenderer[] hidden=new SpriteRenderer[0];bool[] originals;Color background;MainRoom room;PreviewLibrary library;RoomStyle style;
+ public void Apply(RoomStyle data,PreviewLibrary source){room=GetComponent<MainRoom>();library=source;style=data;background=room.view.backgroundColor;var old=data.hiddenRoots.Select(p=>transform.Find(p)).Where(t=>t!=null).SelectMany(t=>t.GetComponentsInChildren<SpriteRenderer>(true)).Distinct().ToArray();hidden=old;originals=old.Select(r=>r.enabled).ToArray();Overlay=Instantiate(data.overlay,transform);Overlay.name="Area01 visual overlay (no collision)";foreach(var bg in Overlay.GetComponentsInChildren<PreviewBackdrop>(true))bg.view=room.view;SetArt(PreviewSession.NewArt);}
+ public void SetArt(bool value){PreviewSession.NewArt=value;if(Overlay==null)return;Overlay.SetActive(value);for(int i=0;i<hidden.Length;i++)if(hidden[i]!=null)hidden[i].enabled=value?false:originals[i];room.view.backgroundColor=value?new Color(.49f,.69f,.72f):background;}
+ void LateUpdate(){if(Overlay==null)return;var k=Keyboard.current;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew){foreach(var r in hidden)if(r!=null)r.enabled=false;}}
+ void OnGUI(){if(Overlay==null)return;var matrix=GUI.matrix;var color=GUI.color;var depth=GUI.depth;GUI.matrix=Matrix4x4.identity;GUI.color=Color.white;GUI.depth=-1000;var old=GUI.skin.font;if(library.font!=null)GUI.skin.font=library.font;float y=Screen.height-88;GUI.Box(new Rect(12,y,390,38),"");if(GUI.Button(new Rect(20,y+5,145,28),ShowingNew?"查看原版 F8":"查看新美術 F8"))SetArt(!ShowingNew);GUI.Label(new Rect(174,y+8,220,28),"第一區美術預覽｜原路線");GUI.skin.font=old;GUI.matrix=matrix;GUI.color=color;GUI.depth=depth;}
+}
+}

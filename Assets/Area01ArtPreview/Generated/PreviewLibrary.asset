@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20e6c6c8835194809b58b36bfcddfd52, type: 3}
+  m_Name: PreviewLibrary
+  m_EditorClassIdentifier: Area01ArtPreview.Runtime::Area01ArtPreview.PreviewLibrary
+  rooms:
+  - sceneName: Main_Room01
+    overlay: {fileID: 7788857538336114356, guid: dbd31044473cb475faf2e16d8e5ded1b, type: 3}
+    hiddenRoots:
+    - Entrance ground
+    - Checkpoint ledge
+    - Far bank
+    - Exit cliff
+    - Lower grass platform
+    - Middle grass platform
+    - Upper grass platform
+    - Dirt pillar - visual only
+    - Tutorial scenery
+    - Chapter 1 expansion scenery
+  - sceneName: Main_Room02
+    overlay: {fileID: 5336672821590336355, guid: 9386b3079b9444b3785ba272fbcd4768, type: 3}
+    hiddenRoots:
+    - Shutter approach
+    - Raised checkpoint ledge
+    - Exit bank
+    - Tutorial scenery
+    - Chapter 1 expansion scenery
+  - sceneName: Main_Room03
+    overlay: {fileID: 570377818162393858, guid: 3904533b0cb544b52989f3d069fa929b, type: 3}
+    hiddenRoots:
+    - Entrance ground
+    - Tall right cliff
+    - Lower plate terrace
+    - Left grass ledge
+    - First checkpoint grass
+    - Wood step at 14
+    - Right wood step at 16
+    - Short right step at 18.5
+    - Upper checkpoint grass
+    - Revised upper route/Far left upper grass
+    - Revised upper route/Middle upper grass
+    - Revised upper route/Left route wood step
+    - Revised upper route/High left grass
+    - Revised upper route/High middle grass
+    - Revised upper route/Upper right wood step
+    - Upper cliff extension
+    - Tutorial scenery
+    - Chapter 1 expansion scenery
+  font: {fileID: 12800000, guid: e45bf12f015314c218edcb914f6fda88, type: 3}

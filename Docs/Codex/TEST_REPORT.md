@@ -1069,3 +1069,8 @@ HTTP server：`python3 -m http.server 8765 --bind 127.0.0.1 --directory Artifact
 - PASS: `unity command run_tests --mode playmode --filter WorldOneArtTests --async_tests --format json`: 3 passed / 0 failed, duration 0.35s. Checks full-repeat phase equivalence on both axes, negative/high travel (-1000 to 2000), camera coverage and existing animation/respawn behaviors.
 - PASS: actual camera render inspected with both wrap boundaries centered (`Artifacts/Logs/background-loop-wrap.png`). Edge overlap avoids a hard image cut; overlapping scenery has a soft mist-like blend in the joining strips.
 - NOT RUN: standalone build; extended human gameplay session.
+
+
+# 2026-12-12 — Independent forest-area art preview
+
+Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.

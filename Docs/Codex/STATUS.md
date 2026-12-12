@@ -890,3 +890,8 @@ Replaced the rejected opening poses: horizontal goat silhouette, no upright tors
 
 ### 2026-11-17 — Gameplay-looping forest background
 Added ForestWaterfallLoop.png and OneMoreTime/Looping Forest shader. The background prefab now repeats in both axes with adjustable parallax, repeat size and edge overlap, and no climb bounds. Original scenic image retained. Debug preview Up/Down scrolling is unlimited. PASS: 3/3 WorldOneArtTests in real Unity Play mode; actual camera render checked with both wrap boundaries in view. Usage: WORLD_ONE_ART.md; exact built-in imagegen prompt: BACKGROUND_LOOP_PROMPT.md.
+
+
+# 2026-12-12 — Independent forest-area art preview
+
+Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.
