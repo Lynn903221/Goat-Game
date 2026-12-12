@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "duration": 10.47,
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.AllThreeRoomsToggleWithoutChangingCollisionTuningOrMechanisms",
+      "Status": "Passed",
+      "Duration": 1.130575,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.LegacyRoomTwoFixtureHasSameOutcomeInOriginalAndPreview",
+      "Status": "Passed",
+      "Duration": 0.2477687,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.PreviewBootLoadsOfficialForestAndWaterActuallyAnimates",
+      "Status": "Passed",
+      "Duration": 3.124921,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomOneOriginalTraversalFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0842226,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomThreeOriginalShuttleFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.1891172,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomThreeOriginalTimerFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0753956,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomTwoCurrentClearanceReachesCheckpointWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0648607,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.TourTests.KeyboardMouseControlsDoNotReachGameplay",
+      "Status": "Passed",
+      "Duration": 0.2179094,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.TourTests.ThreeRoomsBoundsPanDragZoomGridAndFreeze",
+      "Status": "Passed",
+      "Duration": 1.7219934,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.TourTests.WaterPauseStepResumeAndPlayerRestoration",
+      "Status": "Passed",
+      "Duration": 3.5915883,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

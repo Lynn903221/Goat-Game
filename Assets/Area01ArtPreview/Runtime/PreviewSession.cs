@@ -2,11 +2,15 @@ using System.Linq;using UnityEngine;using UnityEngine.SceneManagement;using Unit
 namespace Area01ArtPreview{
 // Scoped presentation session. It never changes campaign data, collisions or controller settings.
 public static class PreviewSession{
- public static PreviewLibrary Library{get;private set;}public static bool NewArt=true;
- [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]static void Reset(){Library=null;NewArt=true;SceneManager.sceneLoaded-=Loaded;SceneManager.sceneLoaded+=Loaded;}
- public static void Begin(PreviewLibrary library){Library=library;NewArt=true;MainGameProgress.StartOver();GameStructure.StartArea(1);}
- public static void End(){Library=null;NewArt=true;}
- public static void Attach(PreviewLibrary library){Library=library;Loaded(SceneManager.GetActiveScene(),LoadSceneMode.Single);}
- static void Loaded(Scene scene,LoadSceneMode mode){if(Library==null)return;var style=Library.rooms.FirstOrDefault(r=>r.sceneName==scene.name);if(style==null){Library=null;return;}var room=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<MainRoom>(true)).FirstOrDefault();if(room==null||room.GetComponent<PreviewRoomStyle>()!=null)return;room.gameObject.AddComponent<PreviewRoomStyle>().Apply(style,Library);}
+ public static PreviewLibrary Library{get;private set;}public static bool NewArt=true;static bool tourRequested;
+ [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]static void Reset(){Library=null;NewArt=true;tourRequested=false;SceneManager.sceneLoaded-=Loaded;SceneManager.sceneLoaded+=Loaded;}
+ public static void Begin(PreviewLibrary library){Library=library;NewArt=true;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+tourRequested=true;
+#endif
+MainGameProgress.StartOver();GameStructure.StartArea(1);}
+ public static void End(){Library=null;NewArt=true;tourRequested=false;}
+ public static void Attach(PreviewLibrary library){tourRequested=false;Library=library;Loaded(SceneManager.GetActiveScene(),LoadSceneMode.Single);}
+ static void Loaded(Scene scene,LoadSceneMode mode){if(Library==null)return;var style=Library.rooms.FirstOrDefault(r=>r.sceneName==scene.name);if(style==null){Library=null;tourRequested=false;return;}var room=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<MainRoom>(true)).FirstOrDefault();if(room==null||room.GetComponent<PreviewRoomStyle>()!=null)return;room.gameObject.AddComponent<PreviewRoomStyle>().Apply(style,Library);if(tourRequested)room.gameObject.AddComponent<PreviewTour>().Configure(room,Library);}
 }
 }

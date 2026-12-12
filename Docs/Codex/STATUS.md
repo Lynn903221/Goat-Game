@@ -895,3 +895,8 @@ Added ForestWaterfallLoop.png and OneMoreTime/Looping Forest shader. The backgro
 # 2026-12-12 — Independent forest-area art preview
 
 Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.
+
+
+# 2026-12-12 — Preview-only area touring tools
+
+Explicit preview entry injects development-only PreviewTour: free camera, actual three-room list, roomBounds overview, waypoint jumps, 1u grid, separate room simulation and imported water clock. Full viewport only during browsing; returning restores source input/camera/ticking. Real PlayMode 10/10 PASS (7 previous +3 touring), including injected Input System keyboard/mouse events; three composited Game screenshots. Original3080 Assets/Packages baseline hashes unchanged. No whole-room2/3 solution, release/Web/device or extended physical mouse claim. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview/Tour. No push/publication.
