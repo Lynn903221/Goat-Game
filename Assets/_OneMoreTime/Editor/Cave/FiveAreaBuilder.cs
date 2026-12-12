@@ -14,7 +14,7 @@ public static partial class CaveRoomBuilder {
   if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play before rebuilding.");
   for(int i=0;i<SceneManager.sceneCount;i++)if(SceneManager.GetSceneAt(i).isDirty)throw new InvalidOperationException("Save open scenes before rebuilding.");
   if(string.IsNullOrEmpty(SceneManager.GetActiveScene().path))EditorSceneManager.OpenScene(Root+"/Scenes/MainMenu.unity");
-  Directory.CreateDirectory(CampaignFolder);AssetDatabase.Refresh();layer=DemoBuilder.GetLayer();
+  Directory.CreateDirectory(CampaignFolder);AssetDatabase.Refresh();layer=DemoBuilder.GetLayer();ImportCaveTiles();
   for(int area=3;area<=4;area++)for(int n=1;n<=3;n++)BuildAreaRoom(area,n);
   ConfigureFiveAreas();AssetDatabase.SaveAssets();AssetDatabase.Refresh();
   EditorSceneManager.OpenScene(Root+"/Scenes/MainMenu.unity");
@@ -31,8 +31,8 @@ public static partial class CaveRoomBuilder {
    var goat=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/Prefabs/Player.prefab"),scene);goat.transform.SetParent(root);room.player=goat.GetComponent<PlayerMotor2D>();room.player.worldMask=1<<layer;room.player.tuning=AssetDatabase.LoadAssetAtPath<PlayerTuning>(Root+"/Config/AdventurePlayerTuning.asset");room.visual=goat.GetComponentInChildren<PlayerVisual>();
    var ghost=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/Prefabs/FreezeEcho.prefab"),scene);ghost.transform.SetParent(root);room.echo=ghost.GetComponent<EchoSurface>();
    var camera=new GameObject("Campaign camera");camera.transform.SetParent(root);room.view=camera.AddComponent<Camera>();room.view.orthographic=true;room.view.orthographicSize=6;room.view.tag="MainCamera";room.view.backgroundColor=area==3?new Color(.025f,.035f,.065f):new Color(.06f,.045f,.055f);camera.AddComponent<AudioListener>();
-   if(area==3){if(number==1)CavernEntrance();else if(number==2)CavernTower();else CavernFinale();}
-   else {var e=g.AddComponent<CaveExploration>();room.exploration=e;e.room=room;e.startsWithFlash=number>1;
+   if(area==3){BuildPair(number);}
+   else {var e=g.AddComponent<CaveExploration>();room.exploration=e;e.room=room;e.startsWithFlash=true;
     if(number==1)ManorEntrance(e);else if(number==2)ManorHall(e);else ManorFinale(e);
     e.fog=g.GetComponentsInChildren<CaveFog>();e.chandeliers=g.GetComponentsInChildren<CaveChandelier>();
     e.flashLight=Image("Flash illumination",room.spawn,new Vector2(24,24),"AmberGlow",69,Color.clear).GetComponent<SpriteRenderer>();
@@ -44,45 +44,13 @@ public static partial class CaveRoomBuilder {
    EditorSceneManager.SaveScene(scene,path);
   }finally{if(!loaded)EditorSceneManager.CloseScene(scene,true);if(previous.IsValid()&&previous.isLoaded)SceneManager.SetActiveScene(previous);}
  }
- static void Route(Node[] nodes){
-  for(int i=0;i<nodes.Length;i++){var n=nodes[i];Platform("Route "+i+" "+n.kind,n.x,n.y,n.w,n.kind);Crystal(new Vector2(n.x-.6f,n.y+.35f),.6f);
-   if(n.kind=='K')Checkpoint(new Vector2(n.x,n.y));
-   if(n.kind=='M'&&i+1<nodes.Length){Mushroom(new Vector2(n.x,n.y),new Vector2(nodes[i+1].x,nodes[i+1].y));Glow(new Vector2(n.x,n.y+1),7);}
-  }
- }
  static void Goal(Vector2 p){room.goal=new Rect(p.x-1,p.y,2,3);Door(p);}
- static void CavernEntrance(){
-  room.roomTitle="回放停格橋";room.lesson="錄下經過發光感應台的路線，回放到感應台時按住 [Shift]，維持水晶橋。短按 [Shift] 切換方向。";
-  room.bounds=new Rect(-5,-8,78,34);
-  Route(new[]{N(2,0,'K',7),N(8,0,'M'),N(15,4,'S',5),N(20,4,'M'),N(27,9,'K',7),N(34,9,'F',3),N(39,9,'C',4),N(58,9,'K',10),N(65,9,'R',5)});
-  MemoryGate(new Rect(37.5f,8.8f,3,2),new Rect(42,8.6f,11,.4f),true,true,false,0);
-  Hazard(new Rect(41,-2,13,1),false,true);Goal(new Vector2(66,9));
-  CaveBackdrop(0,70,10);
- }
- static void CavernTower(){
-  room.roomTitle="逆向回聲高塔";room.lesson="記錄攀上高塔再返回的路線；短按 [Shift] 倒播，讓錄影由右向左經過逆向感應台，開啟石門。定格與錄影可共存。";
-  room.spawn=new Vector2(48,19);room.bounds=new Rect(42,10,91,57);
-  Route(new[]{N(48,19,'K',7),N(54,19,'M'),N(60,24,'C',5),N(65,24,'M'),N(72,29,'S',5),N(78,29,'M'),N(85,34,'K',7),N(91,34,'R',4),N(97,36.5f,'C',4),N(103,39,'K',6),N(110,39,'F',4),N(116,36,'R',5),N(123,36,'K',8)});
-  var fall=Hazard(new Rect(70,36,2,1),true,false);fall.triggerDistance=5;
-  MemoryGate(new Rect(94.8f,36.2f,4.4f,2.5f),new Rect(119.5f,30,.7f,16),false,false,true,8);
-  Star(new Vector2(91,36));Goal(new Vector2(125,36));CaveBackdrop(44,130,32);
- }
- static void CavernFinale(){
-  room.roomTitle="螢火逆行石門";room.lesson="左路錄影踏板、右路前往石門；倒播經過左側金色感應台，石門開啟十秒。定格可留在右路，R 保留兩份記憶。";
-  room.roomNumber=5;room.spawn=new Vector2(92,35);room.bounds=new Rect(55,25,94,42);
-  Route(new[]{N(92,35,'K',7),N(99,35,'M'),N(106,39,'C'),N(111,41,'M'),N(117,45,'S'),N(122,47,'C'),N(126,49.5f,'R',4),N(132,53.5f,'R',5),N(138,53.5f,'K',7)});
-  BuildFinale();
-  // The former single-memory workaround becomes an ordinary fixed foothold.
-  Object.DestroyImmediate(room.resonance);room.resonance=null;
-  var support=root.Find("Resonant crystal support");if(support!=null){support.GetComponent<BoxCollider2D>().enabled=true;support.GetComponent<SpriteRenderer>().color=Color.white;}
-  var old=room.timedGate;var gate=old.gameObject.AddComponent<CaveMemoryGate>();gate.sensor=new Rect(62.5f,44.8f,3,2);gate.requiresBackward=true;gate.lingerSeconds=10;gate.solid=old.solid;gate.graphic=old.graphic;gate.sensorGraphic=old.plate.graphic;Object.DestroyImmediate(old);room.timedGate=null;
-  Goal(new Vector2(139,53.5f));CaveBackdrop(56,147,44);
- }
  static void ManorEntrance(CaveExploration e){
   RoomSix(e);
+  Object.DestroyImmediate(e.chest.gameObject);Object.DestroyImmediate(root.Find("Camera lens").gameObject);e.chest=null;
   // Keep the old-house puzzle and remove the repeated entrance mushroom well.
   foreach(Transform child in root.Cast<Transform>().ToArray())if(child.name.StartsWith("Mushroom well")||child.name.StartsWith("Blue well")||child.GetComponent<CaveMushroom>()!=null||child.name=="Fluorescent mushroom"||child.name=="Arrival")Object.DestroyImmediate(child.gameObject);
-  room.spawn=new Vector2(11.5f,51);room.bounds=new Rect(5,44,118,28);room.roomTitle="閃光舊宅";room.lesson="取得閃光後驅散迷霧；定格、錄影與進階回放繼續可用。";
+  room.spawn=new Vector2(11.5f,51);room.bounds=new Rect(5,44,118,28);room.roomTitle="閃光舊宅";room.lesson="使用閃光驅散迷霧，定格、錄影與進階回放繼續可用。";
   Platform("Manor entry safe floor",14,51,10,'R');
  }
  static void ManorHall(CaveExploration e){
@@ -105,7 +73,7 @@ public static partial class CaveRoomBuilder {
   gate.solid=g.AddComponent<BoxCollider2D>();gate.solid.size=body.size;
   gate.graphic=g.AddComponent<SpriteRenderer>();gate.graphic.sprite=PresentationBuilder.White();gate.graphic.drawMode=SpriteDrawMode.Tiled;gate.graphic.size=body.size;
   gate.sensorGraphic=Shape(held?"HOLD sensor":"REVERSE sensor",sensor.center,new Vector2(sensor.width,.16f),GameUI.Mint,7).GetComponent<SpriteRenderer>();
-  var label=new GameObject("Crystal instruction");label.transform.SetParent(root);label.transform.position=new Vector2(sensor.center.x,sensor.yMax+1);var text=label.AddComponent<TextMesh>();text.text=held?"HOLD":"REVERSE";text.font=PresentationBuilder.Font;text.fontSize=28;text.characterSize=.06f;text.anchor=TextAnchor.MiddleCenter;text.GetComponent<MeshRenderer>().sharedMaterial=PresentationBuilder.Font.material;
+  var label=new GameObject("Crystal instruction");label.transform.SetParent(root);label.transform.position=new Vector2(sensor.center.x,sensor.yMax+1);var text=label.AddComponent<TextMesh>();text.text=held?"HOLD":backwards?"REVERSE":"7 s";text.font=PresentationBuilder.Font;text.fontSize=28;text.characterSize=.06f;text.anchor=TextAnchor.MiddleCenter;text.GetComponent<MeshRenderer>().sharedMaterial=PresentationBuilder.Font.material;
   gate.ResetState();
  }
  static void CaveBackdrop(float left,float right,float y){for(float x=left;x<right;x+=9)Image("Distant mineral shelf",new Vector2(x,y+8),new Vector2(14,9),"Rock",-25,new Color(.23f,.29f,.43f));}

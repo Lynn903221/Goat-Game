@@ -5,6 +5,7 @@ public sealed class CaveWorldMemory : RewindParticipant {
  public CaveRoom room;
  public override bool HasTransformHistory=>false;
  sealed class State {
+  public CaveJourney.State journey;
   public CaveHazard.RewindState[] hazards;
   public CaveMushroom.RewindState[] mushrooms;
   public CaveCrumble.RewindState[] crumbles;
@@ -20,10 +21,11 @@ public sealed class CaveWorldMemory : RewindParticipant {
   for(int i=0;i<s.gates.Length;i++)s.gates[i]=room.memoryGates[i].Capture();
   if(room.timedGate!=null)s.gate=room.timedGate.CaptureRewind();
   if(room.exploration!=null)s.exploration=room.exploration.CaptureRewind();
+  if(room.journey!=null)s.journey=room.journey.Capture();
   return s;
  }
  public override void Restore(object value){
-  var s=(State)value;
+  var s=(State)value;room.journey?.Restore(s.journey);
   for(int i=0;i<s.gates.Length;i++)room.memoryGates[i].Restore(s.gates[i]);
   for(int i=0;i<s.hazards.Length;i++)room.hazards[i].RestoreRewind(s.hazards[i]);
   for(int i=0;i<s.mushrooms.Length;i++)room.mushrooms[i].RestoreRewind(s.mushrooms[i]);

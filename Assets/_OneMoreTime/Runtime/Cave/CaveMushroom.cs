@@ -1,7 +1,7 @@
 using UnityEngine;
 namespace OneMoreTime {
 public sealed class CaveMushroom : MonoBehaviour {
- public Vector2 launchVelocity=new Vector2(7,18);
+ public float flightTime;public Vector2 launchVelocity=new Vector2(7,18);
  public BoxCollider2D contact;
  public SpriteRenderer cap;
  public bool ceilingMounted;
@@ -15,7 +15,9 @@ public sealed class CaveMushroom : MonoBehaviour {
   bool crossed=!ceilingMounted&&player.Velocity.y<=0&&previous.y>=b.max.y-.08f&&p.y<=b.max.y&&Mathf.Abs(p.x-b.center.x)<b.extents.x+player.tuning.width/2;
   if(!overlap&&!crossed){touching=false;return false;}
   if(!ceilingMounted&&(player.Velocity.y>0||previous.y<b.min.y-.1f))return false;
-  if(touching)return false;touching=true;pulse=.3f;Bounces++;player.Launch(launchVelocity);return true;
+  if(touching)return false;touching=true;pulse=.3f;Bounces++;var velocity=launchVelocity;
+  if(flightTime>0)velocity.x+=(transform.position.x-p.x)/flightTime;
+  player.Launch(velocity);return true;
  }
  public struct RewindState {public bool touching;public float pulse;public int bounces;}
  public RewindState CaptureRewind()=>new RewindState{touching=touching,pulse=pulse,bounces=Bounces};

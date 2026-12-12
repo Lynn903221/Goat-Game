@@ -49,7 +49,7 @@ public sealed class RewindPlaytest:MonoBehaviour {
  }
  void FixedUpdate(){if(AutoTick){Step(input.Consume(),qHeld,directionPressed,KeyBindings.IsHeld(GameAction.ReplayDirection));directionPressed=false;}}
  public void SetPaused(bool paused){Paused=paused;if(!paused&&Controls.IsOpen)Controls.Close();holdTime=0;holdTriggered=true;qWasHeld=qHeld=false;directionPressed=false;shiftTracking=false;PlaybackHeld=false;input.Clear();KeyBindings.SuppressUntilRelease();}
- public void Step(InputFrame command,bool rewindHeld,bool toggleDirection=false,bool holdPlayback=false,EchoSurface fallbackSupport=null){
+ public void Step(InputFrame command,bool rewindHeld,bool toggleDirection=false,bool holdPlayback=false,EchoSurface fallbackSupport=null,float reverseRate=1){
   if(Paused)return;
   additionalPlateSource=fallbackSupport;
   HandleKey(rewindHeld);
@@ -64,7 +64,7 @@ public sealed class RewindPlaytest:MonoBehaviour {
   }
   if(command.retry){Retry();return;}
   Vector2 oldEcho=echo.Active?echo.Pose.position:Vector2.zero;
-  if(State==Mode.Playing&&!PlaybackHeld){playbackTime=Mathf.Clamp(playbackTime+(PlaybackBackwards?-StepSeconds:StepSeconds),0,Memory.Duration);ShowEcho(Memory.Sample(playbackTime));if(PlaybackBackwards?playbackTime<=0:playbackTime>=Memory.Duration)State=Mode.Ready;}
+  if(State==Mode.Playing&&!PlaybackHeld){playbackTime=Mathf.Clamp(playbackTime+(PlaybackBackwards?-StepSeconds*reverseRate:StepSeconds),0,Memory.Duration);ShowEcho(Memory.Sample(playbackTime));if(PlaybackBackwards?playbackTime<=0:playbackTime>=Memory.Duration)State=Mode.Ready;}
   EvaluatePlate();
   foreach(var p in platforms){if(AwaitingReplay&&p.affectedByRewind)p.HoldFrame();else p.Tick(StepSeconds);}
   bool replayCrates=recordedCrates&&Memory!=null&&echo.Active&&(State==Mode.Playing||State==Mode.Ready);

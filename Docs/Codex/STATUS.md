@@ -1,3 +1,43 @@
+## 2026-12-13 洞窟配樂音量與水滴聲
+
+洞窟三場景移除定時播放的 Drop 水滴聲。Deep Stone Pulse 直接使用 GameAudio.MusicVolume，預設 0.22，取代上一版的 0.0726。保留暫停時降至 35% 和互動音效。
+
+## 2026-12-13 洞窟配樂 Deep Stone Pulse
+
+Area03_Room01–03（7.1 至 9.2）和場景生成器改用 Assets/_OneMoreTime/Audio/Cavern/Deep Stone Pulse.mp3。原檔未剪輯，按原曲與舊曲的整體響度差將洞窟配樂增益設為 0.33。沿用每個場景從頭播放、循環及暫停降音量的設定，原 Grotto.wav 留存。
+
+## 2026-12-13 洞穴鏡頭即時跟隨
+
+第三區六房鏡頭直接跟隨山羊畫面位置，水平置中，鏡頭中心比腳底高 1.5 個世界單位。跳躍、下落及回溯同步。保留地圖邊界與 8.2、9.1 的首次壓板展示，取消井口和宅邸的自動調高或降低。
+
+## 2026-12-13 逆流之晶石門修正
+
+Area03_Room01 的 7.2 現在接受從井口兩岸開始的錄影。倒放分身帶黃晶回到井口高度時，右側石門開啟並顯示提示。保留原本倒放暫停登高的教學條件。
+
+## 2026-12-12 洞窟鏡頭修正
+
+套用於 Area03_Room01–03 的 7.1 至 9.2。取消瞬間速度預判，水平平滑跟隨，普通跳躍時保持落地層的取景高度，跨層時再跟進。保留黃晶井口、宅邸及壓板展示構圖。主選單 → 五區選關 → 洞窟。Unity 選定 PlayMode 91/91，EditMode 36/36。最新網頁版見 BUILD.md。
+
+# 2026-12-12 洞穴三輪調整完成
+
+以本節為準。第三區的三個正式場景 Area03_Room01–03 每個包含兩段。開啟 Assets/_OneMoreTime/Scenes/MainMenu.unity → 五區選關 / 玩法測試 → 五區選關 → 洞窟。點房號為獨立練習。關卡攻略與預設鍵位見 LEVELS.md。
+
+1. 加入分段教學、倒放踏點減速、可停腳的連彈路線、重生條件和過關檢查。限時門由左路分身觸發，右路需踩定格分身登高。
+2. 增加洞頂、分層洞壁、蘑菇、水滴、晶石光線、舊宅書櫃與瓦礫。調整井口、機關和室內取景。
+3. 整合原創配樂與音效、播放進度與方向、光圈提示、分段淡入、石像與星光回饋、限時門倒數、收集結算。已重建 WebGL，ZIP 與試玩方式見 BUILD.md。
+
+PASS　PlayMode 指定回歸 90/90，EditMode 36/36，三段路線零死亡且全收集。網頁版在 Chrome 抽測，未做真人全程試玩。FAIL　舊版 CaveRoomTests 另跑 11/15，與未修改備份相同。未推送或發布。
+
+# 2026-12-12 洞穴 7.1–9.2
+
+完成第三區三個雙段場景與第四區第一房的閃光繼承。入口為 Assets/_OneMoreTime/Scenes/MainMenu.unity → 五區選關 → 點洞窟區名連玩。詳見 FIVE_AREAS.md 最新段落。開工備份在 /Users/cpcap/Goat-Game-Backups/cavesix-4wzuYj/pre.tgz，含 Assets、Packages、ProjectSettings、Docs。URP 原修改、Recovery 與場景 GUID 已核對保留。
+
+- PASS　Unity 6000.6.0f1 Pipeline 編譯及生成，證據 Artifacts/QA/CaveSix/final-build.log。
+- PASS　FiveAreaCampaignTests 11/11、FiveAreaRouteTests 4/4。SevenFullRoute、EightFullRoute、NineFullRoute 各自從正式出生點使用固定步進輸入，零死亡到達出口，驗證下一場景載入。測試直接呼叫互動方法取得道具，另有鍵位測試。CampaignTransitionsAcrossAllSixNewRooms 的前三場直接呼叫 Advance，只驗證流程隔離。
+- PASS　EditMode 36/36，edit.xml。相機畫面抽查見 index.html 和 room71.png 至 room92.png。已調整井口取景、黃晶辨識度與蘑菇落點。git diff --check 通過。
+- FAIL　擴大 PlayMode 98/102，final.xml。單獨解壓修改前備份用 Unity 批次跑 CaveRoomTests 亦為 11/15，baseline.xml 的四個失敗名稱與本次相同。三項預期舊版單記憶，一項要求已停用的 Cave_Room01 能從建置清單載入。本次未改舊七房場景或啟用其入口。
+- NOT RUN　真人完整流程、初玩耗時、完整 HUD 及瀏覽器驗收。本輪未重建 Web、推送或發布。下一步建議測試倒放暫停時機和左右分流提示。
+
 # 2026-12-11 — 五區 Web 重建與推送準備
 
 使用者追加授權「先重新建置，然後再 push」。本段取代下方舊日期段落的本輪不建 Web／不推送狀態；未授權更新 itch.io。
