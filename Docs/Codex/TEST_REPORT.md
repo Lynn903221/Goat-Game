@@ -1,3 +1,11 @@
+## 2026-12-13 暫停選單與技能教學
+
+Unity Pipeline EditMode 38/38 PASS，PlayMode 選測 93/93 PASS。Chrome 960×540 實測森林、瀑布、洞窟、宅邸的暫停畫面。洞窟 3-3 點選五個教學頁，調整音量，將倒放從 Right Shift 改成 B，Esc 返回後教學與遊戲 HUD 均同步更新。可繼續遊戲並再次暫停。未逐房測試。證據見 Artifacts/QA/Pause 的 edit.xml、final.xml、check.log、areas.log 和截圖。
+
+## 2026-12-13 音量設定
+
+Unity Pipeline EditMode 37/37 PASS，PlayMode 選測 93/93 PASS。Chrome 主選單調至音樂 49%、音效 36%，重新載入後保留兩值。拖動音樂至 0% 後主選單、洞窟 Web Audio 峰值均為 0。洞窟暫停設定改為音樂 79%、音效 0% 後音樂峰值 0.0943。未單獨量測音效輸出。證據見 Artifacts/QA/Volume 的 edit.xml、final.xml、check.log 和截圖。
+
 ## 2026-12-13 洞窟配樂音量與水滴聲
 
 Unity Pipeline PlayMode 21/21 PASS。音量斷言修正前實測 0.0726，修正後符合 MusicVolume 0.22。Chrome 逐一進入 3-1、3-2、3-3，待機 7.5 秒，Web Audio 均有 236.47 秒循環曲，音樂峰值 0.09686，未觸發 1 秒水滴音效。3-3 舊版峰值 0.03196，另有三次水滴聲。證據見 Artifacts/QA/CaveMix 的 red.xml、final.xml、baseline.log、scene0.log、scene1.log、after.log。未測使用者 Arc 的喇叭輸出。

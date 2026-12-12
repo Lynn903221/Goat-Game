@@ -25,8 +25,11 @@ public sealed class RewindPlaytestHUD {
    if(screen.z>0&&room.view.pixelRect.Contains(new Vector2(screen.x,screen.y))){var p=GUI.matrix.inverse.MultiplyPoint3x4(new Vector3(screen.x,Screen.height-screen.y,0));Ring(new Vector2(p.x,p.y),room.HoldProgress);}
   }
   if(room.Paused&&room.Controls.IsOpen){room.Controls.Draw();return;}
-  if(room.Paused){GameUI.Shade();GameUI.Frame(new Rect(300,65,360,425));GameUI.Text(new Rect(330,87,300,40),room.pauseTitle,26);if(GameUI.Button(new Rect(330,150,300,45),"Resume",true))room.SetPaused(false);if(GameUI.Button(new Rect(330,207,300,45),"Options / Key Bindings"))room.Controls.Open();if(GameUI.Button(new Rect(330,264,300,45),"Reset"))room.ResetFromPause();if(GameUI.Button(new Rect(330,321,300,45),"Back to main menu"))SceneFlow.Load(0);
-   if(room.Paused){CameraEquipment.Draw(new Rect(314,390,136,88),room);if(MainGameProgress.IsMainJourney&&room.GetComponent<MainRoom>()!=null)GameUI.PauseDeathCounter(new Vector2(642,476),MainGameProgress.DeathCount);}
+  if(room.Paused){
+   switch (room.Controls.Pause.Draw(room, room.Controls, room.pauseTitle, MainGameProgress.IsMainJourney && room.GetComponent<MainRoom>() != null)) {
+    case PauseScreen.Command.Resume: room.SetPaused(false); break;
+    case PauseScreen.Command.Reset: room.ResetFromPause(); break;
+   }
   }
  }
  void Film(){

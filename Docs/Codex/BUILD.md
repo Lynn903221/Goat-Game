@@ -1,3 +1,11 @@
+## 2026-12-13 暫停選單與技能教學
+
+Unity Pipeline WebGL 0B2D88449D2B6DEE 建置成功，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Pause-20261213.zip 通過 CRC 與逐檔 SHA-256 比對。未發布。
+
+## 2026-12-13 音量設定
+
+Unity Pipeline WebGL DEF76FDC0242E525 建置成功，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Volume-20261213.zip 通過 CRC 與逐檔 SHA-256 比對。未發布。
+
 ## 2026-12-13 洞窟配樂音量與水滴聲
 
 WebGL 50497CB54FEFE35B，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Cave-Mix-20261213.zip 已驗證 CRC 與逐檔內容。

@@ -181,12 +181,11 @@ public sealed class MainRoom : MonoBehaviour {
   shutter?.DrawOverlay();
   GameUI.Begin(font);
   if(Paused&&Controls.IsOpen){Controls.Draw();return;}
-  if(Paused){GameUI.Shade();GameUI.Frame(new Rect(300,65,360,425));GameUI.Text(new Rect(330,87,300,40),"Paused",30);
-   if(GameUI.ControlButton(new Rect(330,150,300,45),"Continue",true,"Esc"))SetPaused(false);
-   if(GameUI.Button(new Rect(330,207,300,45),"Options / Key Bindings"))Controls.Open();
-   if(GameUI.Button(new Rect(330,264,300,45),"Reset"))ResetFromPause();
-   if(GameUI.Button(new Rect(330,321,300,45),"Main menu"))SceneFlow.Load(0);
-   if(Paused){CameraEquipment.Draw(new Rect(314,390,136,88),this);if(MainGameProgress.IsMainJourney)GameUI.PauseDeathCounter(new Vector2(642,476),MainGameProgress.DeathCount);}
+  if(Paused){
+   switch (Controls.Pause.Draw(this, Controls, "旅人手冊", MainGameProgress.IsMainJourney)) {
+    case PauseScreen.Command.Resume: SetPaused(false); break;
+    case PauseScreen.Command.Reset: ResetFromPause(); break;
+   }
   }
   if(Phase==RoomPhase.Complete){GameUI.Text(new Rect(230,200,500,55),"To be continued",32,GameUI.Cream,TextAnchor.MiddleCenter);
    if(GameUI.Button(new Rect(330,300,300,42),"Main menu",true))SceneFlow.Load(0);

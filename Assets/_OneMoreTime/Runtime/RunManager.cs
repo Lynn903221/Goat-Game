@@ -95,16 +95,12 @@ public sealed class RunManager : MonoBehaviour {
   if(GameUI.Dialogue(ControlPrompt.Format(AbilityTutorial.Pages(Relic.Kind)[AbilityPage]),AbilityPage==AbilityTutorial.Pages(Relic.Kind).Length-1?"看操作示範":"下一句",20))AdvanceAbilityDialogue();
  }
  void DrawPause(){
-  GameUI.Shade();GameUI.Frame(new Rect(252,42,456,478));GameUI.Text(new Rect(286,100,388,45),"暫停",28);
-  if(GameUI.ControlButton(new Rect(286,150,388,40),"繼續旅程",true,"Esc"))SetPaused(false);
-  if(GameUI.ControlButton(new Rect(286,196,388,40),"保留記憶重試",false,"R"))ResetRun();
-  if(GameUI.Button(new Rect(286,242,388,40),"重設（立即死亡）"))ResetFromPause();
-  if(GameUI.Button(new Rect(286,288,388,40),"按鍵設定 / Key Bindings"))Controls.Open();
-  if(GameUI.Button(new Rect(286,334,388,40),"回到主選單"))SceneFlow.Load(0);
-  GameUI.Divider(286,392,388);GameUI.Text(new Rect(420,412,52,25),"音樂",15,GameUI.Muted);GameUI.Text(new Rect(420,457,52,25),"音效",15,GameUI.Muted);
-  GameAudio.MusicVolume=VolumeSlider(new Rect(480,413,190,25),GameAudio.MusicVolume);GameAudio.EffectsVolume=VolumeSlider(new Rect(480,458,190,25),GameAudio.EffectsVolume);
-  if(State==FlowState.Paused)CameraEquipment.Draw(new Rect(270,416,136,88),this);
+   switch (Controls.Pause.Draw(this, Controls, "記憶練習")) {
+    case PauseScreen.Command.Resume: SetPaused(false); break;
+    case PauseScreen.Command.Reset: ResetFromPause(); break;
+    case PauseScreen.Command.Retry: ResetRun(); break;
+   }
+
  }
- float VolumeSlider(Rect r,float value){GameUI.Panel(new Rect(r.x,r.y+10,r.width,4),GameUI.Border);GameUI.Panel(new Rect(r.x,r.y+10,r.width*value,4),GameUI.Gold);var invisible=new GUIStyle(GUIStyle.none);value=GUI.HorizontalSlider(r,value,0,1,invisible,invisible);GameUI.Panel(new Rect(r.x+(r.width-10)*value,r.y+4,10,16),GameUI.Cream);return value;}
 }
 }

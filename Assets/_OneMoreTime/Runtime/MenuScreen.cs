@@ -31,7 +31,7 @@ public sealed class MenuScreen:MonoBehaviour {
   if(GameUI.Button(new Rect(60,334,300,43),ending?"再玩一次":"開始旅程",true,"Enter"))StartJourney();
   if(GameUI.Button(new Rect(60,389,300,36),"五區選關 / 玩法測試"))tutorials=true;
   if(!ending&&GameUI.Button(new Rect(60,435,300,36),"旅人手冊 / 操作說明"))instructions=true;
-  if(!ending&&GameUI.Button(new Rect(60,481,300,36),"按鍵設定 / Key Bindings"))keyBindingMenu.Open();
+  if(!ending&&GameUI.Button(new Rect(60,481,300,36),"音量與按鍵 / Settings"))keyBindingMenu.Open();
   GUI.enabled=true;
   if(instructions){GameUI.Shade();GameUI.Frame(new Rect(160,32,640,476));GameUI.Text(new Rect(190,52,580,40),"旅人手冊 / Controls",28);GameUI.Divider(190,102,580);
    string[] keys={KeyBindings.Label(GameAction.MoveLeft)+" / "+KeyBindings.Label(GameAction.MoveRight),KeyBindings.Label(GameAction.Jump),KeyBindings.Label(GameAction.MoveDown)+" + "+KeyBindings.Label(GameAction.Jump),KeyBindings.Label(GameAction.Shutter),KeyBindings.Label(GameAction.RecordReplay),KeyBindings.Label(GameAction.Filter),KeyBindings.Label(GameAction.ReplayDirection),KeyBindings.Label(GameAction.Interact),KeyBindings.Label(GameAction.Flashlight),KeyBindings.Label(GameAction.Retry)+" / Esc"};
