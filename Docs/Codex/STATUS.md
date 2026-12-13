@@ -216,6 +216,13 @@ PASS: actual Unity scene save and compilation (compilationFailed=false). NOT RUN
 - NOT RUN: interactive gameplay or automated suites (user will playtest). No campaign gameplay, source sprite sizes, or main-level movement speeds changed.
 
 ---
+## 2026-12-14 Area04 切房工具修復
+
+PASS：GameView 自動完整顯示；自有 GUI 狀態與可換行工具列；三房原生 GUI 點擊、原版切房、單一巡覽控制器、Input System PageUp／PageDown、窄直向視窗實際點擊。Unity 保持 Room01 巡覽。未重跑完整玩法；未改 Overlay／素材／正式關卡，未推送。詳見 AREA04_ART_PREVIEW.md 切房修正節。
+
+## 2026-12-14 第四區宅邸美術獨立預覽
+
+基準917bcf6，art/area04-manor-preview。新增Area04ArtPreview，實際載入Area04_Room01–03（10.1–12.1六段），可巡覽／回玩家／原版切換。57張必要PNG，家具／吊燈／鬼魂／滑輪／壓板／正確畫作提示讀原機關，無新碰撞或玩法。正式MainMenu與原場景不變；最終10項PlayMode通過，32張同鏡位GPU圖與雨窗抽查完成。未推送、未發布；長時間人工試玩待確認。詳AREA04_ART_PREVIEW.md。
 
 ## 2026-12-13 宅邸與遠端主線整合
 

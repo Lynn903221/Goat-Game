@@ -1,0 +1,1 @@
+using UnityEngine;namespace Area04ArtPreview{public sealed class VisualLoop:MonoBehaviour{public SpriteRenderer target;public Sprite[] frames;public float fps=6;public void Sample(float t){if(target!=null&&frames!=null&&frames.Length>0)target.sprite=frames[Mathf.FloorToInt(Mathf.Max(0,t)*fps)%frames.Length];}void Update(){Sample(Time.time);}}}
