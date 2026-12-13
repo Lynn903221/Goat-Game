@@ -9,6 +9,7 @@ public sealed class CaveRoom : MonoBehaviour {
  public int areaNumber,areaRoom;public string roomTitle,lesson;
  public CaveMemoryGate[] memoryGates=new CaveMemoryGate[0];
  public int roomNumber=1;public Rect bounds;public Rect goal;public Vector2 spawn;
+ public CaveJourney journey;
  public CaveExploration exploration;
  public CaveTimedGate timedGate;public CaveResonance resonance;
  public bool AutoTick=true;
@@ -29,6 +30,7 @@ public sealed class CaveRoom : MonoBehaviour {
  KeyboardPlayerInput input=new KeyboardPlayerInput();bool recordHeld,directionQueued,shiftTracking;float shiftTime;float noticeTime;string notice="";
  public string PuzzleHint {
   get {
+   if(journey!=null)return journey.Hint;
    if(areaNumber>0)return exploration!=null?exploration.Hint+" "+lesson:lesson;
    if(exploration!=null)return exploration.Hint;
    if(roomNumber==1&&player.Position.y>=14&&player.Position.y<28.5f&&player.Position.x>=31&&player.Position.x<54){
@@ -61,7 +63,7 @@ public sealed class CaveRoom : MonoBehaviour {
  public string Action=>Recording?"[Q] 保存並回溯到錄影起點":replay!=null&&replay.State==RewindPlaytest.Mode.Rewinding?"回溯中":Memory==null?"[E] 定格  /  長按錄影鍵開始":Memory.Kind==MemoryKind.Freeze?"[E] 替換定格  /  錄影可同時保留":"[Q] 播放／重播  /  長按 [Q] 重新錄影";
  void Awake(){
   Capture=new CaveCapturePresentation(gameObject);ChapterMode=areaNumber>0?MainGameProgress.IsMainJourney:CaveChapter.ConsumeEntry(roomNumber);
-  if(areaNumber>=3){MainGameProgress.GrantReplayUpgrade();if(ChapterMode)GameStructure.PrepareArea(areaNumber);}
+  if(areaNumber>=3&&(areaNumber!=3||areaRoom>1)){MainGameProgress.GrantReplayUpgrade();if(ChapterMode)GameStructure.PrepareArea(areaNumber);}
   player.Init();resonance?.Init();RespawnPoint=spawn;exploration?.Init();ResetWorld();player.ResetAt(spawn);
   // Configure while inactive so the shared components' Awake sees all references.
   var owner=new GameObject("Cave shared camera abilities");owner.SetActive(false);owner.transform.SetParent(transform,false);
@@ -72,7 +74,7 @@ public sealed class CaveRoom : MonoBehaviour {
   replay=owner.AddComponent<RewindPlaytest>();replay.player=player;replay.visual=visual;replay.echo=echo;replay.view=view;replay.font=font;
   replay.path=line.AddComponent<EchoPath>();replay.platforms=new RoomPlatform[0];replay.crates=new RewindCrate[0];replay.participants=new RewindParticipant[]{world};
   replay.spawn=spawn;replay.bounds=bounds;replay.deathY=bounds.yMin-2;replay.AutoTick=false;replay.externalCamera=replay.externalHud=true;replay.pauseTitle=areaNumber>0?GameStructure.Parts[areaNumber-1]+" "+areaNumber+"-"+areaRoom:"螢晶洞窟";
-  owner.SetActive(true);replay.SetReplayUpgradeAvailable(areaNumber>=3);
+  owner.SetActive(true);replay.SetReplayUpgradeAvailable(areaNumber>=3&&(journey==null||areaRoom>1));
   replay.MotorStepped+=AfterMotorStep;replay.Died+=RecordDeath;replay.PauseResetRequested+=Respawn;
   input.Clear();previousPlayerPosition=player.Position;FrameCamera();
  }
@@ -81,11 +83,12 @@ public sealed class CaveRoom : MonoBehaviour {
   if(!AutoTick)return;
   if(replay.Controls.IsOpen){replay.Controls.Tick();return;}
   if(KeyBindings.WasPressed(GameAction.Pause)&&!Complete){SetPaused(!Paused);}
-  if(Paused||Complete)return;
+  if(Paused||Complete||journey!=null&&journey.Preview)return;
   input.Poll(shutter.Snapping);
   recordHeld=KeyBindings.IsHeld(GameAction.RecordReplay);
   if(replay.ReplayUpgradeUnlocked&&KeyBindings.WasPressed(GameAction.ReplayDirection)){shiftTracking=true;shiftTime=0;}
   if(shiftTracking&&KeyBindings.WasReleased(GameAction.ReplayDirection)){directionQueued|=shiftTime<.25f;shiftTracking=false;}
+  if(journey!=null&&KeyBindings.WasPressed(GameAction.Interact)&&!Recording&&replay.State!=RewindPlaytest.Mode.Rewinding)journey.TakeUpgrade();
   if(exploration!=null&&replay.State!=RewindPlaytest.Mode.Rewinding&&!shutter.Snapping){
    if(KeyBindings.WasPressed(GameAction.Interact))exploration.Interact();
    if(KeyBindings.WasPressed(GameAction.Flashlight))exploration.Flash();
@@ -97,6 +100,7 @@ public sealed class CaveRoom : MonoBehaviour {
  public void Say(string text){notice=text;noticeTime=3;}
  public void Step(InputFrame f,float dt,bool rewindHeld=false,bool toggleDirection=false,bool holdPlayback=false){
   if(Paused)return;
+  if(journey!=null&&journey.Preview){journey.PreviewStep(dt);return;}
   if(shiftTracking)shiftTime+=dt;
   Capture.Tick(dt,Recording);
   if(Complete){if(areaNumber>0){if(ChapterMode&&GameStructure.Slot(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)<GameStructure.RoomScenes.Length-1){transitionTime+=dt;if(transitionTime>=.8f&&!transitionDispatched){transitionDispatched=true;GameStructure.Advance(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);}}return;}if(ChapterMode&&roomNumber<CaveChapter.RoomCount){transitionTime+=dt;if(transitionTime>=.8f&&!transitionDispatched){transitionDispatched=true;CaveChapter.Advance(roomNumber);}}return;}
@@ -110,15 +114,16 @@ public sealed class CaveRoom : MonoBehaviour {
   }
   if(f.retry){Respawn();return;}
   bool wasRecording=Recording;
-  replay.Step(f,rewindHeld,toggleDirection,holdPlayback,shutter.echo);
-  if(Recording&&!wasRecording){Recorder.Clear();}
+  replay.Step(f,rewindHeld,toggleDirection,holdPlayback,shutter.echo,journey!=null?journey.ReverseRate:1);
+  if(Recording&&!wasRecording){Recorder.Clear();journey?.RecordingStarted();}
   if(Recording)Recorder.Add(new RecordedFrame(replay.RecordSeconds,player));
-  if(goal.Contains(player.Position)&&!Recording&&replay.State!=RewindPlaytest.Mode.Rewinding&&(exploration==null||exploration.Unlocked)&&(timedGate==null||timedGate.Open||timedGate.Passed)){Complete=true;input.Clear();recordHeld=false;}
+  if(goal.Contains(player.Position)&&(journey==null||journey.CanExit)&&!Recording&&replay.State!=RewindPlaytest.Mode.Rewinding&&(exploration==null||exploration.Unlocked)&&(timedGate==null||timedGate.Open||timedGate.Passed)){Complete=true;input.Clear();recordHeld=false;}
   Pose();
  }
  void AfterMotorStep(InputFrame f,float dt){
   Vector2 before=previousPlayerPosition;
-  if(!replay.AwaitingReplay){
+  if(journey!=null||!replay.AwaitingReplay){
+   journey?.Tick(dt);
    foreach(var m in mushrooms)if(m.Tick(player,before,dt))break;
    foreach(var c in crumbles)c.Tick(player,dt);
    exploration?.Tick(dt);
@@ -129,13 +134,13 @@ public sealed class CaveRoom : MonoBehaviour {
   foreach(var h in hazards)if(h.gameObject.activeSelf&&h.Hits(before,player.Position,player.tuning))dead=true;
   replay.ExternalDeath=dead;
   if(dead)return;
-  foreach(var mark in checkpoints)if(!mark.Saved&&Vector2.Distance(mark.transform.position,player.Position)<1.1f){
+  foreach(var mark in checkpoints)if((journey==null||!Recording&&journey.AllowCheckpoint(mark.transform.position))&&!mark.Saved&&Vector2.Distance(mark.transform.position,player.Position)<1.1f){
    mark.Save();RespawnPoint=mark.transform.position;Say("重生石像已啟動");
    var live=player.CaptureRewind();player.ResetAt(RespawnPoint);replay.SetRetryAnchor();player.RestoreRewind(live);
   }
  }
  void RecordDeath(){Deaths++;MainGameProgress.RecordDeath();if(ChapterMode)CaveChapter.AddDeath();}
- void ResetWorld(){foreach(var gate in memoryGates)gate.ResetState();timedGate?.ResetState();exploration?.ResetState();foreach(var h in hazards)h.ResetState();foreach(var c in crumbles)c.ResetState();foreach(var m in mushrooms)m.ResetState();}
+ void ResetWorld(){journey?.ResetSwitch();foreach(var gate in memoryGates)gate.ResetState();timedGate?.ResetState();exploration?.ResetState();foreach(var h in hazards)h.ResetState();foreach(var c in crumbles)c.ResetState();foreach(var m in mushrooms)m.ResetState();}
  public void Respawn(){
   if(Recording){replay.Retry();input.Clear();recordHeld=false;return;}
   Capture?.Clear();shutter?.CancelSnap();
@@ -147,23 +152,41 @@ public sealed class CaveRoom : MonoBehaviour {
  void LateUpdate(){PresentFrame(AutoTick&&!Paused&&!Complete&&!DeathReview?(Time.time-Time.fixedTime)/Time.fixedDeltaTime:1);}
  // Presentation follows the fixed clock without moving collision bodies or recorded poses.
  public void PresentFrame(float alpha){
+  if(journey!=null&&journey.Preview)alpha=1;
   var shown=Vector2.Lerp(previousPlayerPosition,player.Position,Mathf.Clamp01(alpha));visual.transform.position=shown;
   if(echo.gameObject.activeSelf)echo.visual.transform.position=previousEchoActive&&echo.Active?Vector2.Lerp(previousEchoPosition,echo.Pose.position,Mathf.Clamp01(alpha)):echo.Pose.position;
   FrameCamera(shown);
+  if(journey!=null&&journey.effects!=null)journey.effects.Present();
  }
- public void FrameCamera(){FrameCamera(player.Position);}
+ public void FrameCamera()=>FrameCamera(player.Position);
  void FrameCamera(Vector2 shown){
   var viewport=GameUI.GameplayViewport(Screen.width,Screen.height);viewport.height-=58*Mathf.Min(Screen.width/960f,Screen.height/540f)/Screen.height;view.rect=viewport;
-  float focus=roomNumber==4?Mathf.SmoothStep(0,1,Mathf.InverseLerp(78,84,shown.x))*(1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(98,104,shown.x))):0;
-  float ceilingFocus=roomNumber==3?Mathf.SmoothStep(0,1,Mathf.InverseLerp(14,17,shown.y))*(1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(35,39,shown.y))):0;
-  float size=6+1.2f*focus;view.orthographicSize=size;
-  float hw=size*view.aspect;float x=Mathf.Clamp(shown.x+2,bounds.xMin+hw,bounds.xMax-hw),y=Mathf.Clamp(shown.y+2.2f+.8f*focus+1.4f*ceilingFocus,bounds.yMin+size,bounds.yMax-size);
+  Vector2 center;
+  if(journey!=null){
+   // Anchor the camera to the rendered goat, including between simulation ticks.
+   view.orthographicSize=6.7f;
+   center=shown+Vector2.up*1.5f;
+   if(journey.Preview)center=journey.Focus(center);
+  }else{
+   float focus=roomNumber==4?Mathf.SmoothStep(0,1,Mathf.InverseLerp(78,84,shown.x))*(1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(98,104,shown.x))):0;
+   float ceilingFocus=roomNumber==3?Mathf.SmoothStep(0,1,Mathf.InverseLerp(14,17,shown.y))*(1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(35,39,shown.y))):0;
+   view.orthographicSize=6+1.2f*focus;
+   center=shown+new Vector2(2,2.2f+.8f*focus+1.4f*ceilingFocus);
+  }
+  float size=view.orthographicSize,hw=size*view.aspect;
+  float x=Mathf.Clamp(center.x,bounds.xMin+hw,bounds.xMax-hw);
+  float y=Mathf.Clamp(center.y,bounds.yMin+size,bounds.yMax-size);
   view.transform.position=new Vector3(x,y,-10);
  }
  void OnGUI(){
-  GameUI.Begin(font);GameUI.Panel(new Rect(0,0,960,58),new Color(.025f,.045f,.08f,1f));
+  GameUI.Begin(font);
+  if(journey!=null){CaveHUD.Draw(this,noticeTime>0?notice:null);return;}
+  GameUI.Panel(new Rect(0,0,960,58),new Color(.025f,.045f,.08f,1f));
   GameUI.Text(new Rect(22,6,750,25),areaNumber>0?GameStructure.Parts[areaNumber-1]+" "+areaNumber+"-"+areaRoom+" · "+roomTitle:(ChapterMode?"第二大關 · ":"單關試玩 · ")+"螢晶洞窟 "+roomNumber+" / "+CaveChapter.RoomCount,20,GameUI.Mint);
-  GameUI.ControlText(new Rect(22,31,920,22),"[A] [D] 移動 · [Space] 跳 · [E] 定格 · 長按 [Q] 錄影 · [X] 取物 · [I] 閃光 · [Shift] 倒播／按住暫停 · [R] 重試",14);
+  string keys="[A] [D] 移動 · [Space] 跳 · [E] 定格 · 長按 [Q] 錄影 · [X] 取物";
+  if(exploration!=null&&exploration.Unlocked)keys+=" · [I] 閃光";
+  if(replay.ReplayUpgradeUnlocked)keys+=" · [Shift] 倒放／按住暫停";
+  GameUI.ControlText(new Rect(22,31,920,22),keys+" · [R] 重試",14);
   GameUI.Panel(new Rect(0,500,960,40),new Color(.025f,.045f,.08f,1f));
   GameUI.ControlText(new Rect(20,502,920,32),noticeTime>0?notice:Action+(Recording?"  "+Recorder.Duration.ToString("0.0")+" / 10 秒":"")+"     失敗 "+Deaths+" 次",17,GameUI.Cream,TextAnchor.MiddleCenter);
   if(PuzzleHint!=""){GameUI.Panel(new Rect(20,65,510,76),GameUI.Ink);GameUI.ControlText(new Rect(30,69,490,68),PuzzleHint,14,GameUI.Gold,TextAnchor.MiddleCenter);}

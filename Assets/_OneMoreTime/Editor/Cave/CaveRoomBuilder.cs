@@ -109,7 +109,7 @@ public static partial class CaveRoomBuilder {
   var sr=g.AddComponent<SpriteRenderer>();sr.sprite=CaveArtBuilder.Get(art);sr.drawMode=SpriteDrawMode.Tiled;sr.size=new Vector2(w,kind=='C'||kind=='F'?.8f:.4f);sr.sortingOrder=3;
   if(kind=='F'){var f=g.AddComponent<CaveCrumble>();f.solid=c;f.graphic=sr;}
   if(kind=='S'){g.AddComponent<CaveMoss>();Image("Slippery moss",new Vector2(x,y+.04f),new Vector2(w,.48f),"Moss",5);}
-  if(kind!='C'&&kind!='F'){
+  if(room.journey==null&&kind!='C'&&kind!='F'){
    // Silhouettes match the rock cliff in the sketch without blocking arcs from below.
    Image("Rock outcrop",new Vector2(x,y-1.7f),new Vector2(w*.8f,2.8f),"Rock",1,new Color(.72f,.78f,.87f));
   }
@@ -119,6 +119,7 @@ public static partial class CaveRoomBuilder {
   var g=new GameObject("Fluorescent mushroom");g.transform.SetParent(root);g.transform.position=at;
   var m=g.AddComponent<CaveMushroom>();m.contact=g.AddComponent<BoxCollider2D>();m.contact.isTrigger=true;m.contact.size=new Vector2(1.35f,.38f);m.contact.offset=new Vector2(0,.18f);
   float dy=target.y-at.y,vy=Mathf.Max(17,Mathf.Sqrt(2*room.player.tuning.gravity*(Mathf.Max(0,dy)+2.3f)));if(low)vy=8;if((room.roomNumber==3&&at.x==69)||(room.roomNumber==4&&at.x==124))vy=-3.5f;float t=(vy+Mathf.Sqrt(vy*vy-2*room.player.tuning.gravity*dy))/room.player.tuning.gravity;
+  if(room.journey!=null)m.flightTime=t;
   m.launchVelocity=new Vector2((target.x-at.x)/t,vy);m.ceilingMounted=vy<0;
   m.cap=Image("Glowing cap",at+Vector2.up*.35f,new Vector2(1.7f,1.15f),"Mushroom",7).GetComponent<SpriteRenderer>();m.cap.transform.SetParent(g.transform,true);if(vy<0)m.cap.transform.rotation=Quaternion.Euler(0,0,180);
   // A small in-world chevron reads as the mushroom's direction, not the designer's route arrows.

@@ -9,6 +9,17 @@ public static class GameUI {
  }
  public static void Begin(Font font){float scale=Mathf.Min(Screen.width/960f,Screen.height/540f);GUI.matrix=Matrix4x4.TRS(new Vector3((Screen.width-960*scale)/2,(Screen.height-540*scale)/2,0),Quaternion.identity,Vector3.one*scale);GUI.color=Color.white;if(label==null||current!=font){current=font;label=new GUIStyle(GUI.skin.label){font=font,wordWrap=true,richText=false,padding=new RectOffset(0,0,0,0)};button=new GUIStyle(GUIStyle.none);}}
  public static void Panel(Rect r,Color c){var old=GUI.color;GUI.color=c;GUI.DrawTexture(r,Texture2D.whiteTexture);GUI.color=old;}
+ public static float VolumeSlider(Rect r, float value) {
+  var e = Event.current;
+  bool released = e.rawType == EventType.MouseUp;
+  var next = GUI.HorizontalSlider(r, value, 0, 1, GUIStyle.none, GUIStyle.none);
+  if (next != value) value = Mathf.Round(next * 100) / 100f;
+  if (released) GameAudio.SaveVolumes();
+  Panel(new Rect(r.x, r.center.y - 2, r.width, 4), Border);
+  Panel(new Rect(r.x, r.center.y - 2, r.width * value, 4), Gold);
+  Panel(new Rect(r.x + (r.width - 10) * value, r.center.y - 8, 10, 16), Cream);
+  return value;
+ }
  public static void Frame(Rect r,Color? fill=null){Panel(new Rect(r.x+4,r.y+5,r.width,r.height),new Color(.02f,.07f,.06f,.5f));Panel(r,Border);Panel(new Rect(r.x+2,r.y+2,r.width-4,r.height-4),fill??new Color(.075f,.17f,.16f,.96f));Panel(new Rect(r.x+8,r.y,r.width-16,2),Gold);}
  public static void Text(Rect r,string text,int size=18,Color? color=null,TextAnchor align=TextAnchor.UpperLeft){label.fontSize=size;label.normal.textColor=color??Cream;label.alignment=align;GUI.Label(r,text,label);}
  public static void ControlText(Rect r,string text,int size=18,Color? color=null,TextAnchor align=TextAnchor.UpperLeft)=>Text(r,ControlPrompt.Format(text),size,color,align);

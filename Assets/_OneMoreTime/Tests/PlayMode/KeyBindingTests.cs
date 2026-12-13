@@ -211,7 +211,7 @@ public class KeyBindingTests : InputTestFixture {
  }
  [UnityTest]public IEnumerator NewCavernUsesConfiguredRecordReverseAndHoldKeys(){
   MainGameProgress.BeginDebug();CaveChapter.Leave();EditorSceneManager.LoadSceneInPlayMode(GameStructure.ScenePath("Area03_Room01"),new LoadSceneParameters(LoadSceneMode.Single));yield return null;
-  var cave=Object.FindAnyObjectByType<CaveRoom>();cave.enabled=false;cave.AutoTick=true;cave.SetPaused(false);cave.player.ResetAt(new Vector2(27,9));
+  var cave=Object.FindAnyObjectByType<CaveRoom>();cave.enabled=false;cave.AutoTick=true;cave.SetPaused(false);cave.player.ResetAt(cave.journey.upgrade.transform.position);cave.journey.TakeUpgrade();cave.player.ResetAt(new Vector2(64,19));
   KeyBindings.SetBinding(GameAction.RecordReplay,Key.Tab);KeyBindings.SetBinding(GameAction.ReplayDirection,Key.RightCtrl);
   void Pump(params Key[] keys){Keys(keys);cave.SendMessage("Update");cave.SendMessage("FixedUpdate");}
   Pump();for(int i=0;i<13;i++)Pump(Key.Tab);Pump();Assert.IsTrue(cave.Recording);

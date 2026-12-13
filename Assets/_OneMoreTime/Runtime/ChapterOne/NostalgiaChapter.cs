@@ -91,12 +91,11 @@ public sealed class NostalgiaChapter:MonoBehaviour {
   if(Notice!=""){GameUI.Frame(new Rect(190,438,580,44));GameUI.ControlText(new Rect(205,447,550,27),Notice,17,GameUI.Cream,TextAnchor.MiddleCenter);}
   if(flash>0)GameUI.Panel(new Rect(0,0,960,GameUI.Height),new Color(1,.91f,.67f,flash));
   if(Tutorial>=0){GameUI.Shade();GameUI.Frame(new Rect(190,130,580,295));GameUI.Text(new Rect(220,152,520,50),Tutorial==0?"第一大關 · 回聲山麓":"獲得：懷舊濾鏡",30,GameUI.Gold);if(Tutorial>0&&filterIcon!=null)GUI.DrawTexture(new Rect(663,145,74,74),filterIcon,ScaleMode.ScaleToFit);string copy=Tutorial==0?"最美的風景，藏在歲月的另一面。\n帶著相機穿越山麓，收集三處風景。\n\nA / D 移動，空白鍵跳躍。先找前方發光的鏡片。":Tutorial==1?"按 F，在現在與過去之間切換。\n古橋可能還沒倒塌，樹木也可能尚未長大。\n淡色橋影提示另一個年代的平台。":"跳起後也能按 F，接上另一個年代的平台。\n如果另一個年代會把你卡住，濾鏡會拒絕切換。\n\nE 留下定格，Q 錄影／保存／播放。\nX 操作機關／拍照；R 保留記憶回旗幟。";GameUI.ControlText(new Rect(220,215,520,140),copy,20);if(GameUI.Button(new Rect(480,365,250,40),Tutorial==1?"繼續":"出發",true,"Enter"))AdvanceTutorial();}
-  if(Paused&&!Complete){GameUI.Shade();GameUI.Frame(new Rect(300,135,360,375));GameUI.Text(new Rect(330,155,300,40),"暫停",32);
-   if(GameUI.Button(new Rect(330,210,300,40),"繼續探索",true)){Paused=false;ClearPendingInput();KeyBindings.SuppressUntilRelease();}
-   if(GameUI.Button(new Rect(330,260,300,40),"重設（立即死亡）"))ResetFromPause();
-   if(GameUI.Button(new Rect(330,310,300,40),"按鍵設定 / Key Bindings"))Controls.Open();
-   if(GameUI.Button(new Rect(330,360,300,40),"回到主選單"))SceneFlow.Load(0);
-   if(Paused)CameraEquipment.Draw(new Rect(314,410,136,88),this);
+  if(Paused&&!Complete){
+   switch (Controls.Pause.Draw(this, Controls, "回聲山麓")) {
+    case PauseScreen.Command.Resume: Paused=false; ClearPendingInput(); KeyBindings.SuppressUntilRelease(); break;
+    case PauseScreen.Command.Reset: ResetFromPause(); break;
+   }
   }
   if(!Paused&&!Complete&&Tutorial<0){
    if(GameUI.Button(new Rect(754,91,186,34),"操作教學",false,"H")){Guidance.OpenAt(player.Position.x);ClearPendingInput();}

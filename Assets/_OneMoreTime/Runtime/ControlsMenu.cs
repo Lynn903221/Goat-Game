@@ -14,8 +14,9 @@ public sealed class KeyBindingMenu {
   "向左 / Left", "向右 / Right", "向上・互動 / Up・Interact",
   "向下 / Down", "跳躍 / Jump", "重試 / Retry",
   "定格 / Shutter", "錄影・回放 / Record・Replay", "濾鏡 / Filter",
-  "倒播・暫停 / Reverse・Hold", "閃光 / Photoflash (Area 4)", "暫停 / Pause"
+  "倒播・暫停 / Reverse・Hold", "閃光 / Photoflash", "暫停 / Pause"
  };
+ public readonly PauseScreen Pause = new PauseScreen();
  public bool IsOpen { get; private set; }
  public GameAction? CapturingAction { get; private set; }
  public string Status { get; private set; }
@@ -29,6 +30,7 @@ public sealed class KeyBindingMenu {
  }
 
  public void Close() {
+  GameAudio.SaveVolumes();
   CapturingAction = null;
   IsOpen = false;
   KeyBindings.SuppressUntilRelease();
@@ -87,12 +89,14 @@ public sealed class KeyBindingMenu {
   if (!IsOpen) return;
   GameUI.Shade();
   GameUI.Frame(new Rect(60, 20, 840, 500));
-  GameUI.Text(new Rect(88, 36, 784, 40), "按鍵設定 / Key Bindings", 28, GameUI.Gold);
+  GameUI.Text(new Rect(88, 36, 784, 40), "音量與按鍵 / Settings", 28, GameUI.Gold);
   string mode = KeyBindings.CurrentPresetIndex < 0
    ? "自訂 / Custom" : KeyBindings.PresetName(KeyBindings.CurrentPresetIndex);
-  GameUI.Text(new Rect(88, 78, 784, 24), "目前 / Current: " + mode, 15, GameUI.Muted);
+  GameUI.Text(new Rect(380, 36, 492, 40), "目前 / Current: " + mode, 15, GameUI.Muted, TextAnchor.MiddleRight);
   bool previousEnabled = GUI.enabled;
   GUI.enabled = previousEnabled && !CapturingAction.HasValue;
+  GameAudio.MusicVolume = DrawVolume(88, "音樂 / Music", GameAudio.MusicVolume);
+  GameAudio.EffectsVolume = DrawVolume(496, "音效 / SFX", GameAudio.EffectsVolume);
   if (GameUI.Button(new Rect(88, 112, 376, 42), "1  WASD · JKL/I · R Shift · Space", KeyBindings.CurrentPresetIndex == 0)) ApplyPreset(0);
   if (GameUI.Button(new Rect(496, 112, 376, 42), "2  Arrows · ZXC/V · L Shift · Space", KeyBindings.CurrentPresetIndex == 1)) ApplyPreset(1);
   GUI.enabled = previousEnabled;
@@ -118,6 +122,13 @@ public sealed class KeyBindingMenu {
   GameUI.Text(new Rect(88, 421, 784, 41), Status ?? help, 14,
    CapturingAction.HasValue ? GameUI.Gold : GameUI.Muted);
   if (GameUI.Button(new Rect(88, 472, 784, 32), "返回 / Back", false, "Esc")) Close();
+ }
+
+ static float DrawVolume(float x, string label, float value) {
+  GameUI.Text(new Rect(x, 73, 105, 30), label, 16, GameUI.Cream, TextAnchor.MiddleLeft);
+  value = GameUI.VolumeSlider(new Rect(x + 108, 73, 212, 30), value);
+  GameUI.Text(new Rect(x + 320, 73, 56, 30), Mathf.RoundToInt(value * 100) + "%", 16, GameUI.Gold, TextAnchor.MiddleRight);
+  return value;
  }
 
  public void ApplyPreset(int index) {

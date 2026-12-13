@@ -1,3 +1,11 @@
+## 2026-12-12 第三區洞穴
+
+`CaveRoomBuilder.BuildPair`（CaveRoomBuilder 的 partial 方法）負責關卡，`CaveScenery.cs` 建立分層背景、燈光、粒子與音效引用。用 Tools → One More Time → Rebuild cave pairs and manor entrance 重建三個雙段場景和宅邸入口。美術和音檔已隨專案提供，需要重新產生時才在根目錄執行 `python3 Tools/Cave/polish.py`，依賴 Pillow 和 NumPy。
+
+`CaveRoom.Step` 使用共用的 0.02 秒模擬步進。分身在三個登高點倒放至踏點區間時，以 0.16 倍速讀取原軌跡，其他路段和關卡維持原速。按住換向鍵只暫停分身，石門計時照走。首次踩板的鏡頭展示凍結模擬 1.6 秒。石門收到踩板上升緣時開始七秒倒數，門內有人時延後關閉避免夾住。
+
+`CaveWorldMemory` 保存壓板、階梯展開進度、易碎平台、石門和陷阱。已解鎖能力、收集星光、通過機關的進度隨本場景保存。`CaveEffects` 和 `CaveHUD` 只讀取狀態做視聽回饋，不移動碰撞體。舊洞窟與第四區沒有掛上 CaveJourney。
+
 > 2026-12-11 五區整合：正式流程、能力共存及新場景以 [FIVE_AREAS.md](FIVE_AREAS.md) 為準；舊八房／第二章編號保留為歷史。
 
 ## Replay ability tiers (2026-11-16)

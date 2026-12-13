@@ -19,7 +19,7 @@ public class ConnectedJourneyTests {
   typeof(ChapterOneRoom).GetMethod("CompleteTransition",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(first,null);yield return null;
   var second=Object.FindAnyObjectByType<CaveRoom>();Assert.NotNull(second);second.AutoTick=false;second.SetPaused(false);
   Assert.AreEqual("Area03_Room01",SceneManager.GetActiveScene().name);Assert.IsTrue(second.ChapterMode);Assert.IsNull(second.Memory);Assert.IsFalse(second.Recording);
-  Assert.AreEqual(binding,KeyBindings.Get(GameAction.RecordReplay));Assert.IsTrue(second.replay.ReplayUpgradeUnlocked);CaveChapter.Leave();
+  Assert.AreEqual(binding,KeyBindings.Get(GameAction.RecordReplay));Assert.IsFalse(second.replay.ReplayUpgradeUnlocked);CaveChapter.Leave();
  }
  [Test]public void BuildIncludesTheWholeJourneyInOrder(){
   var paths=SceneFlow.CampaignScenePaths;Assert.AreEqual(14,paths.Length);Assert.AreEqual(Root+"MainMenu.unity",paths[0]);

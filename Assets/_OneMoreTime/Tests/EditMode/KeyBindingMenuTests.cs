@@ -15,6 +15,44 @@ public class KeyBindingMenuTests {
   else PlayerPrefs.DeleteKey(KeyBindings.PreferencesKey);
   PlayerPrefs.Save();KeyBindings.Reload();
  }
+ [Test] public void GuidePreviewsLockedSkillsAndFollowsNewEquipment() {
+  var guide = new PauseScreen();
+  guide.Inspect(CameraModules.None);
+  Assert.IsFalse(guide.Available);
+  var basic = CameraModules.Shutter | CameraModules.Replay;
+  guide.Inspect(basic);
+  Assert.AreEqual(1, guide.Selected);
+  Assert.IsTrue(guide.Available);
+  guide.Inspect(basic, 3);
+  guide.Inspect(basic);
+  Assert.AreEqual(3, guide.Selected);
+  Assert.IsFalse(guide.Available);
+  guide.Inspect(basic | CameraModules.AdvancedReplay);
+  Assert.AreEqual(2, guide.Selected);
+  Assert.IsTrue(guide.Available);
+ }
+ [Test] public void VolumesAreIndependentClampedAndSavedAcrossPresetChanges() {
+  var music = PlayerPrefs.GetFloat(GameAudio.MusicKey, -1);
+  var effects = PlayerPrefs.GetFloat(GameAudio.EffectsKey, -1);
+  try {
+   var menu = new KeyBindingMenu();
+   menu.Open();
+   GameAudio.MusicVolume = -1;
+   GameAudio.EffectsVolume = 2;
+   Assert.AreEqual(0f, GameAudio.MusicVolume);
+   Assert.AreEqual(1f, GameAudio.EffectsVolume);
+   GameAudio.EffectsVolume = .37f;
+   menu.ApplyPreset(1);
+   menu.Close();
+   Assert.AreEqual(0f, PlayerPrefs.GetFloat(GameAudio.MusicKey, -1));
+   Assert.AreEqual(.37f, PlayerPrefs.GetFloat(GameAudio.EffectsKey));
+  } finally {
+   if (music < 0) PlayerPrefs.DeleteKey(GameAudio.MusicKey);
+   else PlayerPrefs.SetFloat(GameAudio.MusicKey, music);
+   if (effects < 0) PlayerPrefs.DeleteKey(GameAudio.EffectsKey);
+   else PlayerPrefs.SetFloat(GameAudio.EffectsKey, effects);
+  }
+ }
  [Test] public void EscapeCancelsCaptureWithoutClosingSettingsOrChangingKey() {
   var menu=new KeyBindingMenu();menu.Open();menu.BeginCapture(GameAction.Jump);
   Assert.IsFalse(menu.TryCapture(Key.Escape));Assert.IsTrue(menu.IsOpen);

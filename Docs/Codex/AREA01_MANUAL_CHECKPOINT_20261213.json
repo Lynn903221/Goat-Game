@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Assets/Area01ArtPreview/Generated/Room01_Overlay.prefab",
+    "sha256": "e9fe35ec535c86b56110e4d099964e86b9c3c180246d2491d533d573adc9fbfc",
+    "modified_components": 53,
+    "added_components": 6,
+    "removed_components": 0,
+    "changed_types": {
+      "4": 3,
+      "212": 50,
+      "1": 0
+    }
+  },
+  {
+    "path": "Assets/Area01ArtPreview/Generated/Room03_Overlay.prefab",
+    "sha256": "8342d220e057e53df4a26ba5e88fb1162f63e5e9929ef1792eec83b2e4cd7d2f",
+    "modified_components": 415,
+    "added_components": 0,
+    "removed_components": 0,
+    "changed_types": {
+      "4": 1,
+      "212": 414,
+      "1": 0
+    }
+  }
+]

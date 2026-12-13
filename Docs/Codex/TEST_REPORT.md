@@ -10,6 +10,86 @@
 - NOT RUN: interactive gameplay, full automated suites, Web build. Existing PDF manuals were not regenerated and still describe the older availability state.
 
 ---
+## 2026-12-13 暫停選單與技能教學
+
+Unity Pipeline EditMode 38/38 PASS，PlayMode 選測 93/93 PASS。Chrome 960×540 實測森林、瀑布、洞窟、宅邸的暫停畫面。洞窟 3-3 點選五個教學頁，調整音量，將倒放從 Right Shift 改成 B，Esc 返回後教學與遊戲 HUD 均同步更新。可繼續遊戲並再次暫停。未逐房測試。證據見 Artifacts/QA/Pause 的 edit.xml、final.xml、check.log、areas.log 和截圖。
+
+## 2026-12-13 音量設定
+
+Unity Pipeline EditMode 37/37 PASS，PlayMode 選測 93/93 PASS。Chrome 主選單調至音樂 49%、音效 36%，重新載入後保留兩值。拖動音樂至 0% 後主選單、洞窟 Web Audio 峰值均為 0。洞窟暫停設定改為音樂 79%、音效 0% 後音樂峰值 0.0943。未單獨量測音效輸出。證據見 Artifacts/QA/Volume 的 edit.xml、final.xml、check.log 和截圖。
+
+## 2026-12-13 洞窟配樂音量與水滴聲
+
+Unity Pipeline PlayMode 21/21 PASS。音量斷言修正前實測 0.0726，修正後符合 MusicVolume 0.22。Chrome 逐一進入 3-1、3-2、3-3，待機 7.5 秒，Web Audio 均有 236.47 秒循環曲，音樂峰值 0.09686，未觸發 1 秒水滴音效。3-3 舊版峰值 0.03196，另有三次水滴聲。證據見 Artifacts/QA/CaveMix 的 red.xml、final.xml、baseline.log、scene0.log、scene1.log、after.log。未測使用者 Arc 的喇叭輸出。
+
+## 2026-12-13 洞窟配樂 Deep Stone Pulse
+
+PASS　Unity Pipeline PlayMode 21/21，含 CaveScenesLoopDeepStonePulse 檢查三場景載入、曲名、時長、循環及暫停音量。三份場景相對本次修改前僅 score 引用變動。MP3 原檔 SHA-256 比對通過。從本機 8793 取得 Web.data，解碼其中 AAC 與來源 MP3，對齊後全曲單聲道 8 kHz 波形相關係數 0.9992。證據在 Artifacts/QA/DeepStone/score.xml、web.log、verified.txt。未實聽瀏覽器輸出。
+
+## 2026-12-13 洞穴鏡頭即時跟隨
+
+PASS　Unity Pipeline PlayMode 92/92（Artifacts/QA/DirectCamera/final.xml）。CaveCameraTracksRenderedGoatWithoutLag 比對跳躍、折返、停下時每個模擬步的起點、中間幀及終點。FiveAreaRouteTests 在六房路線的每個非展示、非結算步驟檢查鏡頭位置及邊界。六房零死亡，星光 10/10。
+
+瀏覽器 1280 × 720 抽測 9.1，起跳前與半空山羊腳底均在約 y=470，地面由 470 移至 585。首次壓板展示後回到左側邊界並顯示三階。未在瀏覽器跑完六房。
+
+## 2026-12-13 逆流之晶石門修正
+
+Unity Pipeline PlayMode 先重現右岸倒放到 (91.15, 24.00) 仍未開門（Artifacts/QA/GemDoor/red.xml）。修正後 FiveAreaCampaignTests 和 FiveAreaRouteTests 共 20/20 PASS（green.xml）。SunstoneReturnsToDoorFromRightBank 驗證正放與井底不開門、倒放帶回右岸開門及重試保留。SevenFullRoute 仍可從左岸送回並過關。
+
+Chrome 載入 29525797F824B635，選關進入 7.1 成功（Artifacts/QA/GemDoor/cave.png）。7.2 開門驗證使用 Unity PlayMode，瀏覽器未跑到石門。
+
+## 2026-12-12 洞窟鏡頭修正
+
+Unity Pipeline PlayMode 91/91（Artifacts/QA/CaveCamera/final.xml），EditMode 36/36（edit.xml）。CaveCameraHoldsFloorAndFollowsLandings 驗證普通跳躍與急轉時的垂直穩定性、水平單步位移、重試定位及蘑菇登高。FiveAreaRouteTests 在每次模擬步進後確認玩家仍在視野內，略過機關展示和過關，三組六房零死亡並收齊星光。此輪未重跑舊七房。
+
+PASS　WebGL 154CABA41130FD19 建置完成（0 errors，5 warnings）。Chrome 960 × 540 抽測 7.1，起跳前、半空與落地後，平台紋理邊緣六處取樣的垂直位置均未變動。截圖見 Artifacts/QA/CaveCamera/{idle,jump,land}.png。本版未在瀏覽器跑完六房。
+
+## 2026-12-12 WebGL 與舊版回歸補充
+
+- PASS　Chrome 以 960 × 540 載入版本 8B09CA81C0434F40。選關 3-1、3-2、3-3 皆可進入。以 K 錄製、儲存與重播，3-2、3-3 另以右 Shift 切換倒放及按住暫停。R 重試後仍有錄影。9.1 實際操作踩板、保存回溯、播放，橋面依序出現、收起、再出現。畫面在 Artifacts/QA/CavePolish 的 bridge.png、rewound.png、restored.png。瀏覽器未全程跑完六房。
+- FAIL　額外執行 `unity test "$PWD" --mode PlayMode --filter OneMoreTime.Tests.CaveRoomTests`，legacy.xml 為 11/15。四項失敗名稱與 Artifacts/QA/CaveSix/baseline.xml 相同。既有正式場景 meta、舊七房、兩份 URP 設定與 Recovery 共 58 份檔案與本輪備份逐檔相同，詳 preserved.txt。
+
+# 2026-12-12 洞穴六房第二版驗收
+
+本節更新下方洞穴首版結果。證據位於 `Artifacts/QA/CavePolish/`。開工前備份為 `/Users/cpcap/Goat-Game-Backups/polish-kjUfdp/pre.tgz`。
+
+| 場景 | 模擬時間 | 星光 | 結果 |
+|---|---:|---:|---|
+| 7.1 → 7.2 | 30.28 秒 | 4/4 | PASS，取得進階錄影、倒放暫停登高、送回黃晶，進入 8.1 |
+| 8.1 → 8.2 | 41.96 秒 | 2/2 | PASS，倒放折返，回溯後晶階收起，分身踩板再展開，進入 9.1 |
+| 9.1 → 9.2 | 54.64 秒 | 4/4 | PASS，倒放撤牆、分身踩板、本體定格登高、七秒門、閃光驅霧，進入宅邸 4-1 |
+
+- PASS　Unity 6000.6.0f1 Pipeline 重建成功，見 releaseBuild.log。PlayMode 選定十組測試 90/90，見 releaseTests.xml。EditMode 36/36，見 releaseEdit.xml。
+- PASS　新增檢查包含跳關後不能開啟重生點、暫停分身不會永久開門、碎台等待十秒不復原、倒放踏點減速、定格登高及全收集。初次全收集測試有兩處落差，見 stars.xml。修正 7.1 及 9.1 星光位置後通過。
+- 三個路線測試各自從場景出生點開始，使用固定步進控制，未傳送玩家。拾取與閃光直接呼叫對應遊戲方法。統計含測試刻意等待和重播，未計跨場讀取。孤立機關測試另有直接設定位置。
+- NOT RUN　真人初玩耗時與難度。下方舊版 CaveRoomTests 的 4 項既有失敗仍獨立記錄，未計入上述 PlayMode，也未更改舊場景來讓測試通過。
+
+重現命令
+
+```sh
+unity run "$PWD" --timeout 180 --no-tail -- -executeMethod OneMoreTime.EditorTools.CaveRoomBuilder.BuildCavePairs
+unity test "$PWD" --mode PlayMode --filter 'OneMoreTime.Tests.FiveAreaCampaignTests;OneMoreTime.Tests.FiveAreaRouteTests;OneMoreTime.Tests.MotorTests;OneMoreTime.Tests.RewindPlaytestTests;OneMoreTime.Tests.ShutterClearanceTests;OneMoreTime.Tests.KeyBindingTests;OneMoreTime.Tests.CameraEquipmentTests;OneMoreTime.Tests.InputTests;OneMoreTime.Tests.ConnectedJourneyTests;OneMoreTime.Tests.CaveExplorationTests' --timeout 300
+unity test "$PWD" --mode EditMode --timeout 180
+```
+
+# 2026-12-12 洞穴 7.1–9.2
+
+完成第三區三個雙段場景與第四區第一房的閃光繼承。入口為 Assets/_OneMoreTime/Scenes/MainMenu.unity → 五區選關 → 點洞窟區名連玩。詳見 FIVE_AREAS.md 最新段落。開工備份在 /Users/cpcap/Goat-Game-Backups/cavesix-4wzuYj/pre.tgz，含 Assets、Packages、ProjectSettings、Docs。URP 原修改、Recovery 與場景 GUID 已核對保留。
+
+- PASS　Unity 6000.6.0f1 Pipeline 編譯及生成，證據 Artifacts/QA/CaveSix/final-build.log。
+- PASS　FiveAreaCampaignTests 11/11、FiveAreaRouteTests 4/4。SevenFullRoute、EightFullRoute、NineFullRoute 各自從正式出生點使用固定步進輸入，零死亡到達出口，驗證下一場景載入。測試直接呼叫互動方法取得道具，另有鍵位測試。CampaignTransitionsAcrossAllSixNewRooms 的前三場直接呼叫 Advance，只驗證流程隔離。
+- PASS　EditMode 36/36，edit.xml。相機畫面抽查見 index.html 和 room71.png 至 room92.png。已調整井口取景、黃晶辨識度與蘑菇落點。git diff --check 通過。
+- FAIL　擴大 PlayMode 98/102，final.xml。單獨解壓修改前備份用 Unity 批次跑 CaveRoomTests 亦為 11/15，baseline.xml 的四個失敗名稱與本次相同。三項預期舊版單記憶，一項要求已停用的 Cave_Room01 能從建置清單載入。本次未改舊七房場景或啟用其入口。
+- NOT RUN　真人完整流程、初玩耗時、完整 HUD 及瀏覽器驗收。本輪未重建 Web、推送或發布。下一步建議測試倒放暫停時機和左右分流提示。
+
+驗證命令
+
+```sh
+D=Artifacts/QA/CaveSix
+unity run "$PWD" --timeout 180 --log-file "$PWD/$D/final-build.log" --no-tail -- -executeMethod OneMoreTime.EditorTools.CaveRoomBuilder.BuildCavePairs
+unity test "$PWD" --mode PlayMode --filter 'OneMoreTime.Tests.FiveAreaCampaignTests;OneMoreTime.Tests.FiveAreaRouteTests;OneMoreTime.Tests.MotorTests;OneMoreTime.Tests.RewindPlaytestTests;OneMoreTime.Tests.ShutterClearanceTests;OneMoreTime.Tests.KeyBindingTests;OneMoreTime.Tests.CameraEquipmentTests;OneMoreTime.Tests.InputTests;OneMoreTime.Tests.ConnectedJourneyTests;OneMoreTime.Tests.CaveRoomTests;OneMoreTime.Tests.CaveExplorationTests' --output "$PWD/$D/final.xml" --timeout 300 --format json
+unity test "$PWD" --mode EditMode --output "$PWD/$D/edit.xml" --timeout 180 --format json
+```
 
 # 2026-12-11 — 五區 Web 重建與推送準備
 
@@ -1082,3 +1162,13 @@ HTTP server：`python3 -m http.server 8765 --bind 127.0.0.1 --directory Artifact
 - PASS: `unity command run_tests --mode playmode --filter WorldOneArtTests --async_tests --format json`: 3 passed / 0 failed, duration 0.35s. Checks full-repeat phase equivalence on both axes, negative/high travel (-1000 to 2000), camera coverage and existing animation/respawn behaviors.
 - PASS: actual camera render inspected with both wrap boundaries centered (`Artifacts/Logs/background-loop-wrap.png`). Edge overlap avoids a hard image cut; overlapping scenery has a soft mist-like blend in the joining strips.
 - NOT RUN: standalone build; extended human gameplay session.
+
+
+# 2026-12-12 — Independent forest-area art preview
+
+Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.
+
+
+# 2026-12-12 — Preview-only area touring tools
+
+Explicit preview entry injects development-only PreviewTour: free camera, actual three-room list, roomBounds overview, waypoint jumps, 1u grid, separate room simulation and imported water clock. Full viewport only during browsing; returning restores source input/camera/ticking. Real PlayMode 10/10 PASS (7 previous +3 touring), including injected Input System keyboard/mouse events; three composited Game screenshots. Original3080 Assets/Packages baseline hashes unchanged. No whole-room2/3 solution, release/Web/device or extended physical mouse claim. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview/Tour. No push/publication.

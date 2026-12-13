@@ -71,12 +71,10 @@ public sealed class ChapterTwoFlashlightPlaytest : MonoBehaviour {
   GameUI.Panel(new Rect(28,87,156,5),new Color(.12f,.15f,.19f,.9f));
   GameUI.Panel(new Rect(28,87,156*flashlight.Charge,5),flashlight.Active?GameUI.Gold:new Color(.63f,.69f,.66f));
   if(Paused){
-   GameUI.Shade();GameUI.Frame(new Rect(285,125,390,370));GameUI.Text(new Rect(315,147,330,40),"Flashlight playtest",26);
-   if(GameUI.Button(new Rect(315,200,330,40),"Resume",true))SetPaused(false);
-   if(GameUI.Button(new Rect(315,250,330,40),"Reset"))ResetFromPause();
-   if(GameUI.Button(new Rect(315,300,330,40),"Key Bindings"))Controls.Open();
-   if(GameUI.Button(new Rect(315,350,330,40),"Back to main menu"))SceneFlow.Load(0);
-   if(Paused)CameraEquipment.Draw(new Rect(299,397,136,88),this);
+   switch (Controls.Pause.Draw(this, Controls, "閃光練習")) {
+    case PauseScreen.Command.Resume: SetPaused(false); break;
+    case PauseScreen.Command.Reset: ResetFromPause(); break;
+   }
   }
  }
 }

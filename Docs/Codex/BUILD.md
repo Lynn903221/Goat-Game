@@ -1,3 +1,39 @@
+## 2026-12-13 暫停選單與技能教學
+
+Unity Pipeline WebGL 0B2D88449D2B6DEE 建置成功，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Pause-20261213.zip 通過 CRC 與逐檔 SHA-256 比對。未發布。
+
+## 2026-12-13 音量設定
+
+Unity Pipeline WebGL DEF76FDC0242E525 建置成功，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Volume-20261213.zip 通過 CRC 與逐檔 SHA-256 比對。未發布。
+
+## 2026-12-13 洞窟配樂音量與水滴聲
+
+WebGL 50497CB54FEFE35B，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Cave-Mix-20261213.zip 已驗證 CRC 與逐檔內容。
+
+## 2026-12-13 洞窟配樂 Deep Stone Pulse
+
+本機 WebGL 2D285C58F8F19792，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Deep-Stone-Pulse-20261213.zip 已驗證 CRC 及逐檔雜湊，見 Artifacts/QA/DeepStone/package.json。未發布。
+
+## 2026-12-13 洞穴鏡頭即時跟隨
+
+WebGL 151685F3E8DCC16A，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Direct-Camera-20261213.zip 已驗證 CRC 與逐檔內容，記錄見 Artifacts/QA/DirectCamera/package.json。
+
+## 2026-12-13 逆流之晶石門修正
+
+本機 Artifacts/Web 版本 29525797F824B635，Unity WebBuilder.Build 0 errors、5 warnings。未更新先前 ZIP。
+
+## 2026-12-12 洞窟鏡頭修正
+
+新版使用 WebBuilder.Build 重建，版本 154CABA41130FD19。ZIP 為 `Artifacts/itch-release/Goat-Tower-Again-Cave-Camera-20261212.zip`，CRC 與逐檔比對通過，SHA-256 `649602d0eddaa34012bd87a7e734b8613f4408f7f6947e77221c5c8c86ffadcf`。驗證記錄見 Artifacts/QA/CaveCamera/web.log、package.json。未發布或推送。
+
+# 2026-12-12 洞穴六房 WebGL
+
+Unity 6000.6.0f1 建置成功，0 errors、5 warnings。入口為 `Artifacts/Web/index.html`，執行 `python3 -m http.server 8793 --bind 127.0.0.1 -d Artifacts/Web` 後開啟 http://127.0.0.1:8793/ 。選五區選關，再點洞窟區名。未發布或推送。
+
+- `Artifacts/itch-release/Goat-Tower-Again-Cave-20261212.zip`，80,742,224 bytes，版本 `8B09CA81C0434F40`，SHA-256 `2b0e930ed0e8340807ffe19cc8019cc38d3688a3a58208d5c17a719dcc3f3123`。
+- 使用 `unity run "$PWD" --timeout 1200 --no-tail -- -buildTarget WebGL -executeMethod OneMoreTime.EditorTools.WebBuilder.Build`。將 index.html、Build/ 與 ThirdPartyNotices.txt 放在 ZIP 根層。CRC 及逐檔 SHA-256 與 Web 目錄相符。
+- 證據見 Artifacts/QA/CavePolish 的 webRelease.log、package.json、browser-release.log 和 index.html。Chrome 有 Web Audio 載入時查詢音檔長度和 metadata 的訊息、URP 後處理 shader 警告和 favicon.ico 404。三個場景均量到環境音和操作音訊，未逐一聽辨所有音效。
+
 # 2026-12-11 — 五區 Web 重建與推送準備
 
 使用者追加授權「先重新建置，然後再 push」。本段取代下方舊日期段落的本輪不建 Web／不推送狀態；未授權更新 itch.io。
