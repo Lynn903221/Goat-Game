@@ -1,0 +1,1 @@
+using UnityEngine;namespace Area02ArtPreview{public sealed class CascadeConnectionVisual:MonoBehaviour{public RiverVolumeVisual receiver;public float landingY,originalFootY;public SpriteRenderer extension,impact;}}

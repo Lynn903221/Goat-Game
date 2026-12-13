@@ -1,0 +1,1 @@
+PASS real InputFrame walk/pickup/jump/snap/physical landing/jump onto armed copy/jump to5u/checkpoint; no pose teleport; no deaths.9u final gap not traversed.

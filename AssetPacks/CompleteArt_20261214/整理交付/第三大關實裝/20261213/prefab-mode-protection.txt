@@ -1,0 +1,1 @@
+PASS: build refused in Prefab Mode, no edits saved

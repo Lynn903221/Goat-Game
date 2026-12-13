@@ -1,0 +1,13 @@
+{
+  "baseline_files": 4245,
+  "changed_existing": [
+    "Assets/Area02ArtPreview/Generated/Room06_Overlay.prefab",
+    "Assets/Area02ArtPreview/Generated/Room08_Overlay.prefab",
+    "Assets/Area02ArtPreview/Generated/Room05_Overlay.prefab",
+    "Assets/Area02ArtPreview/Editor/generated-guard.json",
+    "Assets/Area02ArtPreview/Editor/TestRun.cs",
+    "Assets/Area02ArtPreview/Editor/PreviewBuilder.cs"
+  ],
+  "area03_and_original_game_files": "unchanged by SHA256 comparison",
+  "area01": "separate project untouched"
+}

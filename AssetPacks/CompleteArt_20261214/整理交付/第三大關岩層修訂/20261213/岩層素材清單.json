@@ -1,0 +1,77 @@
+[
+  {
+    "path": "Assets/Area03ArtPreview/RockRevision/PNG/Room01_JoinedStrata.png",
+    "pixels": [
+      3520,
+      1408
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      110.0,
+      44.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "source": "WallTile_eb9e741283a8.png",
+    "layer": 0,
+    "collision": "none",
+    "filename": "Room01_JoinedStrata.png"
+  },
+  {
+    "path": "Assets/Area03ArtPreview/RockRevision/PNG/Room02_JoinedStrata.png",
+    "pixels": [
+      3520,
+      1664
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      110.0,
+      52.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "source": "WallTile_eb9e741283a8.png",
+    "layer": 0,
+    "collision": "none",
+    "filename": "Room02_JoinedStrata.png"
+  },
+  {
+    "path": "Assets/Area03ArtPreview/RockRevision/PNG/Room03_JoinedStrata.png",
+    "pixels": [
+      3808,
+      1440
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      119.0,
+      45.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "source": "WallTile_eb9e741283a8.png",
+    "layer": 0,
+    "collision": "none",
+    "filename": "Room03_JoinedStrata.png"
+  }
+]

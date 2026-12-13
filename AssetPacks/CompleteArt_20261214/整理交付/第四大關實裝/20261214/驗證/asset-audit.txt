@@ -1,0 +1,1 @@
+PASS final native references: 3 actual-room overlays; 1522 renderers; 1214 read-only visual bindings; no missing sprite/material; no new collider; old lift cable renderers correctly suppressed only in new art. MainMenu remains original.

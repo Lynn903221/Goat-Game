@@ -1,0 +1,1158 @@
+{
+  "source": "built-in imagegen WaterVariantsAtlas.png; process_art.py then refine_bodies.py; falls derive original accepted arc-body lower cross sections",
+  "palette_refinement": "flat common edges, sparse generated ripples, nearest canonical32px, Point, FullRect; no resampling of accepted source art",
+  "entries": [
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame0.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame1.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame2.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame3.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame4.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame5.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame6.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall1Frame7.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame0.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame1.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame2.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame3.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame4.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame5.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame6.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall2Frame7.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame0.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame1.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame2.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame3.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame4.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame5.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame6.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall3Frame7.png",
+      "pixels": [
+        112,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        3.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame0.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame1.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame2.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame3.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame4.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame5.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame6.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall4Frame7.png",
+      "pixels": [
+        144,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        4.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame0.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame1.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame2.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame3.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame4.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame5.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame6.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/ExtensionFall5Frame7.png",
+      "pixels": [
+        80,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        2.5,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated fall extension",
+      "fps": 6
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant0.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant1.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant2.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant3.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant4.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant5.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant6.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverBodyVariant7.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "body tile",
+      "fps": 0
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant0Frame0.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant0Frame1.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant0Frame2.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant0Frame3.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant1Frame0.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant1Frame1.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant1Frame2.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant1Frame3.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant2Frame0.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant2Frame1.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant2Frame2.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant2Frame3.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant3Frame0.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant3Frame1.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant3Frame2.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    },
+    {
+      "path": "Assets/Area02ArtPreview/WaterRevision/PNG/RiverSurfaceVariant3Frame3.png",
+      "pixels": [
+        32,
+        32
+      ],
+      "PPU": 32,
+      "world_canvas": [
+        1.0,
+        1.0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "kind": "animated surface cap",
+      "fps": 2
+    }
+  ]
+}

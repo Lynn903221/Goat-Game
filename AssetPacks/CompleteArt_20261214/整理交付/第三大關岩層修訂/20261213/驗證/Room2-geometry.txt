@@ -1,0 +1,1 @@
+Fixed shelves=15; old tapered base renderers hidden=15; clearance boxes=3485; rock quarter-cells=38836; bounds=(x:-6.00, y:-20.00, width:110.00, height:52.00); PPU32, no collider, no gameplay changes

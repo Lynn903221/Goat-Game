@@ -1,0 +1,1 @@
+No initial manual deltas; only static strata and hidden decorative base paths updated

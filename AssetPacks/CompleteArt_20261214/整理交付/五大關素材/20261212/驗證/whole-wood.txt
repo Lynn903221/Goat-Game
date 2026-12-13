@@ -1,0 +1,1 @@
+PASS full-width2u legacy wood retained as historical object; current cyclic deck is1u; no source truncation

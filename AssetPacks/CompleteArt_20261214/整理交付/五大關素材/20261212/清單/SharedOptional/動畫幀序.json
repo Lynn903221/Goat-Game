@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "clip": "Assets/GoatFiveLevels/SharedOptional/互動元素/Animations/PlayerDescent_70cb69286200.anim",
+      "binding": "",
+      "fps": 8.0,
+      "loop": false,
+      "frames": [
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_15_e2c7bd5d0fe5.png:Goat_15_e2c7bd5d0fe5",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_16_00f281ab21a5.png:Goat_16_00f281ab21a5",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_17_e955e4f558c1.png:Goat_17_e955e4f558c1",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_17_e955e4f558c1.png:Goat_17_e955e4f558c1"
+      ],
+      "times": [
+        0.0,
+        0.125,
+        0.25,
+        0.375
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/SharedOptional/互動元素/Animations/PlayerIdle_a25f934fe32a.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_00_c92439eafa19.png:Goat_00_c92439eafa19",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_01_9a6578375ea3.png:Goat_01_9a6578375ea3",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_02_b8f3ef32eb7b.png:Goat_02_b8f3ef32eb7b",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_03_109198f32f5f.png:Goat_03_109198f32f5f",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_04_0b9b91a52ef5.png:Goat_04_0b9b91a52ef5",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_05_327084b368d9.png:Goat_05_327084b368d9",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_00_c92439eafa19.png:Goat_00_c92439eafa19"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/SharedOptional/互動元素/Animations/PlayerRun_ba6d678244b6.anim",
+      "binding": "",
+      "fps": 12.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_06_84e3f248d8bb.png:Goat_06_84e3f248d8bb",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_07_51f508a00709.png:Goat_07_51f508a00709",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_08_56500e70d43a.png:Goat_08_56500e70d43a",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_09_bfac069f7b3e.png:Goat_09_bfac069f7b3e",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_10_5a95a22d4f37.png:Goat_10_5a95a22d4f37",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_11_ce033c85b043.png:Goat_11_ce033c85b043",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_06_84e3f248d8bb.png:Goat_06_84e3f248d8bb"
+      ],
+      "times": [
+        0.0,
+        0.0833333358168602,
+        0.1666666716337204,
+        0.25,
+        0.3333333432674408,
+        0.4166666567325592,
+        0.5
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/SharedOptional/互動元素/Animations/PlayerLanding_747278f8b848.anim",
+      "binding": "",
+      "fps": 24.0,
+      "loop": false,
+      "frames": [
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_18_9a6f5cc13ab6.png:Goat_18_9a6f5cc13ab6",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_19_b6fd2cbc361d.png:Goat_19_b6fd2cbc361d",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_20_cd4777791c17.png:Goat_20_cd4777791c17",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_21_e98c1246a273.png:Goat_21_e98c1246a273",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_22_8090ef75f754.png:Goat_22_8090ef75f754",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_23_3d2486ed722d.png:Goat_23_3d2486ed722d",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_23_3d2486ed722d.png:Goat_23_3d2486ed722d"
+      ],
+      "times": [
+        0.0,
+        0.0416666679084301,
+        0.0833333358168602,
+        0.125,
+        0.1666666716337204,
+        0.2083333283662796,
+        0.25
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/SharedOptional/互動元素/Animations/PlayerRise_153d2815f8de.anim",
+      "binding": "",
+      "fps": 8.0,
+      "loop": false,
+      "frames": [
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_12_fd39af543fa4.png:Goat_12_fd39af543fa4",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_13_9bce97e3f2ec.png:Goat_13_9bce97e3f2ec",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_14_ef972491e6b5.png:Goat_14_ef972491e6b5",
+        "Assets/GoatFiveLevels/SharedOptional/互動元素/PNG/Goat_14_ef972491e6b5.png:Goat_14_ef972491e6b5"
+      ],
+      "times": [
+        0.0,
+        0.125,
+        0.25,
+        0.375
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    }
+  ]
+}

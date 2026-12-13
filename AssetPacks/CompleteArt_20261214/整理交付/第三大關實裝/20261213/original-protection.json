@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checkedBeforeArea03": 4087,
+  "changed": [
+    "ProjectSettings/EditorBuildSettings.asset"
+  ],
+  "expected": "additive Area03 preview entry only",
+  "area02Files": 245,
+  "area02Changed": [],
+  "area01Files": 123,
+  "area01Changed": []
+}

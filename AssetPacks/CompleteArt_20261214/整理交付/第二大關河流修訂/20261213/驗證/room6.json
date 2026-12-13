@@ -1,0 +1,39 @@
+{
+    "room": 6,
+    "volumes": 6,
+    "cascades": 4,
+    "bottom": -18.0,
+    "nonWaterUnchanged": true,
+    "rivers": [
+        {
+            "left": 4.0,
+            "right": 26.0,
+            "top": 4.5
+        },
+        {
+            "left": 26.0,
+            "right": 29.0,
+            "top": 3.5
+        },
+        {
+            "left": 29.0,
+            "right": 33.0,
+            "top": 1.5
+        },
+        {
+            "left": 33.0,
+            "right": 74.0,
+            "top": 0.5
+        },
+        {
+            "left": 74.0,
+            "right": 76.0,
+            "top": 3.5
+        },
+        {
+            "left": 76.0,
+            "right": 82.0,
+            "top": 7.5
+        }
+    ]
+}

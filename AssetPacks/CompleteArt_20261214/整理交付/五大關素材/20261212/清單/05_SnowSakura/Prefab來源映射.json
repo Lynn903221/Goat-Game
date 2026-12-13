@@ -1,0 +1,1362 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalScatterOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalScatterOverlay_73324a60ab71.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowBlock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowBlock_9985b2f39e09.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowRight_56e12eee37c6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalGrassTile.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalGrassTile_c4c6cacfbe9b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalGrassTileSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalGrassTileSnow_a8159cab3f26.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalScatterOverlaySnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalScatterOverlaySnow_335a0e049406.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/GrassRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/GrassRight_bca6c26c22e0.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalGrassTileSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalGrassTileSnowOverlay_7dd773d7e388.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowMiddle.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowMiddle_5bbcaa20efa8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalScatterOverlaySnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/PetalScatterOverlaySnowOverlay_7aa8db4fab9a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/GrassLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/GrassLeft_d886cd8184dd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/GrassFill.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/GrassFill_a034646045bf.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowLeft_67b1636987ba.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowFill.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowFill_d24b9ca42d52.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowMiddle.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowMiddle_ddabf4a24e1a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowCap.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowCap__x0_y0_b80b0cb4a25d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowCap.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowCap__x1_y0_db808ad041a6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/GrassMiddle.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/GrassMiddle_a834937c5170.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowLong.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowLong__x0_y0_37c866b5f77e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowLong.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowLong__x1_y0_a1330bfc95f1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowBlock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowLeft_767d9d212c79.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CompactedSnowBlock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/CompactedSnowRight_d53237d7267d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/Canopy.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/Canopy_0f25cf4085b1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignRight_1ac7b3fc5860.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RootBranchSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RootBranchSnow_dee389465dd0.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeTall.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeTall_1d33f2c5ca84.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsRightSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsRightSnowOverlay_bbffdff173b1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeTallSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeTallSnowOverlay_7440e35535f4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsLeft_5eeafbef3ef6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/BirdWingOut.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/BirdWingOut_25687d6b6699.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsLeftSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsLeftSnow_27b2977dd3f1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalMoundSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/PetalMoundSnow_ada727041299.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/Mountains.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/Mountains_a165dd680dcf.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignLeftSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignLeftSnow_67f336bff42d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RockLedgeSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RockLedgeSnowOverlay_c1d1939c927c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeBroadSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeBroadSnow_54f000bb1683.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SteppingRockSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/SteppingRockSnowOverlay_5707f0a46b7a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowParticle.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowParticle_abd0b973743f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/BirdWingUp.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/BirdWingUp_cba9faf7f513.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RootIce.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/RootIce_9af91e1c3959.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/PetalLeft_99df06f4b8bd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsRight_dba7abce5000.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RootBranchSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RootBranchSnowOverlay_e6cc04dde4c7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignLeft_be7c4cf10736.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsLeftSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsLeftSnowOverlay_cb8b374f9190.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/IceBlock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/IceBlock_c79ba555ce9c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneLantern.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneLantern_fbd720dd8a21.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepEndSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepEndSnowOverlay_44998f625826.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SteppingRockSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/SteppingRockSnow_e6a4b4395a6e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/PetalRight_cd8de82c55ae.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignLeftSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignLeftSnowOverlay_029f7fcf04ab.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignRightSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignRightSnow_27cec6aede1e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeTallSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeTallSnow_1ea1986cf451.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowDrift.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowDrift_3edfe0ac2e27.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CanopySnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/CanopySnow_86e83ee932d7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepsRightSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepsRightSnow_abd04e71128e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RootBranch.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RootBranch_7fc5047a7b77.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneLanternSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneLanternSnowOverlay_6141355f307b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SignRightSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SignRightSnowOverlay_a0d3f30b3b1a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/CanopySnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/CanopySnowOverlay_3e9f04139be5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RockLedgeSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RockLedgeSnow_4149168d3430.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeSaplingSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeSaplingSnow_9a1b1d229e5d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeSaplingSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeSaplingSnowOverlay_2730a2c1b65d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeBroadSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeBroadSnowOverlay_a883aa042f80.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/BirdPerched.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/BirdPerched_dfb2dad025fc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/WindMist.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/WindMist_285fb796c66e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepEndSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepEndSnow_e068e79bc647.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneStepEnd.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneStepEnd_10b578451297.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeSapling.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeSapling_a25c0276a196.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SteppingRock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/SteppingRock_3c46852c72bb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/StoneLanternSnow.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/StoneLanternSnow_3db784c40315.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/RockLedge.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/RockLedge_86aacf9ff4c7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalMound.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/PetalMound_58017235ef87.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/TreeBroad.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/TreeBroad_88389d5365d5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/PetalMoundSnowOverlay.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/PetalMoundSnowOverlay_67582b486f69.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/SnowCrystalDrift.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/SnowCrystalDrift_8a5617635b87.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Sakura/Sprites/BirdWingDown.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Prefabs/BirdWingDown_bd5b6784eab7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckMiddle.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckMiddle_1aeb31da7e19.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckLeft.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckLeft_a41454ee19ed.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckRight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckRight_13ec7bcc4fed.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/GreatSakuraTrunk.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/GreatSakuraTrunk_c1399adcb04f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/GreatSakuraRearCrown.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/GreatSakuraRearCrown_3c513b98012c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/GreatSakuraFrontTuft0.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/GreatSakuraFrontTuft0_847496487158.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/GreatSakuraFrontTuft1.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/GreatSakuraFrontTuft1_006920d6e932.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/GreatSakuraFrontTuft2.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/GreatSakuraFrontTuft2_7e023e339ee6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowLowBank.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowLowBank_7ff9822de013.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowRoundHill.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowRoundHill_e331cd8f71cd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowNestedMounds.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowNestedMounds_8506d60feac8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowWindWedge.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowWindWedge_962f9e41cd37.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowStackedLarge.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowStackedLarge_24c8dd9bc1d0.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowTinyRock.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Prefabs/SnowTinyRock_066f1e26d725.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowBankLeft.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowBankLeft_b475e82eeaeb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowBankMiddle.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowBankMiddle_1e75de205042.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/SnowBankRight.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Prefabs/SnowBankRight_43c475e523a5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeTallSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeTallSnow_be2983358c29.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/BirdPerched.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/BirdPerched_712612f3ab87.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/CanopySnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/CanopySnow_eb3664da2810.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalScatterOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalScatterOverlay_ff6e158a0ebc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepEnd.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepEnd_6b44553efd36.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/GrassMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/GrassMiddle_b02dd6291e16.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeSaplingSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeSaplingSnow_0055148edbc3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneLantern.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneLantern_23d1c4585a5e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalRight.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/PetalRight_ae04eebc6929.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SteppingRock.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/SteppingRock_ad555b49f9a9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepEndSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepEndSnow_7f8db40a6236.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeTallSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeTallSnowOverlay_fd77bbe3f489.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/BirdWingUp.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/BirdWingUp_df5ccc3d38bd.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowCrystalDrift.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/SnowCrystalDrift_047f60757085.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsLeftSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsLeftSnow_5747c09018e4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignRightSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignRightSnow_ce008c8e9eac.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RootIce.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/RootIce_823c7e1b4918.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/BirdWingOut.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/BirdWingOut_feb616929995.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalGrassTile.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalGrassTile_d814f356b782.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/IceBlock.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/IceBlock_6d10883cae19.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/CompactedSnowLong.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/CompactedSnowLong_a86c3e61733b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeBroadSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeBroadSnow_a6c582bb0b5e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RockLedgeSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RockLedgeSnow_0c9642ac882c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/CompactedSnowMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/CompactedSnowMiddle_e80664407a8f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/GrassRight.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/GrassRight_ae864e91f8c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/GrassLeft.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/GrassLeft_a71dd77a32a3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignLeftSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignLeftSnowOverlay_1b180ec0e280.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/GrassFill.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/GrassFill_c6e75325f413.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/BirdFlyAwayLoop.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/BirdFlyAwayLoop_f082ff0488ab.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RockLedgeSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RockLedgeSnowOverlay_98244f4d494c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowCap.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/SnowCap_cc46bcd757f9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/BirdWingDown.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/BirdWingDown_91b87ef7120e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsRightSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsRightSnowOverlay_5ad9a87afd34.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalMound.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/PetalMound_190030ca4468.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepEndSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepEndSnowOverlay_888be467fd20.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsLeft.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsLeft_7f38c25c2965.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/CanopySnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/CanopySnowOverlay_7683ce0b59f7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalGrassTileSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalGrassTileSnowOverlay_a78c4575a80a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalScatterOverlaySnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalScatterOverlaySnow_a6c8e15c4e1f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/CompactedSnowBlock.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/CompactedSnowBlock_a91ab3fec11b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeSapling.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeSapling_aad147e28ec5.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RootBranchSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RootBranchSnowOverlay_0a3f2d09a4f4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeSaplingSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeSaplingSnowOverlay_7b7c45c3354c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RockLedge.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RockLedge_7be5af496901.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SteppingRockSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/SteppingRockSnow_eedcf8812a18.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeBroad.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeBroad_14571903ee4f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowFill.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/SnowFill_ece04fca01c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneLanternSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneLanternSnowOverlay_14f10c67de9b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeTall.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeTall_d2320c9342fc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignRight.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignRight_a05b193c40b6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/SnowMiddle_e753277b2a82.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalScatterOverlaySnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalScatterOverlaySnowOverlay_bd165b894c38.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RootBranchSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RootBranchSnow_4538b3aa5f82.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignRightSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignRightSnowOverlay_25728eca6fcd.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsRightSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsRightSnow_c922ebc6a3c9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowRight.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/SnowRight_d5938d272dbe.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SteppingRockSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/SteppingRockSnowOverlay_149453cae33e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignLeftSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignLeftSnow_bd4ebcf87db7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowDrift.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SnowDrift_1469814c647e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/TreeBroadSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/TreeBroadSnowOverlay_71ac52eb2ccf.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsLeftSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsLeftSnowOverlay_ae98c910cf1e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/WindMist.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/WindMist_51b7bd2ca178.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/RootBranch.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/RootBranch_f19df5d0b5a6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowLeft.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/SnowLeft_56156b7e44c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/Canopy.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/Canopy_3819c3b2a85e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalLeft.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/PetalLeft_00fa3c01b20f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/Mountains.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/Mountains_a1f1a5d06d61.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalMoundSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/PetalMoundSnow_ec8183f6270c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalGrassTileSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/Assemblies/PetalGrassTileSnow_054837ba1fdb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneLanternSnow.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneLanternSnow_e6fe8935bcc8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SignLeft.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SignLeft_35019d20b824.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/PetalMoundSnowOverlay.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/PetalMoundSnowOverlay_9e2bd8504fac.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/SnowParticle.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/背景素材/Assemblies/SnowParticle_dee14c6f8f98.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Sakura/StoneStepsRight.prefab",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/StoneStepsRight_87da03345bce.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Sources/TreeClean.png",
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Assemblies/GreatSakura_ThreeWoodPlatforms.prefab",
+      "mode": "rear crown/trunk/front tufts +3 independent ordinary wood platforms; main fork landmark ~3u",
+      "packs": [
+        "05_SnowSakura"
+      ]
+    }
+  ]
+}

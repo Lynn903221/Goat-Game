@@ -1,0 +1,458 @@
+[
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull0.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull1.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull2.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull3.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull4.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapFull5.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": 1,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin0.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin1.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin2.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin3.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin4.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockCapThin5.png",
+    "pixels": [
+      64,
+      32
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      1.0
+    ],
+    "pivot": [
+      0,
+      0
+    ],
+    "visible_thickness": 0.375,
+    "join": "X",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass0.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass1.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass2.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass3.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass4.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockMass5.png",
+    "pixels": [
+      64,
+      64
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      2.0,
+      2.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "XY",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof0.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof1.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof2.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof3.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof4.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  },
+  {
+    "path": "Assets/Area03ArtPreview/CoarseRockRevision/PNG/RockRoof5.png",
+    "pixels": [
+      96,
+      128
+    ],
+    "PPU": 32,
+    "world_canvas": [
+      3.0,
+      4.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "visible_thickness": null,
+    "join": "original roof silhouette",
+    "fps": 0
+  }
+]

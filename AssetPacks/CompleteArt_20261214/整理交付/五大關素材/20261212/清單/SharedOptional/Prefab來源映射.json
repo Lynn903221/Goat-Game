@@ -1,0 +1,1093 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Generated/Goat_06.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PlayerRun_ba6d678244b6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/IvyV2.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/IvyV2_afddbdd53d53.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthSolid.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/EarthSolid_2f81ac93b0dd.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_20.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_20_349bed993a37.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Goat_15.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PlayerDescent_70cb69286200.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_21.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_21_405b2b20f1b9.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/TerrainLandscapeSprite1.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/TerrainLandscapeSprite1_adf122b871fa.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_17.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_17_7376e130100b.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Goat_18.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PlayerLanding_747278f8b848.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Standalone/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_82fc22a4ea76.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Buttons/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_bf5a27f9ab95.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_14.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_14_00e7ca17ccdd.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthFillV3.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/EarthFillV3_edc1d6e8eb93.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Buttons/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_9e18f78575ca.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_14.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_14_6c22918bd507.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Buttons/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_2d12b2823a7e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_18.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_18_50ad66e7f535.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_01.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_01_cb82384bacb0.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Goat_00.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PlayerIdle_a25f934fe32a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/RockSoilA.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/RockSoilA_d5dfb671f62d.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/TerrainLandscapeSprite4.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/TerrainLandscapeSprite4_36124c6b2a00.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Grass.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/Grass_986c933154cd.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Buttons/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_76c78ca4370f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_23.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_23_3a0f990e7560.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_15.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_15_a149546645d1.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_18.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_18_d47cfe9d942d.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Standalone/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_e9ce782bb3c9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Earth.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/Earth_7c8c75840041.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_04.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_04_ab53501a2db1.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Resources/Opening/GTA7Prize.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/GTA7Prize_0_e5655c9380af.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Standalone/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_2a73d90b0bb9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Goat_12.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PlayerRise_153d2815f8de.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Buttons/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_5bc60e20318d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WhiteSprite.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/WhiteSprite_68d8defb59b6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_20.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_20_8aa04b07ac64.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/SteelSpike.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/SteelSpike_c3265369b51e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GrassEdgeSeamless.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/GrassEdgeSeamless_c42805b77f93.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_11.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_11_9c8f00da8c99.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_23.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_23_1e49ad233e76.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_12.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_12_bbf9f7873546.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_05.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_05_eb7bc8608ef9.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Buttons/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_df523419adce.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Standalone/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_1d1e030b664e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/OldLiftGate.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/OldLiftGate_0_2ac4856c1550.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_16.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_16_5268b1899cd4.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Standalone/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_3eddacaec247.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Standalone/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_f638a87b68dd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_11.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_11_167e04e09607.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_13.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_13_bf8f92cce644.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Standalone/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_0e935e5f6112.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Buttons/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_0ccb5e76edfb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/TerrainLandscapeSprite2.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/TerrainLandscapeSprite2_6fa8b33e52b9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/OldLiftCabin.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/OldLiftCabin_0_27a74de03a89.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_00.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_00_a27c7970d853.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_19.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_19_b07e20fefc57.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_06.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_06_4e037f20ad5a.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Buttons/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_42d7513f4502.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Standalone/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_4f44a165ac61.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_09.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_09_e5045c0c2936.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_08.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_08_790982420c79.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_10.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_10_22664d33fd56.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Standalone/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_751620419a00.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GrassTopV2.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/GrassTopV2_15ff57a4c26f.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_21.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_21_0b7ed0aa5ed3.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Buttons/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_2da7fa631639.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Standalone/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_94f520355edc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_02.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_02_e48aa7f05288.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_12.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_12_92540126fa08.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/RockSoilB.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/RockSoilB_64dcb8247c6c.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_10.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_10_cb709f8426ff.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Buttons/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_219dd68ebb0c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/PressurePlate.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/PressurePlate_0_87fffc8b5be4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_04.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_04_f297f9fb18c6.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/GrassBlades.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/GrassBlades_0_6e4d7b06b272.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Buttons/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_7496032fa0de.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_15.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_15_1aedfa530b72.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthFillSeamless.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/StaticPoses/EarthFillSeamless_0613c2077829.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_08.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_08_33abb82582b9.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_16.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_16_3afadccc051f.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/WeatheredWoodPlatform.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史共用/StaticPoses/WeatheredWoodPlatform_0_536e4e554557.prefab",
+      "mode": "historical complete2u wood platform; no truncation",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Standalone/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_e23bac0f0753.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_06.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_06_b64ee3fd77ec.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_05.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_05_08ddeadc559f.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_22.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_22_e2d8af234d4c.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Standalone/05_NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/05_NostalgiaFilter_2e1aec853a4f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Buttons/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_b69d9e364e3e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_09.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_09_03baf28b6180.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Buttons/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_93a9dfd10164.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_00.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_00_12ac38782035.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Standalone/03_RewindFilm.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/03_RewindFilm_6b890558b1b4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/64/Standalone/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_254f78ed6ea1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_01.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_01_11bc51289048.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_07.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_07_626236bc8f4e.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Buttons/02_FilmRoll.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/02_FilmRoll_23fc4eb0111f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/TerrainLandscapeSprite3.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/TerrainLandscapeSprite3_225eb7a77c2f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Standalone/04_FlashUnit.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/04_FlashUnit_a7b5470411ae.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/SkillConcepts/Sizes/48/Buttons/01_SLRCamera.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/01_SLRCamera_773bba53f73a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_03.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_03_9dffa7d35c4d.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_13.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_13_1f13e2500fe2.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_17.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_17_74d96d36f3e5.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_07.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_07_cfa138b71e6e.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GateStone.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/GateStone_dc1765cdb11a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_19.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_19_622f49a2686e.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatRun24_02.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatRun24_02_ef10a5e8f935.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_03.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_03_681bd6078145.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GoatGait24_22.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史版/Prefabs/GoatGait24_22_19efbc873268.prefab",
+      "mode": "HISTORICAL poses; not active player library",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/LinkedDoor.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Assemblies/LinkedDoor_d1072d31d779.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/OldMountainLift.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Assemblies/OldMountainLift_960ce43d14de.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/PressurePlate.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Assemblies/PressurePlate_439f173c0316.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Player.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Assemblies/Player_daf1ff07c9bc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/WoodenPlatform.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Assemblies/WoodenPlatform_3bc8dfe501a0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/FreezeEcho.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Assemblies/FreezeEcho_1af2f383e640.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/CrumblingPlatform.prefab",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Assemblies/CrumblingPlatform_cf221b3e0806.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Sprites/player/idle/player-idle-1.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/player-idle-1_a73d8f45e57b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/back.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/back_2c2abf79de26.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/middle.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/middle_f1363ee76ab8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/bush.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/bush_9586acaeafb6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional",
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/door.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/Prefabs/door_d4ea71bb5cd7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/rock-1.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/rock-1_af948e3c8830.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/sign.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/sign_b7e90c094f13.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/shrooms.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/shrooms_4e3067efd9ce.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/rock-2.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/rock-2_ed413df32d59.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/tree-2.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/tree-2_38ec5438abba.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/pine.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/pine_7b92182b5685.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/wooden-house.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/wooden-house_e2c8dd1d9be0.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/tree.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/背景素材/Prefabs/tree_cd0e1c7b52f8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Grass.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/Grass_9e76e46175c3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GrassTopV2.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/GrassTopV2_71883b23f148.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/Earth.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/Earth_12040c9181cd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthSolid.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/EarthSolid_2cc6ac7846e9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthFillV3.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/EarthFillV3_9aeac4ccb5c1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/EarthFillSeamless.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/EarthFillSeamless_fdea88924334.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/GrassEdgeSeamless.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/GrassEdgeSeamless_a6c5fe1d3b9a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/RockSoilA.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/RockSoilA_902f1c42d7ee.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/RockSoilB.asset",
+      "path": "Assets/GoatFiveLevels/SharedOptional/循環背景素材/歷史共用/Prefabs/RockSoilB_04953b22b4f8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/MainRooms/WeatheredWoodPlatform.png",
+      "path": "Assets/GoatFiveLevels/SharedOptional/互動元素/歷史共用/Prefabs/WeatheredWoodPlatform__x1_y0_2b63a32acbce.prefab",
+      "mode": "historical complete2u wood platform; no truncation",
+      "packs": [
+        "SharedOptional"
+      ]
+    }
+  ]
+}

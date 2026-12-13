@@ -1,0 +1,3910 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToWestCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToWestCalm_1399752cf802.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B12_C2Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B12_C2Calm_3b4ec1b89df2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/DeepWater0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/DeepWater_fd52baec8de2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C3Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C3Calm_94ef78f604f4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C2Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C2Rapid_0f40fff5bdb5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeNorthCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeNorthCalm_a441df76aeb3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C12Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C12Rapid_ae07a094fc14.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B9_C4Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B9_C4Rapid_65f6f3505db4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNWBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNWBank_869cbc378833.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToWestRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToWestRapid_9605862081bb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNECalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNECalm_068f777c1adc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C3Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C3Rapid_22e3afbb03dd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C9Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C9Calm_6ab8675dc1b9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C12Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C12Calm_a659bd890ed5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSWCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSWCalm_f066bb8d3310.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C8Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C8Rapid_b9d5f025b64c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNERapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNERapid_b982e190d280.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToEastCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToEastCalm_0477e179d389.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B9_C4Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B9_C4Bank_4fcb7149d60a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeSouthBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeSouthBank_b2cf5d1bc733.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C2Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C2Bank_c88f693174d2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSEBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSEBank_e62542805044.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C15Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C15Bank_e182f4cbc0c1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToNorthBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToNorthBank_1d901c9e5673.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C9Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C9Bank_b035c3fd07c2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C3Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C3Bank_4e44d452724d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C11Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C11Rapid_54ba60fe1995.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C1Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C1Calm_1d3eab984ffd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C13Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C13Calm_bc2c53f7bfca.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C12Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C12Calm_101df04efb77.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B3_C8Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B3_C8Rapid_146365f08d01.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C6Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C6Rapid_7838c6368eec.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSEBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSEBank_547ee61201b2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C4Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C4Bank_5904589ea2f5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C8Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C8Bank_60e6cbb6aa72.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C14Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C14Bank_2594cbddcfe3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNERapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNERapid_6628edcf2456.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C4Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C4Rapid_5cc3f9d8860a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandPlatformMiddle.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandPlatformMiddle_59f545825c13.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C1Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C1Bank_e1b4e1d8d17a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C12Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C12Bank_66e494361231.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNWBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNWBank_3c56036ba9f5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToNorthCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToNorthCalm_8e0c5fc11cfd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C2Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C2Rapid_43ef186da339.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/CalmBody0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/CalmBody_090b8a35f390.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_CenterCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_CenterCalm_b83af6c42646.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C9Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C9Rapid_adaa9a5a887b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNWRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNWRapid_25bdc846c0c2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C14Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C14Calm_8bba02ee520e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C15Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C15Calm_74d92c1b61be.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/GroundFill.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/GroundFill_cce771164ed4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_CenterBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_CenterBank_69959984c6ff.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSECalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSECalm_f0160e49904d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B12_C2Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B12_C2Rapid_9e56e4532135.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeWestRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeWestRapid_f2f6c9c82efe.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/FastBody0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/FastBody_cd3171d77f59.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNWCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNWCalm_83b323065cb8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelHorizontalBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelHorizontalBank_492cd7d4ee9f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C9Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C9Bank_66e3741375ea.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C5Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C5Calm_a1a5c7447409.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelVerticalCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelVerticalCalm_31235bfefb68.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNWRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNWRapid_eef14fddcb2e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B9_C4Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B9_C4Calm_1553ed1a630a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C10Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C10Rapid_430396b664dd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B6_C1Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B6_C1Rapid_c2c0533d62ec.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C1Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C1Calm_806dca93f71a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C6Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C6Calm_7fb5656c7674.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C7Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C7Rapid_d6525ff1cc70.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B3_C8Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B3_C8Calm_d726fb3b6d04.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeEastBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeEastBank_8f35ca444e13.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeWestBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeWestBank_4d7ab7a53c81.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/PlatformMiddle.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/PlatformMiddle_343ac5f0f7ce.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/PlatformLeft.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/PlatformLeft_b7a6c34bd87d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B12_C2Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B12_C2Bank_7e34b63afb83.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelVerticalBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelVerticalBank_58fcb5ab134c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C4Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C4Rapid_66cd4f6453c2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C11Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C11Calm_152bcceeb72e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C10Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C10Calm_f008d57659dc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C2Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C2Calm_6a04beeb5dd6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C3Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C3Calm_7c166a8b7250.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B3_C8Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B3_C8Bank_379d09f28735.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeSouthCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeSouthCalm_a866a7857422.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToNorthRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToNorthRapid_78a698247449.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C1Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C1Rapid_93d37a367c55.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C15Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C15Rapid_b1dda71849e8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSWRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSWRapid_4f1b6e9b8727.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C12Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C12Bank_b9be7c205105.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSWBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSWBank_df8fbecedc40.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C3Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C3Bank_8deb22cc9a42.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_IsolatedBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_IsolatedBank_741692d7189e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/PlatformRight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/PlatformRight_cfc8d96e067f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerNEBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerNEBank_1705e113ee3f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B6_C1Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B6_C1Bank_76135d597030.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C8Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C8Calm_81f11358884a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C6Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C6Rapid_d7097c553531.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeEastCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeEastCalm_9a08e281963e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_IsolatedRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_IsolatedRapid_225d022968da.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSWRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSWRapid_7d933e8a3724.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandPlatformRight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandPlatformRight_b58b82500524.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C4Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C4Bank_e431e54e244c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSWCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSWCalm_4318af42e804.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C1Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C1Rapid_ce066d99db1b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeEastRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeEastRapid_f77246df3990.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C9Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C9Rapid_c4cb37481687.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C2Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C2Calm_d86123fed09f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeWestCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeWestCalm_4976a6bd81a1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNECalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNECalm_f322e970574c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeSouthRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeSouthRapid_07267cc644ea.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C13Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C13Rapid_f815740748e4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNEBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNEBank_d2b4fb059097.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeNorthBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeNorthBank_03c238c47765.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C5Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C5Bank_3eb57f0b561a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToSouthBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToSouthBank_268f7e8abd93.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x0_y0_49a4f234ed0d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x1_y0_7c07de6f9981.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x2_y0_d41c84c54cfd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x3_y0_87fdf9bf2e8f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x0_y1_29b8642651ab.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x1_y1_d87dbf671ffd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x2_y1_1c3c98435bc8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x3_y1_bc04d2a4716c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x0_y2_badb9d3a78ad.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x1_y2_a34fd9ed25cf.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x2_y2_28013ab6cfa2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x3_y2_37840a58e4b9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x0_y3_542fb58d0319.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x1_y3_4dcaa611a748.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x2_y3_7e53475bd4de.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockWall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandRockWall__x3_y3_9787c9c2f85e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C13Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C13Bank_d9061921db6c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSWBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSWBank_f5d57eeed422.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C2Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C2Bank_e1dd4d150a70.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C7Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C7Calm_b69b66e98cfa.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_IsolatedCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_IsolatedCalm_c72b4e28725f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C6Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C6Calm_826af0c98c7e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelHorizontalRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelHorizontalRapid_727ef9fce0c3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C8Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C8Calm_d8b8091a5104.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B2_C9Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B2_C9Calm_300e4b0b69f0.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToSouthCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToSouthCalm_09f41ea40a06.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToSouthRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToSouthRapid_7479ce13f09f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C4Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C4Calm_848ca57a4193.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C8Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C8Rapid_7429fd84144d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C3Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C3Rapid_ea6a7e62823f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C6Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C6Bank_0c866dd2dced.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSERapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSERapid_723bbad6196b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C14Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C14Rapid_f32a0a1776c4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelVerticalRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelVerticalRapid_cd9dd7e4942f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToEastBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToEastBank_cdc6941f4eb2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B8_C4Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B8_C4Calm_9b9fd0862d92.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandPlatformLeft.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/SandPlatformLeft_d2cb23190c13.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B1_C8Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B1_C8Bank_5edecde24be5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C7Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C7Bank_ac5364db9ddc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToWestBank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToWestBank_3f10aad0efce.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C11Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C11Bank_719cf41d0f07.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C5Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C5Rapid_2e93b4a747cf.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_ChannelHorizontalCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_ChannelHorizontalCalm_739dec076973.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C12Rapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C12Rapid_1e57e1bdc462.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterNWCalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterNWCalm_124dfa4d8096.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_CenterRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_CenterRapid_732dd3c86766.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C6Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C6Bank_e626045d368c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B6_C1Calm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B6_C1Calm_35abc2b37e1f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_OuterSERapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_OuterSERapid_9e43b183cf81.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EdgeNorthRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EdgeNorthRapid_91f5845b2f69.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_EndToEastRapid0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_EndToEastRapid_66fae364a537.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_InnerSECalm0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_InnerSECalm_c58d6bfcf2b9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B4_C1Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B4_C1Bank_289dbeb17819.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/River_B0_C10Bank.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/River_B0_C10Bank_6b6f2eade8ef.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/FastSurface0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/FastSurface_ad5c366c1dc7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/CalmSurface0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/CalmSurface_8f42e8bf6a6a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum00.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum00_7d4d5ae63238.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallLip1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallLip1_743fbd3134a4.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Fish0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/Fish_6ab593f268de.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Eagle0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/Eagle_1b4e8f9eb206.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/FishSplash0.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/FishSplash_2e7bbaa0962f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum23.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum23_20e257e6d63a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/DistantForest.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/DistantForest_7a5820e8aa30.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallBody2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallBody2_821ef56c7654.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum03.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum03_944aed3889ad.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/RiverSurface1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/RiverSurface1_2978fda0873b.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockSpur.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandRockSpur_fe2740af204e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallBody0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallBody0_9e0af24a0d98.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/NostalgiaFilter.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/NostalgiaFilter_de2c21264e48.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/FishSplashSource.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/FishSplashSource_2c7eb9f91054.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallSplash0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallSplash0_891318c0cdaf.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown3_40529e7b5e93.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown1_22211eede854.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum21.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum21_65bf5266ac14.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat5.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat5_f25e3fa0f965.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallSplash3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallSplash3_52123c48829d.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/RockLarge.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/RockLarge_6df34b82792a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/RockLow.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/RockLow_2343a69357f8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/RiverSurface2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/RiverSurface2_123f816a13a5.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/WaterFallMaterial.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/WaterFallMaterial_3c2be7c0fb51.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallBody3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallBody3_a895aa69ea0f.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/RiverSurface3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/RiverSurface3_b27a9805fe3b.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown4.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown4_f0b63e47d7b2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockCrevice.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandRockCrevice_2c3bccc6b8d9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockLarge.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandRockLarge_4b298ba5ee78.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat1_d6cb2845a6fe.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum22.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum22_5a464efc04b5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat2_896ec4b74f17.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Fern.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/Fern_dcb429715fc4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallLip2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallLip2_42feaec5ad99.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum12.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum12_95b320cfc8b6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/PastClearSky.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/PastClearSky_15742ece9d81.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum07.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum07_7ed824534f57.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Shrub.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/Shrub_616c0ad91115.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/ForestWaterfall.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/ForestWaterfall_b60771da7689.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/TreeBroad.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/TreeBroad_d5fcb2d4117a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallSplash1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallSplash1_0054ab3c97b9.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Vines.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/Vines_dfc0ef8274c9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Moss.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/Moss_16d767ee6846.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat4.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat4_c217ce2213ae.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/PresentClearSky.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/PresentClearSky_4095e7a1e9ac.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/PresentValley.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/PresentValley_5983dfee77b3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum04.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum04_9195f22ae60d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown2_da51189efe1d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/RockMedium.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/RockMedium_2086da6f3ac5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum11.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum11_5a6f0f417313.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/WaterRiverMaterial.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/WaterRiverMaterial_16e24a2e5c62.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/RockCrevice.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/RockCrevice_fa909db77407.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockMedium.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandRockMedium_205877fd67a5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/PastValley.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/PastValley_9a9ff8b2d803.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/RockSpur.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/RockSpur_5b4d437e1b90.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/PlainLayer.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/PlainLayer_a3259b53ffd6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum09.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum09_ba2144c8c597.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandDistantSpire.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandDistantSpire_17b37c39dccd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallBody1.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallBody1_0a30e0033af1.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallLip0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallLip0_bdfe6c76219b.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Grass.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/Grass_546e220c7798.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum13.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum13_343f56819a35.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown0_6967c3c3df87.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum18.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum18_3062e35de2d1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum02.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum02_621e0f8b445d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/TreeTall.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/TreeTall_f2f1c032521a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum05.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum05_84c7bdac09b4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallLip3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallLip3_30dfe901b8f2.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandRockLow.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandRockLow_4a9d38deb60e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/DistantValleyFill.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/DistantValleyFill_24804ec282fd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat3.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat3_b508de787e66.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/Flowers.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/Flowers_324e8a668b1b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/StoneGoat0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/StoneGoat0_044ca78fbb4b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/GoatDrown5.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Prefabs/GoatDrown5_e21c81a7ccfe.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/DistantSpire.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/DistantSpire_e53e963a5b74.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum24.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum24_4fe12ce7b9d4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/ChapterOne/Terrain/Stratum06.png",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Prefabs/Stratum06_dcbe0e302f96.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallSplash2.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/WaterfallSplash2_25d1f03dcd2e.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/TreeBent.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/TreeBent_3801de46f4ff.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Waterfall/Sprites/SandDistantFill.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/SandDistantFill_52d36b430e8c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/RiverSurface0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/StaticPoses/RiverSurface0_36849f3acfee.prefab",
+      "mode": "historical source pose; named animated-family prefab also available",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckMiddle.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckMiddle_1aeb31da7e19.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckLeft.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckLeft_a41454ee19ed.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeDeckRight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeDeckRight_13ec7bcc4fed.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall",
+        "05_SnowSakura"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgePost.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/BridgePost_1fcb497e7533.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeRailStraight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeRailStraight_04e70eeba4d3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeRailSagLeft.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeRailSagLeft_40f219310413.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeRailSagMiddle.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeRailSagMiddle_34f454ccaaf2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeRailSagRight.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeRailSagRight_16861b392541.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeHanger.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeHanger_dc2740ae4e3f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeKnot.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/BridgeKnot_508ac0d2b880.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeShortHanger.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Prefabs/BridgeShortHanger_56fe84724bfb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Processed/BridgeTallPost.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Prefabs/BridgeTallPost_88f1c6f06660.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterSWRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterSWRapid_eb38cb9df88f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerNERapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerNERapid_8d48765b6387.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandPlatformRight.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/SandPlatformRight_64a4a040f317.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandPlatformMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/SandPlatformMiddle_7026d10cf135.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterNERapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterNERapid_c0647dd0c139.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerSECalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerSECalm_894173e513e8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B12_C2Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B12_C2Rapid_a5749f40d3cf.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockLow.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandRockLow_d4799e872b0c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C5Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C5Calm_3767e8df1bb0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C3Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C3Calm_6f35a6df1e12.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockSpur.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandRockSpur_25afb5f37f30.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C1Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C1Rapid_253ead4288d0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/PlainLayer.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/PlainLayer_e8cd5294beff.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToSouthCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToSouthCalm_865fb0430291.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmSurface0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmSurface0_3ed41b036604.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C8Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C8Calm_c631fb6f6b00.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C12Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C12Rapid_8d8c1a8b67c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/RockLow.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/RockLow_9e172503f02c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C8Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C8Rapid_c066601320e4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToEastRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToEastRapid_a7a5f7848f38.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastBody2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastBody2_785c269f2b97.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Flowers.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/Flowers_6bd07fd3b602.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/WorldOne/StoneGoatCheckpoint.prefab",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Assemblies/StoneGoatCheckpoint_408c6a8387a0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Vines.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/Vines_a25e217d08f9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C1Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C1Calm_f5e1fba0e29a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Grass.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/Grass_564db5364fbb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B3_C8Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B3_C8Rapid_10173b878394.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_ChannelVerticalRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_ChannelVerticalRapid_9d4d7ac580a3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmSurface3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmSurface3_56bb19a012f5.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterSECalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterSECalm_7f512f79a2be.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DeepWater2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/DeepWater2_7514911868cf.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockCrevice.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandRockCrevice_b07271fd8060.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_ChannelVerticalCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_ChannelVerticalCalm_c932f3c500ad.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToNorthRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToNorthRapid_d41eface3e52.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/TreeBroad.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/TreeBroad_b39215b4ef1d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Eagle1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Eagle1_80dcc5728ade.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Eagle2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Eagle2_f66cfbed06d4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockLarge.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandRockLarge_9abe10be610a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Fish0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Fish0_d72068b511c6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C10Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C10Rapid_4942cf6740c0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Moss.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Moss_137306d1d794.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C11Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C11Calm_adf71440af66.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C4Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C4Calm_3c0f3d827959.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Fish2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Fish2_7449895b2c00.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmSurfaceLoop.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmSurfaceLoop_4e9a4b6908d6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeWestRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeWestRapid_fc7f6a42af1e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeNorthRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeNorthRapid_8101eb1dcd7c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C15Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C15Rapid_7d20e7bdebe1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C7Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C7Rapid_027ce4529f73.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C13Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C13Rapid_25dc9e3cd98a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_CenterRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_CenterRapid_abeeb66d37f7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/RockMedium.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/RockMedium_745d4db3451e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmBody0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmBody0_c3ccd1bb0fd0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C2Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C2Calm_e6d84cd83c4e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishSplash3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishSplash3_a55601f9e421.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DeepWater0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/DeepWater0_8647133b53f4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/WaterRiverMaterial.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/WaterRiverMaterial_89db2c3003f2.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C13Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C13Calm_4e1dd3b9a3f3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C3Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C3Rapid_232b377bcf58.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastSurface2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastSurface2_404234de9dac.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeWestCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeWestCalm_39cd5b2b58d6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/GroundFill.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/GroundFill_2ffb2aef2e65.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B6_C1Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B6_C1Calm_afe9da7a91ad.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerNECalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerNECalm_3597997fc582.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmBodyLoop.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmBodyLoop_8b081568ebd8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B12_C2Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B12_C2Calm_03c43744f129.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C9Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C9Rapid_c38947d99d5f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeEastRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeEastRapid_c9f1835f6b8a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B3_C8Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B3_C8Calm_8c854249427e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandPlatformLeft.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/SandPlatformLeft_63bf9611fbc0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C14Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C14Calm_90e65c40d6b2.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C7Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C7Calm_8053e7a22aa9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C1Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C1Calm_952a58851c26.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishSplash2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishSplash2_21b9a74c47f7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C14Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C14Rapid_a796d6dfa62a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmSurface1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmSurface1_ff91621c84dd.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/WorldOne/GoatDrowning.prefab",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/互動元素/Assemblies/GoatDrowning_658834306c8a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastBodyLoop.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastBodyLoop_6524b17cf5c3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_CenterCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_CenterCalm_d29651ad9aea.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastSurfaceLoop.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastSurfaceLoop_f0be9da1d544.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C12Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C12Rapid_8dbfaaf7985c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandDistantSpire.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandDistantSpire_c116c6e11982.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterNWRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterNWRapid_8f6e44c48342.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/RockCrevice.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/RockCrevice_bdfd9edb07fe.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Shrub.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/Shrub_1dbb194a967b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C4Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C4Rapid_8cb0aeffd72b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeSouthRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeSouthRapid_7038d1ff8f38.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C6Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C6Calm_97ba6073894a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishSplashSource.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishSplashSource_ff94df34c081.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C9Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C9Calm_6c87635dcd51.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToSouthRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToSouthRapid_593f7e2ac1ce.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeSouthCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeSouthCalm_c922441ece91.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C4Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C4Calm_1cf743c19be8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C3Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C3Calm_760b5ea9421c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C8Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C8Calm_8c9aee3f9a92.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C2Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C2Rapid_aac2e1064a2d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToWestRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToWestRapid_381649545516.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_ChannelHorizontalRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_ChannelHorizontalRapid_2bede8664653.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C3Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C3Rapid_7adaad3fa97d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/RockLarge.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/RockLarge_0d1e73e0f572.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/PlatformMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/PlatformMiddle_8e7dcd399892.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterSWCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterSWCalm_37d91545173b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/WorldOne/ForestWaterfallBackground.prefab",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/背景素材/Assemblies/ForestWaterfallBackground_0be072782a99.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerSERapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerSERapid_f809afadbe75.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C2Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C2Rapid_686f61677da2.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmBody2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmBody2_bda16ddacd77.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerSWCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerSWCalm_6ab66b4771e8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishSplash1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishSplash1_9f4b6cb38bdb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Fern.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/Fern_9b2ba18e32d7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C4Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C4Rapid_835c2fae7b0b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastSurface1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastSurface1_0cc27a64b65d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishLeap.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishLeap_7305f5b7ffd8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterNECalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterNECalm_d7b1542fa87d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/PlatformLeft.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/PlatformLeft_90762264d3a4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastBody0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastBody0_b6d865200e46.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_IsolatedCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_IsolatedCalm_deeeb59aaca8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C15Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C15Calm_21a9c5941618.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C9Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C9Rapid_43f0bb5a4e12.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockWall.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/SandRockWall_0e240880fe6d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToWestCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToWestCalm_9bd732a4e51d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/PlatformRight.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/PlatformRight_0bf5879ae440.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/RockSpur.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/RockSpur_0be8d0cf7d0b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToEastCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToEastCalm_0ae185c68746.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/EaglePerchFlight.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/EaglePerchFlight_8950f79470f0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B9_C4Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B9_C4Rapid_f200b1b8ab35.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_IsolatedRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_IsolatedRapid_aac19ad8a93b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DistantSpire.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/DistantSpire_2874953940c0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DeepWater3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/DeepWater3_31306bff835f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B1_C12Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B1_C12Calm_a30d6c83c09a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandRockMedium.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandRockMedium_41f926662529.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C6Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C6Rapid_5931a4858879.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmBody1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmBody1_31cabc947a91.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Fish1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Fish1_e0664052e176.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C12Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C12Calm_17916efc3524.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Eagle0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Eagle0_9221e8fb73c3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B6_C1Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B6_C1Rapid_61b658fcd44f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C2Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C2Calm_a2916afd413b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterNWCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterNWCalm_5063db95d488.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C5Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C5Rapid_a6170363e6b3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeNorthCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeNorthCalm_5035e8b2d3e8.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastSurface3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastSurface3_500a51ea8a96.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_OuterSERapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_OuterSERapid_f82e98bf0952.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/Eagle3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/Eagle3_25baaf364b24.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerSWRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerSWRapid_9be77137d3d9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C9Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C9Calm_3b2a6d9fd131.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DeepWater1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/DeepWater1_b1664205d4b2.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmBody3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmBody3_eb5c135b6a2a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/CalmSurface2.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/CalmSurface2_37e3808e73dc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/SandDistantFill.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/SandDistantFill_ee36471d1639.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B9_C4Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B9_C4Calm_f8491c430c11.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DistantValleyFill.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/DistantValleyFill_14a5e890cacc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastBody1.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastBody1_afc8ab0da965.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EndToNorthCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EndToNorthCalm_a2202ae9c691.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerNWCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerNWCalm_d897e573c178.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastBody3.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastBody3_ba7e82e4caee.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DeepWaterLoop.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/DeepWaterLoop_9ad496b22105.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FishSplash0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/FishSplash0_301e860c7cf3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C6Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C6Rapid_47ee3a1dc69d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C10Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C10Calm_20f6df71253c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_EdgeEastCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_EdgeEastCalm_404576329384.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/TreeTall.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/TreeTall_5a9c38bd5307.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B0_C11Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B0_C11Rapid_f74181575f1e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B4_C1Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B4_C1Rapid_67e72dee1e5e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/TreeBent.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/TreeBent_e168f27925f5.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_ChannelHorizontalCalm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_ChannelHorizontalCalm_6c13f8fe4792.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B8_C6Calm.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B8_C6Calm_ad2986f430fb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/WaterFallMaterial.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/WaterFallMaterial_476cecacc667.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_InnerNWRapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_InnerNWRapid_ad2119789c16.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/FastSurface0.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/FastSurface0_24b7e5cc98bb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/River_B2_C8Rapid.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/循環背景素材/Assemblies/River_B2_C8Rapid_94b8cb1316d4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Waterfall/DistantForest.prefab",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Assemblies/DistantForest_40a2963690ad.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Sources/BridgeGenerated.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/WoodRopeBridge4.prefab",
+      "mode": "separate deck/ends/rails/posts + ordinary BoxCollider2D only",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "/Users/Lynn/Documents/ChatGPT/遊戲/five-level-work/Sources/BridgeGenerated.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/互動元素/Assemblies/WoodRopeBridge10.prefab",
+      "mode": "separate deck/ends/rails/posts + ordinary BoxCollider2D only",
+      "packs": [
+        "01_RiverFoothill",
+        "02_Waterfall"
+      ]
+    },
+    {
+      "source": "Assets/SunnyLand Artwork/Environment/props/bush.png",
+      "path": "Assets/GoatFiveLevels/Common/WaterfallShared/背景素材/Prefabs/bush_9586acaeafb6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "SharedOptional",
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/RiverSurface0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/Prefabs/RiverSurface_2b420c9e5990.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallSplash0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/Prefabs/WaterfallSplash_520e0399cddc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallLip0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/Prefabs/WaterfallLip_78356683e9c1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Generated/WorldOne/WaterfallBody0.asset",
+      "path": "Assets/GoatFiveLevels/01_RiverFoothill/循環背景素材/歷史共用/Prefabs/WaterfallBody_7703150acc5f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "01_RiverFoothill"
+      ]
+    }
+  ]
+}

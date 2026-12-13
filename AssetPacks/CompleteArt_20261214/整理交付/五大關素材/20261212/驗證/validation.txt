@@ -1,0 +1,1 @@
+PASS native Unity: 1667 sprites integer multi-cell canvases; arc exception preserved; 1467 prefabs scale1/no missing visual refs; Point textures; minimal own-root dependencies.

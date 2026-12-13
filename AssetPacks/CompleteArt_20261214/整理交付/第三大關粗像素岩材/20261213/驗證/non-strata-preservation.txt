@@ -1,0 +1,1 @@
+PASS: all pre-existing overlay object names/local transforms/active states/component serialized values/sprite and material asset paths unchanged in all3 rooms. Only extra material overlays added; 2 terrain sprite families replaced; exact strata alpha separately checked. No new colliders.

@@ -1,0 +1,1 @@
+using UnityEngine;using UnityEngine.Tilemaps;namespace Area02ArtPreview{public sealed class RiverVolumeVisual:MonoBehaviour{public Rect surface;public float bottom;public Tilemap body;public int variantCount=8;public bool connector;}}

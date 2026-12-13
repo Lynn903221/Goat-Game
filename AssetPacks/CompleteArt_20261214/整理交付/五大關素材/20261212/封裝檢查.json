@@ -1,0 +1,114 @@
+{
+  "01_RiverFoothill": {
+    "title": "初始河流與山腳",
+    "normalizedPngs": 568,
+    "categories": {
+      "互動元素": 28,
+      "循環背景素材": 491,
+      "背景素材": 49
+    },
+    "prefabs": 440,
+    "animationClips": 210,
+    "zipCRC": "PASS",
+    "exportedPaths": 1230,
+    "pngs": 568,
+    "clips": 210,
+    "independentGuidClosure": "PASS"
+  },
+  "02_Waterfall": {
+    "title": "縱向瀑布山谷",
+    "normalizedPngs": 845,
+    "categories": {
+      "互動元素": 16,
+      "循環背景素材": 803,
+      "背景素材": 26
+    },
+    "prefabs": 464,
+    "animationClips": 286,
+    "zipCRC": "PASS",
+    "exportedPaths": 1607,
+    "pngs": 845,
+    "clips": 286,
+    "independentGuidClosure": "PASS"
+  },
+  "03_Cave": {
+    "title": "洞窟",
+    "normalizedPngs": 378,
+    "categories": {
+      "互動元素": 47,
+      "循環背景素材": 255,
+      "背景素材": 76
+    },
+    "prefabs": 427,
+    "animationClips": 116,
+    "zipCRC": "PASS",
+    "exportedPaths": 933,
+    "pngs": 378,
+    "clips": 116,
+    "independentGuidClosure": "PASS"
+  },
+  "04_Manor": {
+    "title": "宅邸",
+    "normalizedPngs": 165,
+    "categories": {
+      "互動元素": 104,
+      "循環背景素材": 20,
+      "背景素材": 41
+    },
+    "prefabs": 217,
+    "animationClips": 33,
+    "zipCRC": "PASS",
+    "exportedPaths": 427,
+    "pngs": 165,
+    "clips": 33,
+    "independentGuidClosure": "PASS"
+  },
+  "05_SnowSakura": {
+    "title": "雪原與櫻花林",
+    "normalizedPngs": 94,
+    "categories": {
+      "互動元素": 22,
+      "循環背景素材": 28,
+      "背景素材": 44
+    },
+    "prefabs": 169,
+    "animationClips": 1,
+    "zipCRC": "PASS",
+    "exportedPaths": 276,
+    "pngs": 94,
+    "clips": 1,
+    "independentGuidClosure": "PASS"
+  },
+  "SharedOptional": {
+    "title": "跨關共用可選",
+    "normalizedPngs": 138,
+    "categories": {
+      "互動元素": 86,
+      "循環背景素材": 9,
+      "背景素材": 43
+    },
+    "prefabs": 136,
+    "animationClips": 5,
+    "zipCRC": "PASS",
+    "exportedPaths": 291,
+    "pngs": 138,
+    "clips": 5,
+    "independentGuidClosure": "PASS"
+  },
+  "protection": {
+    "originalFiles": 11239,
+    "changed": [],
+    "missing": []
+  },
+  "sharing": {
+    "uniqueExportedGuids": 3618,
+    "guidContentConflicts": 0,
+    "individualPackageDependencyClosure": "PASS"
+  },
+  "counts": {
+    "uniqueNormalizedPngs": 1667,
+    "uniquePrefabs": 1467,
+    "animationSequences": 447,
+    "summitSourcesExcluded": 23
+  }
+}

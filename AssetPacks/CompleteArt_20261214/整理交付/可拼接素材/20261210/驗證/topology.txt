@@ -1,0 +1,1 @@
+PASS 21120 exact composed-edge comparisons: cave/calm/rapid;2x2,L-shape,inner-corner ring;4 phases;source bank topology retained.

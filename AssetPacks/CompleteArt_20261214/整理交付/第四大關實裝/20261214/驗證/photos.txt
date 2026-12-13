@@ -1,0 +1,1 @@
+PASS 32 frame-gated same-camera GPU game screenshots; original/new; actual Campaign Area04_Room01/02/03; actual 10.1-12.1; room3 views1/2 temporary clue reveal and fog inspection, then restored
