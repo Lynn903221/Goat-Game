@@ -31,7 +31,7 @@ public sealed class MenuScreen:MonoBehaviour {
   if(GameUI.Button(new Rect(60,334,300,43),ending?"再玩一次":"開始旅程",true,"Enter"))StartJourney();
   if(GameUI.Button(new Rect(60,389,300,36),"五區選關 / 玩法測試"))tutorials=true;
   if(!ending&&GameUI.Button(new Rect(60,435,300,36),"旅人手冊 / 操作說明"))instructions=true;
-  if(!ending&&GameUI.Button(new Rect(60,481,300,36),"音量與按鍵 / Settings"))keyBindingMenu.Open();
+  if(!ending&&GameUI.Button(new Rect(60,481,300,36),"遊戲設定 / Settings"))keyBindingMenu.Open();
   GUI.enabled=true;
   if(instructions){GameUI.Shade();GameUI.Frame(new Rect(160,32,640,476));GameUI.Text(new Rect(190,52,580,40),"旅人手冊 / Controls",28);GameUI.Divider(190,102,580);
    string[] keys={KeyBindings.Label(GameAction.MoveLeft)+" / "+KeyBindings.Label(GameAction.MoveRight),KeyBindings.Label(GameAction.Jump),KeyBindings.Label(GameAction.MoveDown)+" + "+KeyBindings.Label(GameAction.Jump),KeyBindings.Label(GameAction.Shutter),KeyBindings.Label(GameAction.RecordReplay),KeyBindings.Label(GameAction.Filter),KeyBindings.Label(GameAction.ReplayDirection),KeyBindings.Label(GameAction.Interact),KeyBindings.Label(GameAction.Flashlight),KeyBindings.Label(GameAction.Retry)+" / Esc"};
@@ -49,10 +49,10 @@ public sealed class MenuScreen:MonoBehaviour {
   for(int i=0;i<3;i++)if(GameUI.Button(new Rect(100+i*255,84,245,34),tabs[i],debugTab==i))debugTab=i;
   if(debugTab==0){for(int i=0;i<5;i++){
    GUI.enabled=true;
-   if(GameUI.Button(new Rect(140,140+i*57,680,45),(i+1)+"  "+GameStructure.Abilities[i]))GameStructure.OpenAbility(i+1);
+   if(GameUI.Button(new Rect(140,140+i*57,680,45),(i+1)+"  "+GameLanguage.Translate(GameStructure.Abilities[i])))GameStructure.OpenAbility(i+1);
   }GUI.enabled=true;}
   else if(debugTab==1){for(int part=0;part<5;part++){
-   GUI.enabled=part<GameStructure.AvailableAreas;if(GameUI.Button(new Rect(100,131+part*63,255,40),(part+1)+" "+GameStructure.Parts[part]+" →")){MainGameProgress.StartOver();GameStructure.StartArea(part+1);}GUI.enabled=true;
+   GUI.enabled=part<GameStructure.AvailableAreas;if(GameUI.Button(new Rect(100,131+part*63,255,40),(part+1)+" "+GameLanguage.Translate(GameStructure.Parts[part])+" →")){MainGameProgress.StartOver();GameStructure.StartArea(part+1);}GUI.enabled=true;
    for(int room=0;room<3;room++){int slot=part*3+room;GUI.enabled=slot<GameStructure.RoomScenes.Length;
     if(GameUI.Button(new Rect(370+room*160,131+part*63,150,40),(part+1)+"-"+(room+1)+(slot>=GameStructure.RoomScenes.Length?" 尚未開放":"")))GameStructure.OpenRoom(slot);
    }GUI.enabled=true;

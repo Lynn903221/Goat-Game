@@ -21,7 +21,7 @@ public static class GameUI {
   return value;
  }
  public static void Frame(Rect r,Color? fill=null){Panel(new Rect(r.x+4,r.y+5,r.width,r.height),new Color(.02f,.07f,.06f,.5f));Panel(r,Border);Panel(new Rect(r.x+2,r.y+2,r.width-4,r.height-4),fill??new Color(.075f,.17f,.16f,.96f));Panel(new Rect(r.x+8,r.y,r.width-16,2),Gold);}
- public static void Text(Rect r,string text,int size=18,Color? color=null,TextAnchor align=TextAnchor.UpperLeft){label.fontSize=size;label.normal.textColor=color??Cream;label.alignment=align;GUI.Label(r,text,label);}
+ public static void Text(Rect r,string text,int size=18,Color? color=null,TextAnchor align=TextAnchor.UpperLeft){label.fontSize=size;label.normal.textColor=color??Cream;label.alignment=align;GUI.Label(r,GameLanguage.Translate(text),label);}
  public static void ControlText(Rect r,string text,int size=18,Color? color=null,TextAnchor align=TextAnchor.UpperLeft)=>Text(r,ControlPrompt.Format(text),size,color,align);
  public static bool ControlButton(Rect r,string text,bool primary=false,string key=null)=>Button(r,ControlPrompt.Format(text),primary,ControlPrompt.CompactKey(key));
  public static void ControlKey(Rect r,string key,bool dark=false)=>Key(r,ControlPrompt.CompactKey(key),dark);

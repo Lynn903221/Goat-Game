@@ -4,6 +4,7 @@ namespace OneMoreTime {
 public sealed class RoomPlatform:MonoBehaviour {
  public enum Motion { PingPong, ClosedRoute, DispatchedRoute, OneWayTravel }
  [Tooltip("Restore this object's recorded state during a world rewind.")] public bool affectedByRewind=true;
+ public Collider2D movementBlocker;
  public PressurePlate plate;public BoxCollider2D solid;public SpriteRenderer[] artwork;public TextMesh counter;
  public float releaseDelay,speed=2;public Vector2 travel;
  public Motion motion;
@@ -39,7 +40,7 @@ public sealed class RoomPlatform:MonoBehaviour {
   if(ActivationLatched)PressedPlateCount=RequiredCount;
   return ActivationLatched||PressedPlateCount==RequiredCount;
  }
- public void Tick(float dt){Init();var old=(Vector2)transform.position;PreviousTop=Top;WasActive=Active;
+ public void Tick(float dt){Init();var old=(Vector2)transform.position;float oldDistance=distance;PreviousTop=Top;WasActive=Active;
   if(motion==Motion.DispatchedRoute){
    // Start the endpoint timer only on arrival, using the same rewindable clock
    // as movement. Waiting for replay and pause/reveal therefore freeze it too.
@@ -82,7 +83,16 @@ public sealed class RoomPlatform:MonoBehaviour {
    if(cycleSeconds>0){distance=Mathf.Repeat(distance+2*length*dt/cycleSeconds,2*length);transform.position=home+travel.normalized*Mathf.PingPong(distance,length);}
    else{distance=Mathf.MoveTowards(distance,direction>0?length:0,speed*dt);if(distance>=length)direction=-1;else if(distance<=0)direction=1;transform.position=home+travel.normalized*distance;}
   }
-  Delta=(Vector2)transform.position-old;Present();
+  BlockMove(old,oldDistance);Delta=(Vector2)transform.position-old;Present();
+ }
+ void BlockMove(Vector2 old,float oldDistance){
+  if(movementBlocker==null||!movementBlocker.enabled||!movementBlocker.gameObject.activeInHierarchy||solid==null)return;
+  Vector2 target=transform.position,delta=target-old;float length=delta.magnitude;if(length<.000001f)return;
+  Vector2 offset=solid.transform.TransformPoint(solid.offset)-transform.position;
+  var size=Vector2.Scale(solid.size,solid.transform.lossyScale);
+  foreach(var hit in Physics2D.BoxCastAll(old+offset,size,transform.eulerAngles.z,delta/length,length))if(hit.collider==movementBlocker){
+   transform.position=old+delta/length*Mathf.Max(0,hit.distance-.015f);distance=oldDistance;break;
+  }
  }
  float RouteLength(bool closed){float length=0;if(route==null||route.Length<2)return length;int segments=closed?route.Length:route.Length-1;for(int i=0;i<segments;i++)length+=Vector2.Distance(route[i],route[(i+1)%route.Length]);return length;}
  Vector2 RoutePosition(float along,bool closed){

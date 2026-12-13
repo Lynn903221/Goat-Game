@@ -25,12 +25,13 @@ public static class CameraEquipment {
   var chapter=owner.GetComponent<ChapterOneRoom>();
   if(replay!=null&&(tutorial==null||tutorial.Unlocked)&&(chapter==null||chapter.ReplayAvailable)){
    result|=CameraModules.Replay;
-   if(replay.ReplayUpgradeUnlocked&&(main==null||MainGameProgress.IsDebugMode))result|=CameraModules.AdvancedReplay;
+   if(replay.ReplayUpgradeUnlocked&&(main==null||MainGameProgress.IsDebugMode||chapter!=null&&chapter.landscape!=null))result|=CameraModules.AdvancedReplay;
   }
+  if(chapter!=null&&chapter.landscape!=null&&chapter.landscape.photoflash.Unlocked)result|=CameraModules.Flashlight;
   if(chapter!=null&&chapter.FilterAvailable)result|=CameraModules.PastLens;
   var flashlight=owner.GetComponent<ChapterTwoFlashlightPlaytest>();
   var light=flashlight!=null?flashlight.flashlight:owner.GetComponent<FlashlightAbility>();
-  if(light!=null&&light.unlocked&&(main==null||MainGameProgress.IsDebugMode))result|=CameraModules.Flashlight;
+  if(light!=null&&light.unlocked&&(main==null||MainGameProgress.IsDebugMode||chapter!=null&&chapter.landscape!=null))result|=CameraModules.Flashlight;
   return result;
  }
 

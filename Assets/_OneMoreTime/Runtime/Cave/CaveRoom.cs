@@ -124,20 +124,21 @@ public sealed class CaveRoom : MonoBehaviour {
  }
  void AfterMotorStep(InputFrame f,float dt){
   Vector2 before=previousPlayerPosition;
-  if(journey!=null||manor!=null||!replay.AwaitingReplay){
+  bool scripted=journey!=null||manor!=null;
+  {
    journey?.Tick(dt);
-   foreach(var m in mushrooms)if(m.Tick(player,before,dt))break;
-   foreach(var c in crumbles)c.Tick(player,dt);
+   foreach(var m in mushrooms)if((scripted||!replay.ShouldHold(m))&&m.Tick(player,before,dt))break;
+   foreach(var c in crumbles)if(scripted||!replay.ShouldHold(c))c.Tick(player,dt);
    exploration?.Tick(dt);
    manor?.Tick(dt);
-   timedGate?.Tick(player,echo,replay.Memory,Playback,dt);
-   foreach(var gate in memoryGates)gate.Tick(this,dt);
+   if(timedGate!=null&&(scripted||!replay.ShouldHold(timedGate)))timedGate.Tick(player,echo,replay.Memory,Playback,dt);
+   foreach(var gate in memoryGates)if(scripted||!replay.ShouldHold(gate))gate.Tick(this,dt);
   }
   bool dead=player.Position.y<bounds.yMin-2||manor!=null&&manor.Hit;
   foreach(var h in hazards)if(h.gameObject.activeSelf&&h.Hits(before,player.Position,player.tuning))dead=true;
   replay.ExternalDeath=dead;
   if(dead)return;
-  foreach(var mark in checkpoints)if((manor==null||!Recording)&&(journey==null||!Recording&&journey.AllowCheckpoint(mark.transform.position))&&!mark.Saved&&Vector2.Distance(mark.transform.position,player.Position)<1.1f){
+  foreach(var mark in checkpoints)if((manor==null||!Recording)&&(journey==null||!Recording&&journey.AllowCheckpoint(mark.transform.position))&&!mark.Saved&&RoomCheckpoint.InReach(player.Position,mark.transform.position,1.1f)){
    mark.Save();RespawnPoint=mark.transform.position;Say("重生石像已啟動");
    var live=player.CaptureRewind();player.ResetAt(RespawnPoint);replay.SetRetryAnchor();player.RestoreRewind(live);
   }
@@ -201,7 +202,7 @@ public sealed class CaveRoom : MonoBehaviour {
   Capture.DrawShutter();shutter.DrawOverlay();
   replay.DrawHUD();
   if(Paused)return;
-  if(Complete&&areaNumber>0){GameUI.Shade();GameUI.Text(new Rect(140,180,680,70),areaNumber==4&&areaRoom==3?"第四區完成 · 第五區尚未開放":"完成 "+areaNumber+"-"+areaRoom,28,GameUI.Gold,TextAnchor.MiddleCenter);if(!ChapterMode||areaNumber==4&&areaRoom==3){if(GameUI.Button(new Rect(270,280,420,40),"返回五區選關",true)){GameStructure.OpenSelection();}}return;}
+  if(Complete&&areaNumber>0){GameUI.Shade();GameUI.Text(new Rect(140,180,680,70),areaNumber==4&&areaRoom==3?"第四區完成 · 前往雪地":"完成 "+areaNumber+"-"+areaRoom,28,GameUI.Gold,TextAnchor.MiddleCenter);if(!ChapterMode){if(GameUI.Button(new Rect(270,280,420,40),"返回五區選關",true)){GameStructure.OpenSelection();}}return;}
   if(Complete&&ChapterMode&&roomNumber<CaveChapter.RoomCount){GameUI.Shade();GameUI.Text(new Rect(200,220,560,70),"第 "+roomNumber+" 房完成 · 前往第 "+(roomNumber+1)+" 房",28,GameUI.Gold,TextAnchor.MiddleCenter);return;}
   if(Paused||Complete||DeathReview){GameUI.Shade();GameUI.Frame(new Rect(235,155,490,240));
    GameUI.Text(new Rect(255,175,450,45),Complete?(ChapterMode?"第二大關完成！":"Room "+roomNumber+" 完成"):DeathReview?"保存死前錄影？":"暫停",28,GameUI.Gold,TextAnchor.MiddleCenter);

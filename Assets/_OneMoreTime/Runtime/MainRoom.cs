@@ -96,8 +96,8 @@ public sealed class MainRoom : MonoBehaviour {
  }
  // Shared by rooms with a custom tutorial clock; checkpoint semantics stay identical.
  public bool CheckForCheckpoint(){var old=checkpoint;bool saved=CheckpointSaved;
-   if(checkpoints.Length>0){foreach(var mark in checkpoints)if(!mark.Saved&&Vector2.Distance(player.Position,mark.transform.position)<1.25f){checkpoint=mark.transform.position;ActiveCheckpoint=mark;mark.Save();CheckpointSaved=true;checkpointNotice=3;}}
-   else if(statueEyes!=null&&statueEyes.Length>0&&!CheckpointSaved&&Vector2.Distance(player.Position,checkpoint)<1.45f){CheckpointSaved=true;checkpointNotice=3;SetEyes();}
+   if(checkpoints.Length>0){foreach(var mark in checkpoints)if(!mark.Saved&&RoomCheckpoint.InReach(player.Position,mark.transform.position,1.25f)){checkpoint=mark.transform.position;ActiveCheckpoint=mark;mark.Save();CheckpointSaved=true;checkpointNotice=3;}}
+   else if(statueEyes!=null&&statueEyes.Length>0&&!CheckpointSaved&&RoomCheckpoint.InReach(player.Position,checkpoint,1.45f)){CheckpointSaved=true;checkpointNotice=3;SetEyes();}
   return CheckpointSaved&&(!saved||checkpoint!=old);
  }
  void Respawn(){player.ResetAt(CheckpointSaved?checkpoint:start);previous=player.Position;mechanisms?.ResetState();input.Clear();Pose();BeginRevival();}

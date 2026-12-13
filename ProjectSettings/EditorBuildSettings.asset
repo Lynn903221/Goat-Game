@@ -119,5 +119,17 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Area03ArtPreview/Area03_ArtPreview.unity
     guid: 12c06a3b5d8554875b1847d7f4366d2b
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room01.unity
+    guid: 1c0809fd448134a208302433b154b8b9
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room02.unity
+    guid: b0c00be2766fe470ba9a69ce18a5c85a
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity
+    guid: 41bb4432a4ab545a7a24e1b4c78caa07
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Campaign/Area05_SummitEnding.unity
+    guid: 331b9d82eabcc4f818fc15e10730c65f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

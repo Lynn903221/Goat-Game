@@ -34,13 +34,14 @@ public sealed class NostalgiaChapter:MonoBehaviour {
   if(flip)TrySwitch();var oldEcho=memories.Advance();player.Step(f,.02f,memories.echo.Active,oldEcho,memories.echo.Pose.position);
   if(player.Position.y<-5){HandleDeath();return;}
   if(!Unlocked&&Vector2.Distance(player.Position,new Vector2(7,.5f))<1.6f){Unlocked=true;pickup.gameObject.SetActive(false);Tutorial=1;input.Clear();audioBus?.Cue(1);}
-  for(int i=Checkpoint+1;i<ChapterLayout.Checkpoints.Length;i++)if(Vector2.Distance(player.Position,ChapterLayout.Checkpoints[i])<1.4f&&player.Grounded){Checkpoint=i;Say("已記錄重生點");audioBus?.Cue(1);}
+  for(int i=Checkpoint+1;i<ChapterLayout.Checkpoints.Length;i++)if(RoomCheckpoint.InReach(player.Position,ChapterLayout.Checkpoints[i],1.4f)&&player.Grounded){Checkpoint=i;Say("已記錄重生點");audioBus?.Cue(1);}
   memories.AfterMove(f);if(interactQueued){interactQueued=false;Interact();}
   for(int i=0;i<photoGates.Length;i++)if(!Photos[i]&&Mathf.Abs(player.Position.x-photoGates[i].transform.position.x)<3)Say("先在相機標記按 X，拍下這裡的風景");
   if(player.Grounded){Guidance.Check(player.Position.x);if(Guidance.IsOpen)ClearPendingInput();}
   Render();
  }
  public bool TrySwitch(){
+  if(memories!=null&&memories.Recording)return false;
   if(!Unlocked){Say("先拾取懷舊濾鏡");return false;}
   var body=new Rect(player.Position+new Vector2(-.34f,.025f),new Vector2(.68f,.95f));
   foreach(var t in terrain)if(ChapterLayout.Active(t.block,!Past,Devices)&&t.block.rect.Overlaps(body)){Say("另一個年代這裡有障礙，移開後再切換");return false;}

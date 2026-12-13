@@ -15,6 +15,24 @@ public class KeyBindingMenuTests {
   else PlayerPrefs.DeleteKey(KeyBindings.PreferencesKey);
   PlayerPrefs.Save();KeyBindings.Reload();
  }
+ [Test] public void LanguageSwitchPreservesBindingsAndVolume() {
+  const string key="OMT.Language.English";
+  bool had=PlayerPrefs.HasKey(key), english=GameLanguage.English;
+  var snap=KeyBindings.Get(GameAction.Shutter);
+  float volume=GameAudio.MusicVolume;
+  try {
+   GameLanguage.SetEnglish(true);
+   Assert.AreEqual("Settings",GameLanguage.Translate("遊戲設定 / Settings"));
+   Assert.AreEqual("Ability guide",GameLanguage.Translate("技能教學"));
+   GameLanguage.SetEnglish(false);
+   Assert.AreEqual("遊戲設定",GameLanguage.Translate("遊戲設定 / Settings"));
+   Assert.AreEqual(snap,KeyBindings.Get(GameAction.Shutter));
+   Assert.AreEqual(volume,GameAudio.MusicVolume);
+  } finally {
+   if(had)GameLanguage.SetEnglish(english);else PlayerPrefs.DeleteKey(key);
+   PlayerPrefs.Save();
+  }
+ }
  [Test] public void GuidePreviewsLockedSkillsAndFollowsNewEquipment() {
   var guide = new PauseScreen();
   guide.Inspect(CameraModules.None);

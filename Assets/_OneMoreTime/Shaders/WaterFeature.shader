@@ -6,6 +6,7 @@ Shader "OneMoreTime/Water Feature" {
   _Size("World size",Vector)=(6,12,0,0)
   _Shape("Waterfall / river / pool / diagonal / mist",Float)=0
   _Thickness("Diagonal stream thickness",Float)=1
+  _FallFade("Waterfall fade distance",Float)=0
  }
  SubShader {
   Tags { "Queue"="Transparent" "RenderType"="Transparent" "CanUseSpriteAtlas"="False" }
@@ -16,7 +17,7 @@ Shader "OneMoreTime/Water Feature" {
    #pragma fragment frag
    #include "UnityCG.cginc"
    #include "WaterCommon.cginc"
-   float4 _Size; float _Shape, _Thickness;
+   float4 _Size; float _Shape, _Thickness, _FallFade;
    struct input { float4 vertex:POSITION; float2 uv:TEXCOORD0; fixed4 color:COLOR; };
    struct output { float4 vertex:SV_POSITION; float2 uv:TEXCOORD0; fixed4 color:COLOR; };
    output vert(input v) { output o; o.vertex=UnityObjectToClipPos(v.vertex);o.uv=v.uv;o.color=v.color;return o; }
@@ -52,8 +53,17 @@ Shader "OneMoreTime/Water Feature" {
     if(_Shape<.5) {
      c=Body(p);
      float lip=min(1,size.y*.25),foam=min(.75,size.y*.25);
-     if(p.y>size.y-lip) c=WaterSample(float2(RepeatX(p.x),(p.y-size.y+lip)/lip),1);
-     if(p.y<foam) {
+     if(p.y>size.y-lip) {
+      float crestY=(p.y-size.y+lip)/lip;
+      fixed4 crest=WaterSample(float2(RepeatX(p.x),crestY),1);
+      c=lerp(c,crest,_FallFade>0?smoothstep(0,.58,crestY):1);
+     }
+     if(_FallFade>0) {
+      // Break the tail into staggered ribbons on the same pixel grid as the atlas.
+      float strand=frac(sin(floor(p.x*8)*17.31)*137.7);
+      float t=saturate(p.y/max(.01,_FallFade));
+      c*=smoothstep(.26*strand,.74+.26*strand,t);
+     } else if(p.y<foam) {
       fixed4 splash=WaterSample(float2(RepeatX(p.x),p.y/foam),3);
       c=splash+c*(1-splash.a);
      }

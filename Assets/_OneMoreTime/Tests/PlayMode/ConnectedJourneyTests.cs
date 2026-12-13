@@ -22,13 +22,15 @@ public class ConnectedJourneyTests {
   Assert.AreEqual(binding,KeyBindings.Get(GameAction.RecordReplay));Assert.IsFalse(second.replay.ReplayUpgradeUnlocked);CaveChapter.Leave();
  }
  [Test]public void BuildIncludesTheWholeJourneyInOrder(){
-  var paths=SceneFlow.CampaignScenePaths;Assert.AreEqual(14,paths.Length);Assert.AreEqual(Root+"MainMenu.unity",paths[0]);
+  var paths=SceneFlow.CampaignScenePaths;Assert.AreEqual(18,paths.Length);Assert.AreEqual(GameStructure.ScenePath("Area05_SummitEnding"),paths[16]);Assert.AreEqual(Root+"MainMenu.unity",paths[0]);
   for(int n=0;n<GameStructure.RoomScenes.Length;n++)Assert.AreEqual(GameStructure.ScenePath(GameStructure.RoomScenes[n]),paths[n+1]);
   foreach(var path in paths){Assert.NotNull(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),path);Assert.IsTrue(System.Array.Exists(EditorBuildSettings.scenes,s=>s.enabled&&s.path==path),path);}
  }
  [UnityTest]public IEnumerator CaveRewindsMechanismsToRecordingOriginAndHoldsUntilPlayback(){
   CaveChapter.Leave();EditorSceneManager.LoadSceneInPlayMode(Root+"Cave/Cave_Room03.unity",new LoadSceneParameters(LoadSceneMode.Single));yield return null;
   var room=Object.FindAnyObjectByType<CaveRoom>();room.AutoTick=false;room.SetPaused(false);
+  // Include the remote falling hazard in the recording for this restore test.
+  room.view.orthographicSize=30;
   for(int i=0;i<14;i++)room.Step(default,.02f,true);room.Step(default,.02f);
   Assert.IsTrue(room.Recording);var origin=room.player.Position;
   var hazard=System.Array.Find(room.hazards,h=>h.falling);var hazardOrigin=hazard.transform.position;

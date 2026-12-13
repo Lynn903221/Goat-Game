@@ -8,6 +8,8 @@ public sealed class WaterFeature : MonoBehaviour {
  public Shape shape;
  [Tooltip("Size in world units. The texture stays at 16 visible pixels per unit.")]
  public Vector2 size = new Vector2(6, 12);
+ [Tooltip("Distance in units over which a free-falling stream disperses. Zero keeps the splash at its base.")]
+ [Min(0)] public float fallFade;
  [Range(.25f, 4)] public float streamThickness = 1;
  [Tooltip("Draw over the goat, with transparency, for a foreground stream.")]
  public bool foreground;
@@ -33,6 +35,7 @@ public sealed class WaterFeature : MonoBehaviour {
   properties.SetVector("_Size", new Vector4(size.x, size.y, 0, 0));
   properties.SetFloat("_Shape", (float)shape);
   properties.SetFloat("_Thickness", streamThickness);
+  properties.SetFloat("_FallFade", Mathf.Clamp(fallFade,0,size.y));
   target.SetPropertyBlock(properties);
  }
  void OnEnable() { dirty=true; }

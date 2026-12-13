@@ -3,6 +3,7 @@ namespace OneMoreTime {
 // Room-local extension: the photographic tool is equipment, never a second memory slot.
 public sealed class CaveExploration : MonoBehaviour {
  public CaveRoom room;public RewindPlaytest labReplay;
+ RewindPlaytest Scope=>room==null?labReplay:room.journey==null&&room.manor==null?room.replay:null;
  PlayerMotor2D Player=>room!=null?room.player:labReplay.player;
  bool Blocked=>room!=null?(room.Paused||room.Complete||room.DeathReview):labReplay.Paused;
  public CaveChandelier[] chandeliers;public CaveFog[] fog;
@@ -18,16 +19,16 @@ public sealed class CaveExploration : MonoBehaviour {
   if(!Unlocked){room?.Say("先找到金色相機箱，按 [X] 取得閃光燈");return false;}
   if(Cooldown>0)return false;
   Cooldown=cooldownSeconds;FlashRemaining=.22f;
-  foreach(var f in fog)f.Reveal(Player.Position,flashRadius);
+  foreach(var f in fog)if(f.gameObject.activeInHierarchy)f.Reveal(Player.Position,flashRadius);
   if(room!=null){room.manor?.Flash();room.Capture.Snap();}
   return true;
  }
- public void Tick(float dt){Cooldown=Mathf.Max(0,Cooldown-dt);FlashRemaining=Mathf.Max(0,FlashRemaining-dt);foreach(var f in fog)f.Tick(dt);foreach(var c in chandeliers)c.Tick(Player,dt);Present();}
+ public void Tick(float dt){Cooldown=Mathf.Max(0,Cooldown-dt);FlashRemaining=Mathf.Max(0,FlashRemaining-dt);foreach(var f in fog)if(Scope==null||!Scope.ShouldHold(f))f.Tick(dt);foreach(var c in chandeliers)if(Scope==null||!Scope.ShouldHold(c))c.Tick(Player,dt);Present();}
  public void ResetState(){Cooldown=FlashRemaining=0;foreach(var c in chandeliers)c.Restore();foreach(var f in fog)f.ResetState();if(chest!=null)chest.color=Unlocked?new Color(.4f,.55f,.55f):GameUI.Gold;Present();}
  void Present(){if(flashLight==null)return;flashLight.transform.position=Player.Position;flashLight.color=new Color(1,.93f,.73f,FlashRemaining/.22f);}
  public sealed class RewindState {public float cooldown,flash;public float[] fog;public CaveChandelier.RewindState[] lamps;}
  public RewindState CaptureRewind(){var s=new RewindState{cooldown=Cooldown,flash=FlashRemaining,fog=new float[fog.Length],lamps=new CaveChandelier.RewindState[chandeliers.Length]};for(int i=0;i<fog.Length;i++)s.fog[i]=fog[i].CaptureRewind();for(int i=0;i<chandeliers.Length;i++)s.lamps[i]=chandeliers[i].CaptureRewind();return s;}
- public void RestoreRewind(RewindState s){Cooldown=s.cooldown;FlashRemaining=s.flash;for(int i=0;i<fog.Length;i++)fog[i].RestoreRewind(s.fog[i]);for(int i=0;i<chandeliers.Length;i++)chandeliers[i].RestoreRewind(s.lamps[i]);Present();}
+ public void RestoreRewind(RewindState s){Cooldown=s.cooldown;FlashRemaining=s.flash;for(int i=0;i<fog.Length;i++)if(Scope==null||Scope.CanRestore(fog[i]))fog[i].RestoreRewind(s.fog[i]);for(int i=0;i<chandeliers.Length;i++)if(Scope==null||Scope.CanRestore(chandeliers[i]))chandeliers[i].RestoreRewind(s.lamps[i]);Present();}
 
 }
 }

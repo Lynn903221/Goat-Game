@@ -2,6 +2,31 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace OneMoreTime {
+public static class GameLanguage {
+ public static bool English=>PlayerPrefs.GetInt("OMT.Language.English",0)==1;
+ public static void SetEnglish(bool value){PlayerPrefs.SetInt("OMT.Language.English",value?1:0);PlayerPrefs.Save();}
+ static readonly string[,] Words={
+  {"繼續遊戲","Resume"},{"重新挑戰","Restart"},{"技能教學","Ability guide"},{"錄影","Record"},{"倒放","Reverse"},{"濾鏡","Filter"},
+  {"本關可用","Available"},{"本關尚不可用 · 預覽","Preview only"},{"尚無裝備","No equipment"},{"目前裝備","Equipped"},
+  {"主選單","Main Menu"},{"返回","Back"},{"遊戲設定","Settings"},{"目前","Current"},
+  {"開始旅程","Start Journey"},{"五區選關 / 玩法測試","Campaign / Debug"},{"旅人手冊 / 操作說明","Guide / Controls"},
+  {"繼續旅程","Resume"},{"暫停","Paused"},{"回到主選單","Back to main menu"},{"保留記憶重試","Retry with memories"},{"重設（立即死亡）","Reset (die)"},
+  {"再玩一次","Play Again"},{"恭喜通關！","Journey Complete!"},{"看操作示範","Show demonstration"},{"下一句","Next"},
+  {"森林","Forest"},{"瀑布","Waterfall"},{"洞窟","Cavern"},{"宅邸","Mansion"},{"雪地／櫻花林","Tundra / Sakura Forest"},
+  {"定格","Shutter"},{"錄影與回放","Record and Replay"},{"進階回放","Advanced Replay"},{"閃光","Photoflash"},{"懷舊濾鏡","Past Filter"},
+  {"繼續","Resume"},{"重設","Reset"},{"返回主選單","Back to main menu"},{"選項","Options"},{"小山羊","Goat"},
+  {"五區旅程","Five-area Journey"},{"能力練習","Ability Practice"},{"五區選關","Campaign Select"},{"素材展示","Asset Gallery"},{"尚未開放","Coming Soon"},{"略過劇情","Skip Story"},{"進入素材展示","Enter asset space"}
+ };
+ static bool HasChinese(string text){foreach(char c in text)if(c>='\u3400'&&c<='\u9fff')return true;return false;}
+ public static string Translate(string text){
+  if(string.IsNullOrEmpty(text)||text=="繁體中文"||text=="English")return text;
+  for(int i=0;i<Words.GetLength(0);i++)if(text==Words[i,0]||text==Words[i,1])return Words[i,English?1:0];
+  int separator=text.IndexOf(" / ",System.StringComparison.Ordinal);
+  if(separator>=0){string first=text.Substring(0,separator),second=text.Substring(separator+3);if(HasChinese(first)&&!HasChinese(second))return English?second:first;}
+  return text;
+ }
+}
+
 // Shared by the main menu and pause menus; no scene references are required.
 public sealed class KeyBindingMenu {
  static readonly GameAction[] Actions = {
@@ -89,7 +114,7 @@ public sealed class KeyBindingMenu {
   if (!IsOpen) return;
   GameUI.Shade();
   GameUI.Frame(new Rect(60, 20, 840, 500));
-  GameUI.Text(new Rect(88, 36, 784, 40), "音量與按鍵 / Settings", 28, GameUI.Gold);
+  GameUI.Text(new Rect(88, 36, 784, 40), "遊戲設定 / Settings", 28, GameUI.Gold);
   string mode = KeyBindings.CurrentPresetIndex < 0
    ? "自訂 / Custom" : KeyBindings.PresetName(KeyBindings.CurrentPresetIndex);
   GameUI.Text(new Rect(380, 36, 492, 40), "目前 / Current: " + mode, 15, GameUI.Muted, TextAnchor.MiddleRight);
@@ -121,7 +146,11 @@ public sealed class KeyBindingMenu {
    : "自動儲存；重複按鍵會互換。Esc 固定為暫停。 / Auto-saved; duplicate keys swap. Esc stays Pause.";
   GameUI.Text(new Rect(88, 421, 784, 41), Status ?? help, 14,
    CapturingAction.HasValue ? GameUI.Gold : GameUI.Muted);
-  if (GameUI.Button(new Rect(88, 472, 784, 32), "返回 / Back", false, "Esc")) Close();
+  GUI.enabled = previousEnabled && !CapturingAction.HasValue;
+  if (GameUI.Button(new Rect(88, 472, 160, 32), "繁體中文", !GameLanguage.English)) GameLanguage.SetEnglish(false);
+  if (GameUI.Button(new Rect(260, 472, 160, 32), "English", GameLanguage.English)) GameLanguage.SetEnglish(true);
+  GUI.enabled = previousEnabled;
+  if (GameUI.Button(new Rect(496, 472, 376, 32), "返回 / Back", false, "Esc")) Close();
  }
 
  static float DrawVolume(float x, string label, float value) {

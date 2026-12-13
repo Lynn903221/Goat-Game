@@ -5,6 +5,7 @@ public abstract class RewindParticipant:MonoBehaviour {
  public bool affectedByRewind=true;
  // State-only participants (era/logic) do not own visual object trajectories.
  public virtual bool HasTransformHistory=>true;
+ public virtual bool HasScopedChildren=>false;
  public abstract object Capture();
  public abstract void Restore(object state);
  public abstract void Tick(float dt);

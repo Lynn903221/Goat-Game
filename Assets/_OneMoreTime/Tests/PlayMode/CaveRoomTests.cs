@@ -72,7 +72,9 @@ public class CaveRoomTests {
  }
  [UnityTest]public IEnumerator TimedGateAcceptsTraceWaitAndResetsWithoutCrushing(){
   yield return Load(5);var gate=room.timedGate;Assert.NotNull(gate);room.player.ResetAt(gate.plate.transform.position);Tick(3);Assert.IsTrue(gate.Open);Assert.That(gate.Remaining,Is.InRange(5.9f,6f));Tick(320);Assert.IsFalse(gate.Open,"Holding the plate must not extend the fixed six-second opening");
-  room.player.ResetAt(room.spawn);TraceButton();room.player.ResetAt(gate.plate.transform.position);Tick(60);TraceButton();Assert.IsFalse(gate.Open);TraceButton();Tick(3);Assert.IsTrue(gate.EchoPressing);Assert.IsTrue(gate.Open);
+  room.player.ResetAt(room.spawn);TraceButton();room.player.ResetAt(gate.plate.transform.position);
+  // Teleporting in a synchronous test skips the normal LateUpdate camera follow.
+  room.FrameCamera();Tick(60);TraceButton();Assert.IsFalse(gate.Open);TraceButton();Tick(3);Assert.IsTrue(gate.EchoPressing);Assert.IsTrue(gate.Open);
   room.SetPaused(true);float left=gate.Remaining;Tick(30);Assert.AreEqual(left,gate.Remaining);room.SetPaused(false);Tick(70);Assert.IsFalse(gate.EchoPressing);Assert.IsTrue(gate.Open);Tick(320);Assert.IsFalse(gate.Open);
   room.player.ResetAt(gate.plate.transform.position);Tick(2);room.player.ResetAt(new Vector2(135,54));gate.Tick(room.player,room.echo,room.Memory,room.Playback,7);Assert.IsTrue(gate.Open);Assert.IsFalse(gate.solid.enabled,"Do not close onto the player after timeout");room.player.ResetAt(new Vector2(136,53.5f));gate.Tick(room.player,room.echo,room.Memory,room.Playback,.02f);Assert.IsFalse(gate.Open);Assert.IsTrue(gate.Passed,"Crossing at timeout must still count after the gate closes behind the player");
   room.Step(new InputFrame{retry=true},.02f);Assert.IsFalse(gate.Open);Assert.AreEqual(0,gate.Remaining);Assert.IsFalse(gate.Passed);Assert.AreEqual(PlaybackState.Ready,room.Playback);

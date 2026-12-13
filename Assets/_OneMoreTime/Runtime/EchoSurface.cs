@@ -1,6 +1,13 @@
 using UnityEngine;
 namespace OneMoreTime {
 public sealed class EchoSurface : MonoBehaviour {
+ public bool EraBound{get;private set;}
+ public bool RecordedEraPast{get;private set;}
+ public void BindEra(bool past){EraBound=true;RecordedEraPast=past;}
+ public bool EraVisible{get;private set;}=true;
+ public bool ActiveInEra=>Active&&EraVisible;
+ // EraVisible is physical eligibility; an aura may reveal the sprite across eras.
+ public void SetEraVisible(bool visible,bool revealAcrossEra=false){EraVisible=visible;if(visual!=null)visual.renderer2D.enabled=visible||(revealAcrossEra&&Active);if(!visible&&support!=null)support.enabled=false;}
  public PlayerVisual visual;public SpriteRenderer support;
  float fade;public bool Active{get;private set;}public RecordedFrame Pose{get;private set;}
  public bool SupportPendingClearance{get;private set;}
@@ -20,7 +27,7 @@ public sealed class EchoSurface : MonoBehaviour {
   capturedBody=new Rect(Pose.position.x-width*.5f,Pose.position.y,width,height);
  }
  public bool CanSupport(PlayerMotor2D player){
-  if(!Active)return false;
+  if(!ActiveInEra)return false;
   if(SupportPendingLanding&&landingPlayer!=null&&landingPlayer.GroundContactVersion!=groundContactVersion){SupportPendingLanding=false;landingPlayer=null;}
   if(SupportPendingClearance){
    var owner=capturedPlayer!=null?capturedPlayer:player;if(owner==null)return false;

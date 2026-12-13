@@ -16,7 +16,7 @@ public class FiveAreaCampaignTests {
  void Tick(int n,bool hold=false,bool backwards=false){for(int i=0;i<n;i++)room.Step(default,.02f,false,backwards&&i==0,hold);}
  void RecordAt(Vector2 p){room.player.ResetAt(p);Tick(2);for(int i=0;i<14;i++)room.Step(default,.02f,true);room.Step(default,.02f);Tick(35);room.Step(default,.02f,true);room.Step(default,.02f);Tick(100);Assert.NotNull(room.replay.Memory);Assert.AreEqual(RewindPlaytest.Mode.Ready,room.replay.State);}
  void Play(bool hold=false){room.Step(default,.02f,true,false,hold);room.Step(default,.02f,false,false,hold);}
- [Test]public void CatalogHasFourPlayableAreasAndAPlannedFifth(){Assert.AreEqual(5,GameStructure.Parts.Length);Assert.AreEqual(12,GameStructure.RoomScenes.Length);Assert.AreEqual(14,SceneFlow.CampaignScenePaths.Length);Assert.AreEqual("Main_Room05",GameStructure.Next("Main_Room04"));Assert.AreEqual("Main_Room08",GameStructure.Next("Main_Room07"));foreach(var s in GameStructure.RoomScenes){string path=GameStructure.ScenePath(s);Assert.NotNull(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),path);Assert.IsTrue(EditorBuildSettings.scenes.Any(x=>x.enabled&&x.path==path),path);}
+ [Test]public void CatalogHasFivePlayableAreas(){Assert.AreEqual(5,GameStructure.Parts.Length);Assert.AreEqual(15,GameStructure.RoomScenes.Length);Assert.AreEqual(5,GameStructure.AvailableAreas);Assert.AreEqual(18,SceneFlow.CampaignScenePaths.Length);Assert.AreEqual("Main_Room05",GameStructure.Next("Main_Room04"));Assert.AreEqual("Main_Room08",GameStructure.Next("Main_Room07"));foreach(var s in GameStructure.RoomScenes){string path=GameStructure.ScenePath(s);Assert.NotNull(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),path);Assert.IsTrue(EditorBuildSettings.scenes.Any(x=>x.enabled&&x.path==path),path);}
   foreach(var legacy in new[]{"Main_Room04","Main_Room07"}){
    CollectionAssert.DoesNotContain(GameStructure.RoomScenes,legacy);
    CollectionAssert.DoesNotContain(SceneFlow.CampaignScenePaths,GameStructure.ScenePath(legacy));
@@ -148,7 +148,7 @@ public class FiveAreaCampaignTests {
    else {Assert.IsFalse(room.Complete,"Cannot skip ghost door or delivery");if(slot==10)GameStructure.Advance(SceneManager.GetActiveScene().name);}
    yield return null;
   }
-  Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);GameStructure.StartArea(5);Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);
+  Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);GameStructure.StartArea(5);yield return null;Assert.AreEqual("Area05_Room01",SceneManager.GetActiveScene().name);
  }
  [UnityTest]public IEnumerator WaterfallFinaleEntersThirdArea(){
   MainGameProgress.StartOver();EditorSceneManager.LoadSceneInPlayMode(GameStructure.ScenePath("Main_Room08"),new LoadSceneParameters(LoadSceneMode.Single));yield return null;var chapter=Object.FindAnyObjectByType<ChapterOneRoom>();chapter.AutoTick=false;typeof(ChapterOneRoom).GetMethod("CompleteTransition",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(chapter,null);yield return null;room=Object.FindAnyObjectByType<CaveRoom>();room.AutoTick=false;Assert.AreEqual("Area03_Room01",SceneManager.GetActiveScene().name);Assert.IsFalse(room.replay.ReplayUpgradeUnlocked);

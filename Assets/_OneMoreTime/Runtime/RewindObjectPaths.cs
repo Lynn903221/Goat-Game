@@ -8,9 +8,10 @@ public sealed class RewindObjectPaths {
  sealed class Track {public Transform target;public readonly List<Vector3?> points=new List<Vector3?>();}
  readonly List<Track> tracks=new List<Track>();
  readonly Dictionary<SpriteRenderer,Color> originalColors=new Dictionary<SpriteRenderer,Color>();
+ RewindPlaytest recorder;
  GameObject root;Material material;Texture2D dash;bool tinted;
  public void Begin(RewindPlaytest room){
-  Tint(false);ClearLines();tracks.Clear();originalColors.Clear();
+  recorder=room;Tint(false);ClearLines();tracks.Clear();originalColors.Clear();
   var targets=new HashSet<Transform>();
   foreach(var p in room.platforms)if(p.affectedByRewind)targets.Add(p.transform);
   foreach(var c in room.crates)if(c.affectedByRewind)targets.Add(c.transform);
@@ -22,13 +23,13 @@ public sealed class RewindObjectPaths {
  public void Tint(bool rewinding){
   if(!rewinding&&!tinted)return;
   if(rewinding&&!tinted){var renderers=new List<SpriteRenderer>(originalColors.Keys);foreach(var sr in renderers)if(sr!=null)originalColors[sr]=sr.color;}
-  foreach(var pair in originalColors)if(pair.Key!=null)pair.Key.color=rewinding?pair.Value*RewindTint:pair.Value;
+  foreach(var pair in originalColors)if(pair.Key!=null&&(recorder==null||recorder.IsRecorded(pair.Key.GetComponentInParent<RoomPlatform>())))pair.Key.color=rewinding?pair.Value*RewindTint:pair.Value;
   tinted=rewinding;
  }
  public void Show(Transform parent){
   ClearLines();root=new GameObject("Object replay traces");root.transform.SetParent(parent,false);
   if(material==null){dash=new Texture2D(16,1,TextureFormat.RGBA32,false);dash.name="Replay dash pattern";dash.wrapMode=TextureWrapMode.Repeat;dash.filterMode=FilterMode.Point;for(int x=0;x<16;x++)dash.SetPixel(x,0,x<9?Color.white:Color.clear);dash.Apply();material=new Material(Shader.Find("Sprites/Default"));material.mainTexture=dash;material.mainTextureScale=new Vector2(3,1);}
-  foreach(var track in tracks){var points=new List<Vector3>();foreach(var point in track.points){
+  foreach(var track in tracks){Component component=null;if(track.target!=null){component=track.target.GetComponent<RoomPlatform>();if(component==null)component=track.target.GetComponent<RewindCrate>();if(component==null)component=track.target.GetComponent<FloatingObject2D>();if(component==null)component=track.target.GetComponent<RewindParticipant>();}if(component!=null&&!recorder.IsRecorded(component))continue;var points=new List<Vector3>();foreach(var point in track.points){
    if(!point.HasValue||(points.Count>0&&Vector3.Distance(points[points.Count-1],point.Value)>2)){Draw(points);points.Clear();}
    if(point.HasValue)points.Add(point.Value);
   }Draw(points);}

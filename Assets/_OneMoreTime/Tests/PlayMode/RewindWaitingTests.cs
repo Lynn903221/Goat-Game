@@ -36,6 +36,9 @@ public class RewindWaitingTests {
  void Wait(int ticks){for(int i=0;i<ticks;i++)Act();}
  void Place(Vector2 position){replay.player.ResetAt(position+Vector2.up*.01f);Physics2D.SyncTransforms();Wait(3);}
  void Record(int ticks=60){
+  // These fixtures test objects recorded together across the room.
+  // FiveThreeFixTests separately verifies the behavior outside the view.
+  replay.view.orthographicSize=60;
   for(int i=0;i<13;i++)Act(record:true);
   Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);Act();Wait(ticks);
  }
@@ -128,13 +131,14 @@ public class RewindWaitingTests {
   Assert.Greater(replay.player.Position.x,position.x+.6f);Assert.AreSame(deck,replay.player.GroundCollider);
  }
 
- [UnityTest]public IEnumerator ReplacingSavedReplayWithShutterReleasesWaitingObjects(){
+ [UnityTest]public IEnumerator ShutterPreservesTheSavedReplayAndWaitingObjects(){
   yield return Load(true);Place(Source.activationPlate.transform.position);Place(chapter.room.start);Record();Finish();
   var log=Source.pool.Single(item=>item.gameObject.activeSelf);var position=log.transform.position;
   Act(shutter:true);Assert.IsTrue(chapter.room.shutter.Snapping);
-  Assert.IsFalse(replay.AwaitingReplay);Assert.IsNull(replay.Memory);Assert.AreEqual(RewindPlaytest.Mode.Idle,replay.State);
+  Assert.IsTrue(replay.AwaitingReplay);Assert.NotNull(replay.Memory);Assert.AreEqual(RewindPlaytest.Mode.Ready,replay.State);
   for(int i=0;i<30&&chapter.room.shutter.Snapping;i++)Act();
   Assert.IsFalse(chapter.room.shutter.Snapping);Wait(25);
+  Assert.AreEqual(position,log.transform.position);Play();Wait(25);
   Assert.Greater(log.transform.position.x,position.x+.8f);
  }
 

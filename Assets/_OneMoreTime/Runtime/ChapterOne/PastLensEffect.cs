@@ -2,7 +2,7 @@ using UnityEngine;
 namespace OneMoreTime {
 // Presentation only: era collision changes remain immediate and safe for midair switches.
 public sealed class PastLensEffect {
- public const float Duration=.36f;
+ public const float Duration=.62f;
  public float Remaining{get;private set;}
  public float PastAmount{get;private set;}
  bool past;Texture2D glass,patina;
@@ -46,19 +46,20 @@ public sealed class PastLensEffect {
   GUI.color=new Color(1,1,1,PastAmount);GUI.DrawTexture(new Rect(0,0,960,540),patina);
   if(Remaining>0){
    float progress=past?1-Remaining/Duration:Remaining/Duration;
-   float swing=Mathf.SmoothStep(0,1,Mathf.Clamp01(progress/.62f));
-   float zoom=Mathf.SmoothStep(0,1,Mathf.InverseLerp(.62f,1,progress));
-   float angle=90*(1-swing),radians=angle*Mathf.Deg2Rad;
-   // Orbit from off the upper-left around a hinge above the view. Once seated,
-   // enlarge only the lens until its rim passes beyond every gameplay corner.
-   var pivot=new Vector2(365,-315);var arm=new Vector2(480,270)-pivot;
-   var center=pivot+new Vector2(arm.x*Mathf.Cos(radians)-arm.y*Mathf.Sin(radians),arm.x*Mathf.Sin(radians)+arm.y*Mathf.Cos(radians));
-   float size=Mathf.Lerp(420,1250,zoom);
+   float swing=Mathf.SmoothStep(0,1,Mathf.Clamp01(progress/.55f));
+   // First swing the already full-size, centered lens onto the view, then zoom.
+   // A brief seated phase makes the hinge motion and subsequent zoom distinct.
+   float zoom=Mathf.SmoothStep(0,1,Mathf.InverseLerp(.65f,1,progress));
+   float angle=90*(1-swing);
+   float size=Mathf.Lerp(960*.8f,1320,zoom);
    GUI.BeginGroup(new Rect(0,0,960,540));
-   GUI.color=new Color(1,1,1,1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(.84f,1,progress)));
-   GUIUtility.RotateAroundPivot(angle,center);
-   GUI.DrawTexture(new Rect(center.x-size*.5f,center.y-size*.5f,size,size),glass);
-   GUI.matrix=oldMatrix;GUI.EndGroup();
+   var groupMatrix=GUI.matrix;
+   GUI.color=Color.white;
+   // The resting rectangle is centered from the outset. Rotation around this
+   // off-screen hinge carries it in from upper left without translating its anchor.
+   GUIUtility.RotateAroundPivot(angle,new Vector2(365,-315));
+   GUI.DrawTexture(new Rect(480-size*.5f,270-size*.5f,size,size),glass);
+   GUI.matrix=groupMatrix;GUI.EndGroup();
   }
   GUI.matrix=oldMatrix;GUI.color=old;
  }

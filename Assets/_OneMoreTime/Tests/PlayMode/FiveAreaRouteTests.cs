@@ -148,7 +148,7 @@ public class FiveAreaRouteTests {
   Land(28,26);Land(33,27);Tick(3);Assert.AreEqual(3,m.Current.sequence);
   Walk(31);DropTo(16);DropTo(14);Walk(16);Land(12,14);Walk(-10);m.Interact();Assert.IsTrue(m.Current.prize);
   Walk(12);Land(17,14);Walk(19);Land(22,16);Land(25,18);FlashDeck();
-  Photo(room.player.Position.x,room.player.Position.y,25,24.2f);Land(28,26);Land(32,27);Walk(34);Guardian();m.Interact();Assert.IsTrue(m.Current.delivered);EndManor();Tick(45);yield return null;Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);
+  Photo(room.player.Position.x,room.player.Position.y,25,24.2f);Land(28,26);Land(32,27);Walk(34);Guardian();m.Interact();Assert.IsTrue(m.Current.delivered);EndManor();Tick(45);yield return null;Assert.AreEqual("Area05_Room01",SceneManager.GetActiveScene().name);
  }
  void FlashDeck(){
   Assert.IsTrue(room.exploration.Flash());
