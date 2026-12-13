@@ -114,10 +114,7 @@ EditorBuildSettings:
     path: Assets/_OneMoreTime/Scenes/Debug_AssetSpace.unity
     guid: 23278c7e4daa14ab3a1429babca67ee0
   - enabled: 1
-    path: Assets/Area02ArtPreview/Area02_ArtPreview.unity
-    guid: 3a6b7c1628b70445ead2d9564dd2bc7e
-  - enabled: 1
-    path: Assets/Area03ArtPreview/Area03_ArtPreview.unity
-    guid: 12c06a3b5d8554875b1847d7f4366d2b
+    path: Assets/Area04ArtPreview/Area04_ArtPreview.unity
+    guid: 525eb60379ae94b0386747a099076108
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

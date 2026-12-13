@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 81dd53f3e30594d07af5a468fd834c90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1280769121237954331
+    second: Rain09_ad98673609d7_0
+  - first:
+      213: -2406909742417624139
+    second: Rain09_ad98673609d7_1
+  - first:
+      213: 784742305536972770
+    second: Rain09_ad98673609d7_2
+  - first:
+      213: 2476328753220291614
+    second: Rain09_ad98673609d7_3
+  - first:
+      213: 9138823425443067840
+    second: Rain09_ad98673609d7_4
+  - first:
+      213: 4896054828944779250
+    second: Rain09_ad98673609d7_5
+  - first:
+      213: -3043781874391702375
+    second: Rain09_ad98673609d7_6
+  - first:
+      213: 6127474566340285122
+    second: Rain09_ad98673609d7_7
+  - first:
+      213: -2907516086685865414
+    second: Rain09_ad98673609d7_8
+  - first:
+      213: 7331073193087567876
+    second: Rain09_ad98673609d7_9
+  - first:
+      213: -4051354158189183190
+    second: Rain09_ad98673609d7_10
+  - first:
+      213: 8238232601560626194
+    second: Rain09_ad98673609d7_11
+  - first:
+      213: -7575143688026524950
+    second: Rain09_ad98673609d7_12
+  - first:
+      213: -8862177339603812728
+    second: Rain09_ad98673609d7_13
+  - first:
+      213: 7190700721871797793
+    second: Rain09_ad98673609d7_14
+  - first:
+      213: -7065724937589248095
+    second: Rain09_ad98673609d7_15
+  - first:
+      213: 1083787710746795793
+    second: Rain09_ad98673609d7_16
+  - first:
+      213: 6456672758278494903
+    second: Rain09_ad98673609d7_17
+  - first:
+      213: 7637916407430493707
+    second: Rain09_ad98673609d7_18
+  - first:
+      213: 4680126150603967166
+    second: Rain09_ad98673609d7_19
+  - first:
+      213: 2474823030034974642
+    second: Rain09_ad98673609d7_20
+  - first:
+      213: -5949777149716920286
+    second: Rain09_ad98673609d7_21
+  - first:
+      213: -3739452008244791192
+    second: Rain09_ad98673609d7_22
+  - first:
+      213: -5121333795947782247
+    second: Rain09_ad98673609d7_23
+  - first:
+      213: -4802441924876573044
+    second: Rain09_ad98673609d7_24
+  - first:
+      213: 6581705390489662703
+    second: Rain09_ad98673609d7_25
+  - first:
+      213: -2221690782907086926
+    second: Rain09_ad98673609d7_26
+  - first:
+      213: -7337704389741566300
+    second: Rain09_ad98673609d7_27
+  - first:
+      213: 5503402215604217588
+    second: Rain09_ad98673609d7_28
+  - first:
+      213: -5810952688939941991
+    second: Rain09_ad98673609d7_29
+  - first:
+      213: 771026331569150844
+    second: Rain09_ad98673609d7_30
+  - first:
+      213: 7559772278618118729
+    second: Rain09_ad98673609d7_31
+  - first:
+      213: -1157040577254175139
+    second: Rain09_ad98673609d7_32
+  - first:
+      213: -562793165695771754
+    second: Rain09_ad98673609d7_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 123
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f6daedab436c110800000000000000
+      internalID: 1280769121237954331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 119
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b345c47750f89ed0800000000000000
+      internalID: -2406909742417624139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 117
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e790c918f6f3ea00800000000000000
+      internalID: 784742305536972770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_3
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 111
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c08c281efad5220800000000000000
+      internalID: 2476328753220291614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 105
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c77d826c7f93de70800000000000000
+      internalID: 9138823425443067840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 103
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7e6103de742f340800000000000000
+      internalID: 4896054828944779250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_6
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 99
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9942c1b038052c5d0800000000000000
+      internalID: -3043781874391702375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 97
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c214f047a9290550800000000000000
+      internalID: 6127474566340285122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_8
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 105
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aea5a168d66a7d0800000000000000
+      internalID: -2907516086685865414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4088f583a343db560800000000000000
+      internalID: 7331073193087567876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 83
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ff4ddabd2b6c7c0800000000000000
+      internalID: -4051354158189183190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_11
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 79
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214301137e4145270800000000000000
+      internalID: 8238232601560626194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_12
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 91
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2f2a853feafd690800000000000000
+      internalID: -7575143688026524950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 89
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ef568d9a8330580800000000000000
+      internalID: -8862177339603812728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e305565308ac360800000000000000
+      internalID: 7190700721871797793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_15
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 63
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afaf56ea9081fd90800000000000000
+      internalID: -7065724937589248095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_16
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 77
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f1ff64e236a0f00800000000000000
+      internalID: 1083787710746795793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_17
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 71
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba912c2aa5ba9950800000000000000
+      internalID: 6456672758278494903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_18
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 69
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06b50151845ff960800000000000000
+      internalID: 7637916407430493707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_19
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 65
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba04c600f523f040800000000000000
+      internalID: 4680126150603967166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_20
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 59
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7c0330f66585220800000000000000
+      internalID: 2474823030034974642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_21
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 57
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2280362a4352e6da0800000000000000
+      internalID: -5949777149716920286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_22
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 51
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868b2f1063cca1cc0800000000000000
+      internalID: -3739452008244791192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_23
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 43
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f545ceb0e5de8b0800000000000000
+      internalID: -5121333795947782247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_24
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 39
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86e945838c4a5db0800000000000000
+      internalID: -4802441924876573044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_25
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 37
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4f8686e2ae65b50800000000000000
+      internalID: 6581705390489662703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_26
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 45
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b740140108fa21e0800000000000000
+      internalID: -2221690782907086926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_27
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 23
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a621aefbbc3b2a90800000000000000
+      internalID: -7337704389741566300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_28
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6ef252823006c40800000000000000
+      internalID: 5503402215604217588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_29
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 31
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f322131595b5fa0800000000000000
+      internalID: -5810952688939941991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 25
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bd6ad0d5c33ba00800000000000000
+      internalID: 771026331569150844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_31
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 19
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ad0e185d4b9e860800000000000000
+      internalID: 7559772278618118729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_32
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 17
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e4d0aa9bd51ffe0800000000000000
+      internalID: -1157040577254175139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain09_ad98673609d7_33
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b9facf89e8038f0800000000000000
+      internalID: -562793165695771754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rain09_ad98673609d7_0: 1280769121237954331
+      Rain09_ad98673609d7_1: -2406909742417624139
+      Rain09_ad98673609d7_10: -4051354158189183190
+      Rain09_ad98673609d7_11: 8238232601560626194
+      Rain09_ad98673609d7_12: -7575143688026524950
+      Rain09_ad98673609d7_13: -8862177339603812728
+      Rain09_ad98673609d7_14: 7190700721871797793
+      Rain09_ad98673609d7_15: -7065724937589248095
+      Rain09_ad98673609d7_16: 1083787710746795793
+      Rain09_ad98673609d7_17: 6456672758278494903
+      Rain09_ad98673609d7_18: 7637916407430493707
+      Rain09_ad98673609d7_19: 4680126150603967166
+      Rain09_ad98673609d7_2: 784742305536972770
+      Rain09_ad98673609d7_20: 2474823030034974642
+      Rain09_ad98673609d7_21: -5949777149716920286
+      Rain09_ad98673609d7_22: -3739452008244791192
+      Rain09_ad98673609d7_23: -5121333795947782247
+      Rain09_ad98673609d7_24: -4802441924876573044
+      Rain09_ad98673609d7_25: 6581705390489662703
+      Rain09_ad98673609d7_26: -2221690782907086926
+      Rain09_ad98673609d7_27: -7337704389741566300
+      Rain09_ad98673609d7_28: 5503402215604217588
+      Rain09_ad98673609d7_29: -5810952688939941991
+      Rain09_ad98673609d7_3: 2476328753220291614
+      Rain09_ad98673609d7_30: 771026331569150844
+      Rain09_ad98673609d7_31: 7559772278618118729
+      Rain09_ad98673609d7_32: -1157040577254175139
+      Rain09_ad98673609d7_33: -562793165695771754
+      Rain09_ad98673609d7_4: 9138823425443067840
+      Rain09_ad98673609d7_5: 4896054828944779250
+      Rain09_ad98673609d7_6: -3043781874391702375
+      Rain09_ad98673609d7_7: 6127474566340285122
+      Rain09_ad98673609d7_8: -2907516086685865414
+      Rain09_ad98673609d7_9: 7331073193087567876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
