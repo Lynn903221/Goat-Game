@@ -39,33 +39,85 @@ public static class DebugStructureBuilder {
    }
    lab.eras=groups.ToArray();EditorSceneManager.SaveScene(scene,path);EditorSceneManager.CloseScene(scene,true);Register(path);
   }
+  BuildGallery();
+  if(previous.IsValid()&&previous.isLoaded)SceneManager.SetActiveScene(previous);
+ }
+ [MenuItem("Tools/One More Time/Rebuild campaign asset gallery")]
+ public static void BuildGallery(){
+  if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play mode first.");
+  if(Application.isBatchMode)EditorSceneManager.OpenScene(R+"/Scenes/MainMenu.unity",OpenSceneMode.Single);
+  var previous=SceneManager.GetActiveScene();
   var gallery=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Additive);SceneManager.SetActiveScene(gallery);
   var galleryRoot=new GameObject("Asset exhibition");var space=galleryRoot.AddComponent<AssetFreeSpace>();space.font=PresentationBuilder.Font;
   var camera=new GameObject("Gallery camera");space.view=camera.AddComponent<Camera>();space.view.orthographic=true;space.view.backgroundColor=new Color(.12f,.18f,.2f);space.view.clearFlags=CameraClearFlags.SolidColor;camera.AddComponent<AudioListener>();
   var goat=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(R+"/Prefabs/Player.prefab"),gallery);space.player=goat.GetComponent<PlayerMotor2D>();space.visual=goat.GetComponentInChildren<PlayerVisual>();space.player.tuning=AssetDatabase.LoadAssetAtPath<PlayerTuning>(R+"/Config/MainRoomPlayerTuning.asset");space.player.worldMask=1<<DemoBuilder.GetLayer();
   int index=0;
   var paths=AssetDatabase.GetAllAssetPaths().Where(p=>p.StartsWith("Assets/")&&!p.StartsWith("Assets/Artifacts/")&&!p.StartsWith(R+"/Generated/Gallery/")&&!AssetDatabase.IsValidFolder(p)).OrderBy(p=>p).ToArray();
-  space.inventory=paths;
-  foreach(string path in paths){
-   if(!(path.EndsWith(".png",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".jpg",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".asset")))continue;
-   var assets=AssetDatabase.LoadAllAssetsAtPath(path);var sprites=assets.OfType<Sprite>().ToArray();
-   if(sprites.Length>0){foreach(var sprite in sprites)Exhibit(galleryRoot.transform,sprite,null,path+" / "+sprite.name,index++);}
-   else {var texture=assets.OfType<Texture2D>().FirstOrDefault();if(texture!=null)Exhibit(galleryRoot.transform,null,texture,path,index++);}
+  space.inventory=paths;space.flySpeed=24;
+  space.sectionNames=new[]{"General","Area 1","Area 2","Area 3","Area 4","Area 5","Others"};
+  space.sectionPositions=new Vector2[7];
+  var dependencies=new System.Collections.Generic.HashSet<string>[5];
+  for(int part=0;part<5;part++){
+   var scenes=GameStructure.RoomScenes.Skip(part*3).Take(3).Select(GameStructure.ScenePath).ToArray();
+   if(part==4)scenes=scenes.Append(GameStructure.ScenePath("Area05_SummitEnding")).ToArray();
+   dependencies[part]=new System.Collections.Generic.HashSet<string>(scenes.Length>0?AssetDatabase.GetDependencies(scenes,true):new string[0]);
   }
-  for(int row=0;row<=index/12;row++){
-   var floor=new GameObject("Exhibition walkway "+row);floor.layer=DemoBuilder.GetLayer();floor.transform.position=new Vector2(34,-row*8-1);floor.AddComponent<BoxCollider2D>().size=new Vector2(78,.3f);
-   MainRoomArtBuilder.Wood(floor.transform,new Rect(-5,-row*8-1.15f,78,.3f));
+  float top=0;
+  for(int part=0;part<7;part++){
+   var section=new GameObject(space.sectionNames[part]);section.transform.SetParent(galleryRoot.transform);
+   space.sectionPositions[part]=new Vector2(0,top);int local=0;
+   Label(section.transform,part>=1&&part<=5?space.sectionNames[part]+" - "+new[]{"Forest","Waterfall","Cavern","Mansion","Tundra / Sakura"}[part-1]:space.sectionNames[part],new Vector2(6,top+4),.16f);
+   foreach(string path in paths){
+    if(!(path.EndsWith(".png",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".jpg",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".asset")))continue;
+    int category=GalleryCategory(path);
+    bool belongs=category>=0?part==category:part>=1&&part<=5?dependencies[part-1].Contains(path):part==6&&!dependencies.Any(d=>d.Contains(path));
+    if(!belongs)continue;
+    var assets=AssetDatabase.LoadAllAssetsAtPath(path);var sprites=assets.OfType<Sprite>().ToArray();
+    if(sprites.Length>0){foreach(var sprite in sprites)Exhibit(section.transform,sprite,null,path+" / "+sprite.name,local++,top);}
+    else{var texture=assets.OfType<Texture2D>().FirstOrDefault();if(texture!=null)Exhibit(section.transform,null,texture,path,local++,top);}
+   }
+   if(local==0)Label(section.transform,"No campaign assets yet",new Vector2(6,top+2),.08f);
+   int rows=Mathf.Max(1,Mathf.CeilToInt(local/12f));
+   for(int row=0;row<rows;row++){
+    float y=top-row*4.5f-1;
+    var floor=new GameObject("Exhibition walkway "+row);floor.transform.SetParent(section.transform);floor.layer=DemoBuilder.GetLayer();floor.transform.position=new Vector2(19,y);floor.AddComponent<BoxCollider2D>().size=new Vector2(46,.3f);
+    MainRoomArtBuilder.Wood(floor.transform,new Rect(-4,y-.15f,46,.3f));
+   }
+   index+=local;top-=rows*4.5f+8;
   }
   string galleryPath=R+"/Scenes/Debug_AssetSpace.unity";EditorSceneManager.SaveScene(gallery,galleryPath);EditorSceneManager.CloseScene(gallery,true);Register(galleryPath);
   if(previous.IsValid()&&previous.isLoaded)SceneManager.SetActiveScene(previous);AssetDatabase.SaveAssets();Debug.Log("Structured debug created; visual exhibits: "+index+"; asset inventory: "+paths.Length);
  }
- static void Exhibit(Transform parent,Sprite sprite,Texture2D texture,string name,int index){
-  var position=new Vector2(index%12*6,2-index/12*8);var go=new GameObject(name);go.transform.SetParent(parent);go.transform.position=position;
+ // Explicit pack families also cover new art not yet referenced by campaign scenes.
+ static int GalleryCategory(string path){
+  string p=path.ToLowerInvariant();
+  if(p.Contains("/goat/")||p.Contains("/ui/")||p.Contains("/abilityart/")||p.Contains("stonegoat")||p.Contains("goatdrowning")||p.Contains("goatportrait")||p.Contains("statue")||p.Contains("revive")||p.Contains("checkpoint"))return 0;
+  if(p.StartsWith("assets/area01artpreview/"))return 1;
+  if(p.StartsWith("assets/area02artpreview/")||p.Contains("/02_waterfall/"))return 2;
+  if(p.StartsWith("assets/area03artpreview/")||p.Contains("/03_cave/"))return 3;
+  if(p.Contains("/04_manor/"))return 4;
+  if(p.StartsWith("assets/goatterrainmodules/")){
+   if(p.Contains("/historical/"))return 6;
+   if(p.Contains("/waterfall/")||p.Contains("/curvedwaterfall/"))return 2;
+   if(p.Contains("/cave/"))return 3;
+   if(p.Contains("/manor/"))return 4;
+   if(p.Contains("/sakura/"))return 5;
+   return 6; // Summit variants have no assigned campaign yet.
+  }
+  return -1;
+ }
+ static void Exhibit(Transform parent,Sprite sprite,Texture2D texture,string name,int index,float top){
+  var position=new Vector2(index%12*3.5f,top+1-index/12*4.5f);var go=new GameObject(name);go.transform.SetParent(parent);go.transform.position=position;
   var sr=go.AddComponent<SpriteRenderer>();
   // Unsliced images use their imported texture through a saved sprite asset.
   if(sprite==null){string folder=R+"/Generated/Gallery";if(!AssetDatabase.IsValidFolder(folder))AssetDatabase.CreateFolder(R+"/Generated","Gallery");string path=folder+"/Texture"+AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(texture))+".asset";sprite=AssetDatabase.LoadAssetAtPath<Sprite>(path);if(sprite==null){sprite=Sprite.Create(texture,new Rect(0,0,texture.width,texture.height),Vector2.one*.5f,100);AssetDatabase.CreateAsset(sprite,path);}}
-  sr.sprite=sprite;float size=Mathf.Max(sprite.bounds.size.x,sprite.bounds.size.y);go.transform.localScale=Vector3.one*(size>0?4/size:1);
-  var label=new GameObject("Label");label.transform.SetParent(parent);label.transform.position=position+Vector2.down*2.6f;var text=label.AddComponent<TextMesh>();text.font=PresentationBuilder.Font;text.fontSize=28;text.characterSize=.07f;text.anchor=TextAnchor.UpperCenter;text.text=System.IO.Path.GetFileName(name);text.GetComponent<MeshRenderer>().sharedMaterial=PresentationBuilder.Font.material;
+  sr.sprite=sprite;float size=Mathf.Max(sprite.bounds.size.x,sprite.bounds.size.y);go.transform.localScale=Vector3.one*(size>0?2/size:1);
+  string caption=System.IO.Path.GetFileName(name);
+  if(caption.Length>26)caption=caption.Substring(0,23)+"...";
+  Label(parent,caption,position+Vector2.down*1.25f,.045f);
+ }
+ static void Label(Transform parent,string caption,Vector2 position,float size){
+  var label=new GameObject("Label");label.transform.SetParent(parent);label.transform.position=position;var text=label.AddComponent<TextMesh>();text.font=PresentationBuilder.Font;text.fontSize=28;text.characterSize=size;text.anchor=TextAnchor.UpperCenter;text.text=caption;text.GetComponent<MeshRenderer>().sharedMaterial=PresentationBuilder.Font.material;
  }
  static void Register(string path){EditorBuildSettings.scenes=EditorBuildSettings.scenes.Where(s=>s.path!=path).Concat(new[]{new EditorBuildSettingsScene(path,true)}).ToArray();}
 }

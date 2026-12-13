@@ -2,6 +2,23 @@ using UnityEngine;
 namespace OneMoreTime {
 [RequireComponent(typeof(Rigidbody2D),typeof(BoxCollider2D))]
 public sealed class PlayerMotor2D : MonoBehaviour {
+ // Optional room wind: collision-resolved airborne drift, never carried into other scenes.
+ public float AirDriftX {get;set;}
+ public float GravityMultiplier {get;set;}=1;
+ public bool CurrentEraPast {get;set;}
+ public float GroundWindSpeed {get;set;}
+ float groundWindClock;
+ float windAge;Vector3 previousWind;bool windEra;
+ public float WindStrength {get;private set;}
+ public void ResetWindStartup(){windAge=0;WindStrength=0;previousWind=new Vector3(float.NaN,0,0);}
+ void AdvanceWind(float dt){
+  var target=new Vector3(AirDriftX,GravityMultiplier-1,GroundWindSpeed);
+  if(target!=previousWind||windEra!=CurrentEraPast){windAge=0;previousWind=target;windEra=CurrentEraPast;}
+  // Vertical drafts must affect the first jump step. Horizontal gusts build over half a second.
+  windAge=target.sqrMagnitude==0?0:GravityMultiplier!=1?1:Mathf.Min(1,windAge+dt/.5f);
+  WindStrength=windAge;
+ }
+
  public PlayerTuning tuning; public LayerMask worldMask;
  public Vector2 Position {get;private set;} public Vector2 Velocity {get;private set;}
  public bool Grounded {get;private set;} public int Facing {get;private set;}=1;
@@ -17,20 +34,21 @@ public sealed class PlayerMotor2D : MonoBehaviour {
  public void Launch(Vector2 velocity){Velocity=velocity;Grounded=OnEcho=false;GroundCollider=null;coyote=buffer=0;mushroomFlight=true;}
  Rigidbody2D body; readonly RaycastHit2D[] hits=new RaycastHit2D[16]; float coyote,buffer;
  public struct RewindState {
-  public Vector2 position,velocity;public bool grounded,onEcho,onStationaryEcho,mushroomFlight;public int facing,visualState,visualFrame;
-  public Collider2D ground,dropped;public float coyote,buffer,poseTime,landingTime;
+  public Vector2 position,velocity;public float windAge;public Vector3 previousWind;public bool windEra;public bool grounded,onEcho,onStationaryEcho,mushroomFlight;public int facing,visualState,visualFrame;
+  public Collider2D ground,dropped;public float coyote,buffer,poseTime,landingTime,groundWindClock;
  }
- public RewindState CaptureRewind()=>new RewindState{position=Position,velocity=Velocity,grounded=Grounded,onEcho=OnEcho,onStationaryEcho=onStationaryEcho,mushroomFlight=mushroomFlight,facing=Facing,visualState=VisualState,visualFrame=VisualFrame,ground=GroundCollider,dropped=droppedPlatform,coyote=coyote,buffer=buffer,poseTime=poseTime,landingTime=landingTime};
+ public RewindState CaptureRewind()=>new RewindState{windAge=windAge,previousWind=previousWind,windEra=windEra,position=Position,velocity=Velocity,grounded=Grounded,onEcho=OnEcho,onStationaryEcho=onStationaryEcho,mushroomFlight=mushroomFlight,facing=Facing,visualState=VisualState,visualFrame=VisualFrame,ground=GroundCollider,dropped=droppedPlatform,coyote=coyote,buffer=buffer,poseTime=poseTime,landingTime=landingTime,groundWindClock=groundWindClock};
  public void RestoreRewind(RewindState s){
-  if(body==null)Init();Position=s.position;Velocity=s.velocity;mushroomFlight=s.mushroomFlight;Grounded=s.grounded;OnEcho=s.onEcho;onStationaryEcho=s.onEcho&&s.onStationaryEcho;Facing=s.facing;VisualState=s.visualState;VisualFrame=s.visualFrame;
-  GroundCollider=s.ground;droppedPlatform=s.dropped;carriedCollider=null;coyote=s.coyote;buffer=s.buffer;poseTime=s.poseTime;landingTime=s.landingTime;body.position=Position;transform.position=Position;
+  if(body==null)Init();windAge=s.windAge;previousWind=s.previousWind;windEra=s.windEra;WindStrength=windAge;Position=s.position;Velocity=s.velocity;mushroomFlight=s.mushroomFlight;Grounded=s.grounded;OnEcho=s.onEcho;onStationaryEcho=s.onEcho&&s.onStationaryEcho;Facing=s.facing;VisualState=s.visualState;VisualFrame=s.visualFrame;
+  GroundCollider=s.ground;droppedPlatform=s.dropped;carriedCollider=null;coyote=s.coyote;buffer=s.buffer;poseTime=s.poseTime;landingTime=s.landingTime;groundWindClock=s.groundWindClock;body.position=Position;transform.position=Position;
  }
  public void Init(){body=GetComponent<Rigidbody2D>();body.bodyType=RigidbodyType2D.Kinematic;body.gravityScale=0;body.freezeRotation=true;var c=GetComponent<BoxCollider2D>();c.size=new Vector2(tuning.width,tuning.height);c.offset=new Vector2(0,tuning.height/2);Position=body.position;}
- public void ResetAt(Vector2 p){if(body==null)Init();Position=p;Velocity=Vector2.zero;mushroomFlight=false;Grounded=OnEcho=onStationaryEcho=false;GroundCollider=null;droppedPlatform=null;coyote=buffer=poseTime=landingTime=0;VisualState=VisualFrame=0;body.position=p;transform.position=p;}
+ public void ResetAt(Vector2 p){if(body==null)Init();ResetWindStartup();Position=p;Velocity=Vector2.zero;mushroomFlight=false;Grounded=OnEcho=onStationaryEcho=false;GroundCollider=null;droppedPlatform=null;coyote=buffer=poseTime=landingTime=groundWindClock=0;VisualState=VisualFrame=0;body.position=p;transform.position=p;}
  public void ReleaseEchoSupport(bool stationaryOnly=false){if(!OnEcho||stationaryOnly&&!onStationaryEcho)return;OnEcho=onStationaryEcho=false;Grounded=false;GroundCollider=null;carriedCollider=null;coyote=0;}
  // A single motor owns every displacement, including platform carry. Echo has no solid side collider.
  public void Step(InputFrame input,float dt, bool echoActive=false,Vector2 echoOld=default,Vector2 echoNew=default,RoomPlatform[] platforms=null,bool stationaryEchoActive=false,Vector2 stationaryEcho=default){
   if(body==null)Init();
+  AdvanceWind(dt);
   if(droppedPlatform!=null&&(Position.y+tuning.height<droppedPlatform.bounds.min.y||Mathf.Abs(Position.x-droppedPlatform.bounds.center.x)>(droppedPlatform.bounds.size.x+tuning.width)/2))droppedPlatform=null;
   if(input.drop&&Grounded&&GroundCollider!=null&&GroundCollider.TryGetComponent<OneWayPlatform>(out _)){
    droppedPlatform=GroundCollider;Grounded=OnEcho=false;GroundCollider=null;coyote=buffer=0;input.jump=false;
@@ -62,9 +80,10 @@ public sealed class PlayerMotor2D : MonoBehaviour {
   }
   if(takeoff){v.y=tuning.jumpSpeed;buffer=coyote=0;Grounded=OnEcho=false;}
   else if(!mushroomFlight&&!input.held&&v.y>0)v.y*=.5f;
-  v.y=Mathf.Max(-tuning.terminalSpeed,v.y-tuning.gravity*dt);
+  v.y=Mathf.Max(-tuning.terminalSpeed,v.y-tuning.gravity*Mathf.Lerp(1,GravityMultiplier,WindStrength)*dt);
+  if(Grounded&&GroundWindSpeed!=0){groundWindClock+=dt;if(groundWindClock>=1f-.0001f){MoveAxis(GroundWindSpeed*WindStrength,true);groundWindClock-=1f;}}else groundWindClock=0;
   Vector2 prior=Position;
-  if(MoveAxis(v.x*dt,true))v.x=0;
+  if(MoveAxis((v.x+(!Grounded?AirDriftX*WindStrength:0))*dt,true))v.x=0;
   Grounded=false;GroundCollider=null;
   if(MoveAxis(v.y*dt,false)){if(v.y<0)Grounded=true;v.y=0;}
   if(platforms!=null&&!takeoff){foreach(var platform in platforms){

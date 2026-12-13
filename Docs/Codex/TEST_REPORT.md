@@ -1,3 +1,219 @@
+## 2026-12-14 · Area 5 integration on `codex/area-5-and-art-handoffs`
+
+The PR branch starts from upstream `02af8b31`. It connects 4-3 to 5-1 through 5-3 and the summit ending. The shared settings panel now includes language alongside audio and keybindings. The cave and mansion retain their puzzle conditions plus the statue height check. The Area 2 and 3 preview entries and original materials remain intact. The rebuilt gallery includes 2,633 exhibits.
+
+Unity 6000.6.0f1 ran the following checks in isolated projects based on `cpcap1214/Goat-Game` at `02af8b31`.
+
+| Check | Result |
+| --- | --- |
+| Settings and keybindings, Edit Mode | PASS · 7/7 |
+| Focused Play Mode selection | PASS · 95/95 |
+| Broader Play Mode selection, original main | FAIL · 93/100 |
+| Broader Play Mode selection, PR | FAIL · 106/112 |
+| Full manual playthrough, Web build and browser | NOT RUN |
+
+The broader PR run includes 12 additional cases. All six failing names also fail on the original branch. The original Shutter replacement test now checks that Shutter preserves a stored replay. Tests that teleport the goat explicitly frame the camera for visibility-dependent rewind. The remote cave gate stores the timer for its pressure plate, so recording that plate also captures the timer.
+
+See [merge checks](Evidence/2026-12-14-merge.md), [Area 2 art](AREA_2_TEXTURE_ART_HANDOFF.md) and [Area 5 art](AREA_5_TEXTURE_ART_HANDOFF.md).
+
+# 2026-12-13 — 5-3 waterfall source
+
+The past waterfall starts inside a mossy rock spring beneath the checkpoint. The spring remains when *8 stops the water. Only this cascade uses the 3.8-unit fade. Collision and puzzle rules are unchanged.
+
+PASS — Unity Play Mode 7/7 with `-testFilter "WaterfallPhotoTemp|SpillwayTests|WaterFeatureTests"` including a temporary capture run. Reviewed the flowing spring in the rendered frame. Evidence in `Docs/Codex/Evidence/2026-12-13-waterfall-spring.xml`. Full campaign NOT RUN.
+
+# 2026-12-13 — Statue height and 5-3 waterfall
+
+Statue proximity now requires feet at or above the base. This rule is independent of 5-3.
+
+The waterfall occupies the only opening in the ridge. Ride *7 through the past flow and land on *8 to stop it. The old stream bed still blocks ascent in the past. Switch to the present on the matching square and jump through the cleared shaft. The valve latches until retry or rewind restores the prior state.
+
+PASS — Unity Play Mode 4/4 with `-testFilter 'SpillwayTests|IceBlocksShuttleAndRemovalLetsItContinue'`. Covered shuttle collision, early era switch inside the fall, checkpoint height, state restoration, retry and the motor-driven route from *7 to the next statue. Evidence in `Docs/Codex/Evidence/2026-12-13-spillway.xml`. Full traversal and manual visual review NOT RUN.
+
+---
+
+# 2026-12-13 — 5-3 upper route, revised sketch 18
+
+Updated the hollow river and ice basin, three signs, safe approach, five one-way ice decks and summit cloud bank with rising petals. Shared vertical wind applies immediately and horizontal wind reaches full strength in 0.5 seconds.
+
+PASS — Unity batch command `unity run . -- -executeMethod OneMoreTime.EditorTools.ChapterOneExpansionBuilder.PolishUpperRoute` saved `Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity`. NOT RUN — Play Mode, visual traversal or automated tests.
+
+---
+
+# 2026-12-13 — Area 2 texture-art handoff
+
+Documentation-only update: added the AI texture handoff in Docs/Codex and the Unity project art folder. No code, scene, or asset changes were made.
+
+Tests: NOT RUN (no runtime or gameplay implementation changed).
+
+---
+
+# 2026-12-13 — Correct *11 to ice-skinned one-way platforms
+
+The two present ledges at *11 now use the wooden platforms' 0.18-unit-thick top collision and OneWayPlatform behavior, including jump-through from below and down+jump drop-through. Pale-blue ice body and white frozen rim replace the solid 0.8-unit blocks. Widths, top heights and present-only availability remain unchanged. Full builder and targeted correction use the same setup.
+
+PASS: Unity scene patch saved, scriptCompilationFailed=false. NOT RUN: gameplay test.
+
+---
+
+# 2026-12-13 — Restore river at 5-3 *15
+
+Restored the missing L-shaped water beside the sakura hollow: a narrow cascade down the right wall (y=96 to 88) feeding the leftward river surface (x=91.2..93.2, y=88). Animated water is past-only; present retains the existing horizontal ice step and adds its vertical frozen counterpart. River art draws above the wall so it remains visible. Registered past-only drowning volume and preserved the addition in full/upper regeneration.
+
+PASS: Unity targeted patch saved Area05_Room03, scriptCompilationFailed=false. NOT RUN: gameplay/visual test. No push/publication.
+
+---
+
+# 2026-12-13 — *11 ice platforms and *13 clearance
+
+Replaced *11's two present grassy columns with present-only monochrome ice platforms, preserving their top positions and widths. Raised the lowest past wooden step by 1 unit (top 58.3). Raised *13's floating spike wedge and its attached hazard strips by 4 units (bottom 81, highest tip 88), opening the lower passage and raising the obstruction above the normal jump route. Increased each consecutive ice-block height gap by 1 unit: base unchanged, middle +1, upper +2; upper two remain 0.5 units thick. Full and targeted builders retain the revisions.
+
+PASS: actual Unity targeted scene save, scriptCompilationFailed=false, git diff --check. NOT RUN: gameplay/reachability test. Scene: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity; launch Debug > 5-3. No commit/push.
+
+---
+
+# 2026-12-13 — Visible 5-3 spikes
+
+Fixed invisible spike strips: the builder loaded SteelSpike.png as a Sprite, but that asset is imported as a texture and returned null. It now uses the existing Generated/SteelSpike.asset. Applied the repair to all 161 spike visuals in Area05_Room03, with centered local transforms and the original rotation, size, sorting order and hazard collision preserved. Full/upper regeneration uses the corrected reference.
+
+PASS: actual Unity patch saved, 161 sprites repaired, scriptCompilationFailed=false; git diff --check. NOT RUN: visual gameplay check. No build or publication.
+
+---
+
+# 2026-12-13 — 5-3 fixes and one-second wind startup
+
+PASS — Unity PlayMode: 9/9 focused tests, 0 failed, 0.73 seconds. Command: `/Users/wesley/.unity/bin/unity command run_tests --mode playmode --filter FiveThreeFixTests --async_tests --format json`. Evidence: `Docs/Codex/Evidence/2026-12-13-five-three-fixes.json`.
+
+Covered filter collision push-out, horizontal mushroom momentum, waterfall ice blocking/releasing *7, offscreen platforms and pooled floating objects remaining live through rewind/wait, newly visible objects entering recording scope, shared dam outlet restoration, full-strength 1.6/0.8 jump heights, and one-second wind startup with era-change reset. Earlier dam checks used incorrect era/assumed artwork coordinates; corrected the test to use the actual saved scene, then all passed.
+
+PASS — real Unity compilation and targeted 5-3 scene save; git diff --check. NOT RUN — full route traversal, visual playtest, whole-game regression or standalone build. These focused tests do not establish complete route reachability.
+
+---
+
+# 2026-12-13 — Upper 5-3 and final photo scene
+
+PASS — actual Unity `UpdateAreaFiveThreeUpper()` saved upper route and ending; Logs/Editor.log: “5-3 upper route and sakura summit ending saved.” `BuildSakuraSummitEnding()` returned saved=true, compilationFailed=false after final art/framing correction. Both scenes are build-registered.
+
+PASS — temporary Editor camera render inspected at the sunset viewpoint; corrected the sun to explicit circular mesh geometry and raised mountain silhouettes into frame. Evidence: /private/tmp/sakura-ending-preview.png (temporary, not runtime content). This is a static render, not a cutscene playtest.
+
+NOT RUN — full upper/lower traversal, timing/reachability, ability-assisted solutions, complete cloud transition / final input sequence, automated suites and standalone build. Existing lower route preserved using an upper-only patch.
+
+---
+
+# 2026-12-13 — 5-3 lower half
+
+PASS — real Unity `ChapterOneExpansionBuilder.BuildAreaFiveThree()` saved Area05_Room03 and registered its build scene. Final eval also saved the targeted 5-2 onward reference and returned saved=true, compilationFailed=false. Logs/Editor.log contains “5-3 lower half saved. Upper half intentionally unfinished.” Unity generated asset metadata.
+
+NOT RUN — full traversal, visual playtest, standalone build or automated suites. Jump targets use fixed-step builder calibration; practical route timing/reachability remains for playtesting. User confirmed *6/*7 move only while held. Upper half/*12 remain unspecified and unimplemented.
+
+---
+
+## 2026-12-12 — 5-2 dam platforming revision
+
+A/B water pillars and corresponding solid ice pillars are now 1.5 units wide, with centers and heights preserved. The past plate now selects A while pressed and B while released (initially B), replacing the earlier toggle rule. Recorded-era replay/afterimage sources still count. Rewind preserves selected channel state. Updated both builder and existing scene through the targeted dam patch.
+
+PASS: Unity UpdateAreaFiveTwoDam returned saved=true, compilationFailed=false. Stopped Play mode using existing authorization. Gameplay test NOT RUN.
+
+## 2026-12-12 — Present-only 5-2 mist revision
+
+Registered the mist in TundraLandscape.presentArt; switching eras hides it in the past. Photoflash skips inactive fog, preserving separation. PASS: targeted Unity scene save returned saved=true, compilationFailed=false. Gameplay NOT RUN.
+
+# 2026-12-12 — 5-2 existing mist integration
+
+PASS: Unity eval `ChapterOneExpansionBuilder.UpdateAreaFiveTwoMist()` returned saved=true, compilationFailed=false. Editor was not in Play mode. Existing FlashMist prefab is connected to the room photoflash fog array; no replacement mist implementation or room rebuild. NOT RUN: visual playtest and full regression.
+
+---
+
+# 2026-12-12 — Cross-era replay aura
+
+- PASS: real Unity AssetDatabase.Refresh imported new runtime/shader and generated metadata. Eval returned compiling=false, compilationFailed=false, shaderLoaded=true, shaderSupported=true, shaderErrors=0.
+- Physical support continues to require EchoSurface.ActiveInEra; the aura only overrides renderer visibility. Sprite copies contain no gameplay scripts or colliders; mechanism era checks remain unchanged.
+- NOT RUN: visual/play-mode regression, full traversal, standalone build. No claim of visual validation.
+
+---
+
+# 2026-12-12 — Area 5-2 / cross-era replay interaction
+
+- PASS — real Unity `ChapterOneExpansionBuilder.BuildAreaFiveTwo()` saved Area05_Room02. Evidence: Logs/Editor.log, “Area 5-2 saved. Wind drift present=-4.863636, past=0.8181819; full held-jump time=0.88”.
+- PASS — targeted Unity scene API update saved 5-1 → 5-2 progression.
+- PASS — `unity command eval` returned compiling=false and compilationFailed=false after runtime changes.
+- Wind ranges are calibrated using the fixed-step jump model; no claim of a completed human traversal or measured final landing test.
+- NOT RUN — full room traversal, visual camera/era review, automated suites, standalone build. No remote push.
+
+---
+
+# 2026-12-12 — Lower 5-1 exit and keep replay in its recorded era
+
+- Lowered only the 5-1 exit bank from y=15 to y=12, including collision, present/past surface and fill art, exit sign and trigger. Updated AreaFiveBuilder to retain this on regeneration; final horizontal gap remains unchanged.
+- RewindPlaytest captures the active era when recording begins. ChapterOneRoom and AbilityLab report era switches. Replay sprite, trace and player-support eligibility belong to that recorded era; switching away hides them without clearing memory, resetting playback time or stopping forward/reverse playback. Switching back displays the current replay pose (including a parked final frame).
+- Echo Active remains the timeline state; ActiveInEra controls current-world support and pressure-plate interaction. Shutter remains independent. Existing one-recording limit and recording filter lock unchanged.
+- PASS: Unity compiled with scriptCompilationFailed=false and saved the targeted scene change with exitFloor=12. NOT RUN: full gameplay and automated suites. No unrelated scene rebuild.
+
+---
+
+# 2026-12-12 — Block filter switching during recording
+
+- Existing filter paths did not guard Recording. Added guards in ChapterOneRoom.TrySwitchEra (including 5-1), AbilityLab and legacy NostalgiaChapter.TrySwitch.
+- Filter presses during recording are discarded, not delayed until recording ends. Existing rewind lock remains. No scene changes or UI explanation added.
+- PASS: Unity script import and compilation (compiling=false, scriptCompilationFailed=false). Gameplay/full suites NOT RUN.
+
+---
+
+# 2026-12-11 — Replay landing, present respawn, wind cue and lens fixes
+
+- Replay collision qualification now begins at completion of the fast world rewind, rather than restarting when playback begins. A real ground/platform contact while waiting to replay counts. Replay restart does not erase that contact; a new recording or respawn starts a new contact requirement. Shutter keeps its separate existing gate. No gameplay explanation added.
+- Chapter rooms and filter practice reset era/lens presentation to present after retry/death, including death during recording followed by fast rewind. Ordinary recording rewind still restores the recorded era. Filter acquisition is retained.
+- Present wind adds one collision-resolved 0.1-unit grounded nudge each second; the timer resets when outside the zone or in the past. Its timer participates in player snapshots. Existing airborne drift and 9-unit maximum held jump remain unchanged.
+- Lens uses a canonical centered 768-pixel diameter (80% of 960-wide viewport), rotates around the upper-left off-screen hinge, seats briefly, then zooms to 1320 pixels to cover every corner. No early fade-out of the rim; transition duration 0.62 seconds. Reverse switches retrace this motion.
+- PASS: actual Unity import/compilation confirmed with compiling=false, GroundWindSpeed property present, lens duration 0.62. NOT RUN: full gameplay, visual playtest and automated suites. Runtime-only changes; no scene regeneration.
+
+---
+
+# 2026-12-11 — Official Area 5-1: tundra / sakura filter discovery
+
+- Implemented `Assets/_OneMoreTime/Scenes/Campaign/Area05_Room01.unity` using the supplied layout (one dot = one unit). New builder: `ChapterOneExpansionBuilder.BuildAreaFive`, Unity menu Tools > One More Time > Build Area 5 Room 1. It manages only the new scene's Area 5-1 Managed root.
+- Orange layout markings now mean past/sakura objects for future drawings. The long bridge and wood branch decks collide only in the past. Present bridge art consists of broken hanging remnants with no usable crossing collision. Existing earlier-room orange conventions are not retroactively changed.
+- E investigates the glimmer at the snow pile (20,-6), grants the Past Lens item and enables the configured Filter key. The unlock survives death/rewind within this room; direct scene entry starts with discovery uncollected. Brief item reveal and pickup prompt added. Snow banks/bare trees and pale-blue sky change to green/petal banks, low-poly sakura trees and sunset-orange sky.
+- Present-only rightward airborne wind starts at x=67, turns off left of that boundary and in the past. Added collision-resolved AirDriftX to the existing fixed-clock motor; default zero preserves other rooms. Wind drift 4.227273 units/sec yields a 9-unit maximum held rightward jump at speed 6 on equal-height ground. Short jumps, leftward motion and differing landing heights naturally differ.
+- User confirmed retaining the drawing's final spacing and requiring abilities: final pit spans x=78..89 (11 units), with exit floor y=15. No extra shortcut platforms added. Wind-threshold statue checkpoint at (66.4,8); invisible fall death at y=-14.5, below camera bounds. Upper camera boundary has no ceiling collider.
+- Prior abilities remain available: Shutter, Record/Replay+, Photoflash. Filter becomes available after pickup. Era state and flash fog/cooldown state use the existing rewind participants and clock; wind displacement is included in recorded player positions.
+- Campaign/debug now opens 5-1 after 4-3; 5-2/5-3 remain disabled. Completing 5-1 shows that 5-2 is not built yet. Original intro and earlier room layouts preserved.
+- PASS: actual Unity script import and BuildAreaFive generation completed (Editor log: Area 5-1 saved). Actual motor calibration on an isolated temporary floor measured 8.999268 units over 44 steps (0.88 sec), landed=true. Temporary calibration objects removed.
+- NOT RUN: full room traversal, novice playtesting, Web build and broad test suites. Requested simple tree artwork is temporary. PDFs not regenerated this turn.
+
+---
+
+# 2026-12-11 — Tileable pack gallery expansion
+
+- Found `AssetPacks/Tileable/20261210`: Current 796 PNGs, Historical 99, Large 328. Imported all 1,223 PNGs and their original supplied metadata to `Assets/GoatTerrainModules/`; package scripts, validation scenes, and prefabs were not required for this sprite gallery and were not imported. Original PPU/pivots preserved.
+- Gallery now has General, Areas 1–5, Others. General includes goat/character art, StoneGoat revive statue, UI and ability icons. Explicit pack family routing puts river/large waterfall in Area 2, cave in Area 3, manor in Area 4, Sakura/snow in Area 5. Historical and unassigned Summit variants remain Others. Campaign scene dependencies categorize the remaining existing assets.
+- Seven section navigation buttons fit within the screen. Half-size exhibits and 24-unit/second flight retained. Area 5 gallery art does not unlock unfinished campaign rooms.
+- PASS: Unity Pipeline import and gallery-only generation completed; Editor log reports 1,927 visual exhibits and 2,673 inventory entries. Saved `Assets/_OneMoreTime/Scenes/Debug_AssetSpace.unity` with seven section entries.
+- Full package import was cancelled at Unity's unsigned-package prompts; used only image data and original metadata instead. Editor was taken out of Play mode under prior authorization; no unrelated scenes regenerated.
+- NOT RUN: interactive gameplay or automated suites. Evidence: `Logs/Editor.log`, `Structured debug created; visual exhibits: 1927; asset inventory: 2673`.
+
+---
+
+# 2026-12-11 — Options menu, audio and language
+
+- Replaced main/pause-menu Key Bindings entries with a shared Options menu, including legacy rooms and ability practice.
+- Added master/music/effects sliders with immediate audio changes and PlayerPrefs persistence when Options closes. Keybindings remain a nested page; Escape returns to Options, then pause/menu without accidentally resuming gameplay.
+- Added persistent Traditional Chinese / English selection. Main/pause/campaign labels and existing authored bilingual UI strings switch immediately through GameUI. This is UI localization, not a full story translation: Chinese-only narrative/tutorial prose and some custom-rendered debug text retain their existing language.
+- Updated existing keybinding pause tests to navigate the new parent Options screen (not run).
+- PASS: Unity Pipeline AssetDatabase.Refresh and subsequent eval resolved OneMoreTime.OptionsMenu with compiling=false and no diagnostics. Initial test-assembly type mismatches were corrected for the new wrapper.
+- NOT RUN: gameplay, audio listening, full test suites or Web build. Existing gallery edits preserved. No scene regeneration needed for runtime-drawn menus.
+
+---
+
+# 2026-12-11 — Campaign gallery organization
+
+- Grouped gallery exhibits by actual campaign scene asset dependencies: Forest, Waterfall, Cavern, Mansion, Tundra/Sakura (empty until assets exist), and Shared/Other. Assets used by multiple campaigns appear in each relevant section; character/UI and unused assets remain in Shared/Other.
+- Exhibit maximum dimension reduced from 4 to 2 units, with tighter rows and columns. Flying speed increased from 12 to 24 units/second. Added campaign navigation buttons; Tab still toggles walking/flying, F1 opens the complete inventory.
+- Added gallery-only builder so refreshing the gallery does not regenerate ability practice scenes.
+- PASS: running Unity Editor imported scripts and completed `OneMoreTime.EditorTools.DebugStructureBuilder.BuildGallery()` via Unity Pipeline with result `Gallery saved`, no diagnostics. Scene: `Assets/_OneMoreTime/Scenes/Debug_AssetSpace.unity`.
+- NOT RUN: interactive gameplay or automated suites (user will playtest). No campaign gameplay, source sprite sizes, or main-level movement speeds changed.
+
+---
 ## 2026-12-14 Area04 切房工具修復
 
 PASS：GameView 自動完整顯示；自有 GUI 狀態與可換行工具列；三房原生 GUI 點擊、原版切房、單一巡覽控制器、Input System PageUp／PageDown、窄直向視窗實際點擊。Unity 保持 Room01 巡覽。未重跑完整玩法；未改 Overlay／素材／正式關卡，未推送。詳見 AREA04_ART_PREVIEW.md 切房修正節。

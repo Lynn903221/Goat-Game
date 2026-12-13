@@ -3,6 +3,7 @@ using UnityEngine;
 namespace OneMoreTime {
 public sealed class PauseScreen {
  public enum Command { None, Resume, Reset, Retry }
+ static readonly string[] EnglishTabs = { "Snap", "Rec", "Rev", "Flash", "Lens" };
  static readonly string[] Tabs = { "定格", "錄影", "倒放", "閃光", "濾鏡" };
  static readonly CameraModules[] Modules = {
   CameraModules.Shutter, CameraModules.Replay, CameraModules.AdvancedReplay,
@@ -39,7 +40,7 @@ public sealed class PauseScreen {
   GameUI.Text(new Rect(68, 111, 256, 29), title, 16, GameUI.Muted);
   GameUI.Divider(68, 147, 256);
   if (GameUI.Button(new Rect(68, 166, 256, 41), "繼續遊戲", true, "Esc")) return Command.Resume;
-  if (GameUI.Button(new Rect(68, 219, 256, 41), "音量與按鍵設定")) controls.Open();
+  if (GameUI.Button(new Rect(68, 219, 256, 41), "遊戲設定 / Settings")) controls.Open();
   if (GameUI.Button(new Rect(68, 272, 256, 41), "重新挑戰")) return Command.Reset;
   if (GameUI.Button(new Rect(68, 325, 256, 41), "回到主選單")) SceneFlow.Load(0);
   GameUI.Divider(68, 386, 256);
@@ -51,8 +52,9 @@ public sealed class PauseScreen {
    else GameUI.Text(new Rect(190, 418, 134, 36), equipped == CameraModules.None ? "尚無裝備" : "目前裝備", 15, GameUI.Muted, TextAnchor.MiddleRight);
   }
   GameUI.Text(new Rect(390, 65, 300, 36), "技能教學", 24, GameUI.Cream);
-  for (int i = 0; i < Tabs.Length; i++) {
-   if (GameUI.Button(new Rect(390 + 102*i, 114, 92, 37), Tabs[i], selected == i))
+  string[] tabs = GameLanguage.English ? EnglishTabs : Tabs;
+  for (int i = 0; i < tabs.Length; i++) {
+   if (GameUI.Button(new Rect(390 + 102*i, 114, 92, 37), tabs[i], selected == i))
     Inspect(equipped, i);
   }
   GameUI.Text(new Rect(670, 65, 220, 36), Available ? "本關可用" : "本關尚不可用 · 預覽", 15,
@@ -85,6 +87,41 @@ public sealed class PauseScreen {
  void DrawLesson(bool classic) {
   string record = Key(GameAction.RecordReplay), direction = Key(GameAction.ReplayDirection);
   string snap = Key(GameAction.Shutter), jump = Key(GameAction.Jump);
+  if (GameLanguage.English) {
+   switch (selected) {
+    case 0:
+     Lesson("Make a step in midair", $"Jump with {jump} beside a high ledge.",
+      $"Press {snap} as you rise to leave a copy.",
+      "Land, jump onto the copy, then jump to the ledge.",
+      classic ? $"Press {snap} again to clear your copy." : $"Press {snap} earlier for a lower step.");
+     break;
+    case 1:
+     Lesson("Hold a plate with a replay", classic ? $"Tap {record} to record." : $"Hold {record} briefly to record, then release.",
+      $"Wait on the plate. Tap {record} to save and rewind.",
+      $"Tap {record} to replay. Cross while the copy waits.",
+      classic ? "After playback, tap Record to clear the memory." : "You have up to 10 seconds. Waiting counts too.");
+     break;
+    case 2:
+     Lesson("Turn a fall into a lift", $"Hold {record}, drop into a pit, then tap {record} to save.",
+      $"Tap {direction} to reverse, then {record} to play.",
+      $"Hold {direction} to pause the copy and jump onto it.",
+      $"Release {direction} to resume. Tap to change direction.");
+     break;
+    case 3:
+     Lesson("Clear the mist", "Move close to the mist.",
+      $"Press {Key(GameAction.Flashlight)} to reveal nearby platforms.",
+      "Cross before the mist returns.",
+      "Wait for the flash to recharge before using it again.");
+     break;
+    case 4:
+     Lesson("Find a route through time", "Look for a safe spot near the broken bridge.",
+      $"Press {Key(GameAction.Filter)} to switch eras and check the path.",
+      $"Jump with {jump}. You can switch eras in midair.",
+      "Save your recording before switching eras.");
+     break;
+   }
+   return;
+  }
   switch (selected) {
    case 0:
     Lesson("留下分身，搭出空中踏板", $"靠近高台，按 {jump} 起跳。",
@@ -115,7 +152,7 @@ public sealed class PauseScreen {
     Lesson("在兩個年代之間找路", "遇到斷橋時，先在安全的地面觀察另一個年代的平台。",
      $"按 {lens} 切換年代，確認前方的落腳點。",
      $"按 {jump} 跳過去。需要時可在空中再按 {lens}。",
-     "切換後會卡進牆裡時，先移到空曠的位置再試。");
+     "錄影時無法切換年代。先保存錄影，再切換年代。");
     break;
   }
  }

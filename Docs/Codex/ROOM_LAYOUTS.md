@@ -1,3 +1,99 @@
+# 5-3 current layout — 2026-12-13
+
+The [Area 5 art handoff](AREA_5_TEXTURE_ART_HANDOFF.md) has the current marker list, dimensions and valve states. The following notes supersede older layout entries.
+
+- *6 is the vertical shuttle. *7 carries the goat through the past waterfall to *8. Its far endpoint is x=62.8 with a deck top of 44.9.
+- *8 cuts the stream on contact and stays off until retry or rewind restores an earlier state. The opening in the present is filled by frozen water while the stream runs. The past stone bed above the shelf remains solid. Return to the present after shutoff and jump from the square ice step to the statue.
+- The spring stays visible in the past after the water stops. The falling strands fade over 3.8 units. The separate ice gate has been removed.
+- Statues require feet at or above the base. Vertical wind is immediate and horizontal wind ramps over 0.5 s. The green shelves at *11 and *17–20 are one-way ice decks.
+- Older entries below document the development sequence.
+
+# 2026-12-13 — Correct *11 to ice-skinned one-way platforms
+
+The two present ledges at *11 now use the wooden platforms' 0.18-unit-thick top collision and OneWayPlatform behavior, including jump-through from below and down+jump drop-through. Pale-blue ice body and white frozen rim replace the solid 0.8-unit blocks. Widths, top heights and present-only availability remain unchanged. Full builder and targeted correction use the same setup.
+
+PASS: Unity scene patch saved, scriptCompilationFailed=false. NOT RUN: gameplay test.
+
+---
+
+# 2026-12-13 — Restore river at 5-3 *15
+
+Restored the missing L-shaped water beside the sakura hollow: a narrow cascade down the right wall (y=96 to 88) feeding the leftward river surface (x=91.2..93.2, y=88). Animated water is past-only; present retains the existing horizontal ice step and adds its vertical frozen counterpart. River art draws above the wall so it remains visible. Registered past-only drowning volume and preserved the addition in full/upper regeneration.
+
+PASS: Unity targeted patch saved Area05_Room03, scriptCompilationFailed=false. NOT RUN: gameplay/visual test. No push/publication.
+
+---
+
+# 2026-12-13 — *11 ice platforms and *13 clearance
+
+Replaced *11's two present grassy columns with present-only monochrome ice platforms, preserving their top positions and widths. Raised the lowest past wooden step by 1 unit (top 58.3). Raised *13's floating spike wedge and its attached hazard strips by 4 units (bottom 81, highest tip 88), opening the lower passage and raising the obstruction above the normal jump route. Increased each consecutive ice-block height gap by 1 unit: base unchanged, middle +1, upper +2; upper two remain 0.5 units thick. Full and targeted builders retain the revisions.
+
+PASS: actual Unity targeted scene save, scriptCompilationFailed=false, git diff --check. NOT RUN: gameplay/reachability test. Scene: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity; launch Debug > 5-3. No commit/push.
+
+---
+
+# 2026-12-13 — One-second wind startup
+
+Wind force now ramps linearly from zero to full strength over one simulated second when entering a wind field, changing wind strength/direction, or changing era. This applies to horizontal drift, ground nudges and vertical gravity adjustment. Leaving wind restores normal movement immediately. Respawn restarts the ramp; recorded player state includes ramp progress. Existing jump-distance/height targets describe full-strength wind, so jumping during startup can differ.
+
+---
+
+# 2026-12-13 — Nine 5-3 playtest fixes
+
+- Era switching enables the destination geometry, then pushes the goat to the nearest clear position; removed the collision rejection prompt. Recording still locks filter switching.
+- Tall ice wall *2 now reaches y=-30, below the room. Era-matched mountain tiles and solid continuation fill the right side beyond camera bounds.
+- Vertical mushrooms preserve horizontal momentum. The three *5 ice blocks have twice their previous width and thickness.
+- *7 begins one unit farther right (center x=71.2), is 1.8 units wide, and travels toward (62.8,44.5 top). Its movement stops against the present waterfall ice; it resumes when the obstruction is removed. Removed the rectangular upper ice block and shortened *8's valve shelf to 1.2 units, retaining the square destination ice.
+- Downward wind targets previously 1 / 0.5 units are now 1.6 / 0.8 units, including upper zones. Other jump targets are unchanged.
+- Recording scope is the union of objects visible at any point while recording. Never-seen objects continue during fast rewind and the wait before replay. Pooled floating objects and their spawn clock are scoped independently; shared controllers restore visible child mechanisms without freezing unrelated children. Death/retry still performs its full reset.
+- Saved scene: Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity. Targeted regeneration: Tools > One More Time > Apply Area 5 Room 3 Playtest Fixes. Full and upper builders preserve these changes. Start via Debug > 5-3, or open the scene and Play.
+- Full route traversal, visual playtest and standalone build remain NOT RUN. No commit/push/publication.
+
+---
+
+# 2026-12-13 — 5-3 upper half and summit ending
+
+- Added the supplied 黑板 17.png route above the existing y=73 continuation shelf through a targeted `UpdateAreaFiveThreeUpper` patch. Lower-half terrain/mechanisms were retained except the temporary top filler. Full room builder also includes the upper route.
+- *12: spike-lined floors/walls and the suspended wedge, using existing steel-spike art and swept player hit detection. *13: upper two ice steps are 0.5 units thick. *14: present left wind targets a 1-unit full rightward jump; past downward wind targets a 2-unit full jump. *15: directional wooden signs. *16: present wind reversed right, equal-strength past wind left. *17: present ice / past falling water. *18–20: present downward zones target 2, 1 and 0.5 units. *21: past updraft targets 20 units. Wind calibration uses existing fixed-step motor integration; no full route reachability claim.
+- *22: entering the thick cloud in the past locks gameplay, freezes the camera and raises the goat beyond view through a white cloud transition into `Area05_SummitEnding`. No invented ordinary room exit.
+- *23: permanently past standalone ending, without ability controllers. Goat descends into the J-shaped landing; normal movement/jump reaches the giant sakura. At its base, scripted walking and a rightward camera pan reveal a sunset vista. Faint localized text fades in; a fresh press of the configured shutter binding takes the final photo, flashes white, then shows The End / main menu. Other abilities remain unavailable throughout the ending.
+- Ending art reuses existing terrain, goat and clouds with faceted sakura geometry, gradient sunset, round sun and layered mountain silhouettes. Arrival frames the giant tree broadly, then zooms into the cliff photograph.
+- PASS: actual Unity scene generation/saving and compilation (`compilationFailed=false`). Inspected one rendered sunset frame and corrected an initially square sun and offscreen mountains. NOT RUN: full gameplay, route traversal, complete transition/input sequence, standalone build. No push/publication.
+
+---
+
+# 2026-12-13 — 5-3 lower half saved
+
+- Built `Assets/_OneMoreTime/Scenes/Campaign/Area05_Room03.unity` from 黑板 16.png, one dot per unit. `AreaFiveThreeBuilder.BuildAreaFiveThree` regenerates only its managed scene root. 5-2 leads to it and Debug now exposes 5-3. Only the supplied lower half is implemented; no upper-half exit/completion trigger or invented *12 mechanic.
+- First platform goes right while held and returns on release, four seconds each full journey. *6 and *7 shuttle only while held, with full cycles of five/four seconds. Existing replay and shutter plate sources are retained.
+- Present-only tall ice wall/ice platforms; past updraft calibrated for a five-unit full jump. Existing mushrooms launch vertically to seven units (drawn bar). Present left wind targets a three-unit full rightward equal-height jump; downward zones target one and half a unit. Height calibration uses the fixed-step gravity integration, not a claimed human traversal.
+- Existing photoflash mist is present-only, with a permanent circular clear refuge. Held waterfall plate disables the past waterfall and its present ice counterpart. Alternating past wooden/present grassy ledges and five checkpoints follow the climb. Cross-era aura respects the valve and circular mist refuge.
+- PASS: real Unity builder scene save and compilation (`saved=true`, `compilationFailed=false`). NOT RUN: full gameplay, visual review, whole-route reachability, standalone build. Work and progress notes are saved locally; no commit/push.
+
+---
+
+## 2026-12-12 — 5-2 dam platforming revision
+
+A/B water pillars and corresponding solid ice pillars are now 1.5 units wide, with centers and heights preserved. The past plate now selects A while pressed and B while released (initially B), replacing the earlier toggle rule. Recorded-era replay/afterimage sources still count. Rewind preserves selected channel state. Updated both builder and existing scene through the targeted dam patch.
+
+## 2026-12-12 — 5-2 marker *6
+
+Gray boundaries at x=92 and x=119 delimit a present-only mist zone over the final ice crossing. Uses existing FlashMist/CaveFog: nearby photoflash clears it for six seconds, then it returns. No collision added.
+
+## 2026-12-12 — Official 5-2: Frozen Dam
+
+Scene: `Assets/_OneMoreTime/Scenes/Campaign/Area05_Room02.unity`. One dot = one unit. Orange dam and tall camera-blocking wall belong to the past; rivers freeze and outlet streams become solid ice in the present. Missing assets use monochrome blocks. A/B toggles on each new press of the past-only plate. A past replay operates that plate even while hidden in present view. Four outlets alternate A/B; the chosen group persists until another press or state restoration. Present-only ice platforms lead to the exit. Past rightward wind starts at x=78; present leftward wind at x=92; both end at x=119. Target full rightward jumps: 6 units past, 1 unit present.
+
+## 2026-12-12 — 5-1 exit revision
+
+Exit bank top, sign and trigger are now y=12 (lowered 3 units); x=89..100 is unchanged. Replay stays in its recorded era and continues playing when the other era is viewed.
+
+## 2026-12-11 — New drawing legend and official 5-1
+
+Orange markings now represent past (sakura) objects. In 5-1 this means a working bridge and tree branch wooden decks in the past, broken bridge scenery and bare trees in the snowy present. One dot remains one unit. The player acquires the lens from the snow pile using E; the filter switches the era. Wind is present-only, starts at x=67 and stops affecting the goat to its left. User explicitly chose to keep the 11-unit final pit and require an ability-assisted crossing, rather than narrow it to the 9-unit wind jump. Older room layouts retain their existing authored behavior.
+
+Scene: `Assets/_OneMoreTime/Scenes/Campaign/Area05_Room01.unity`; builder: `Assets/_OneMoreTime/Editor/AreaFiveBuilder.cs`.
+
 # Shared main-room upper boundary
 
 Main_Room01, Main_Room02, Main_Room03 and Main_LiftLanding have no physical ceiling. The camera remains clamped to `roomBounds`; the player can jump above the visible top without extending the camera beyond the designed room frame. Side boundaries remain collidable.

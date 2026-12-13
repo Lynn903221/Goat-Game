@@ -5,6 +5,7 @@ public static class SceneFlow {
  public static string[] CampaignScenePaths {get{
   var paths=new System.Collections.Generic.List<string>{"Assets/_OneMoreTime/Scenes/MainMenu.unity"};
   foreach(var scene in GameStructure.RoomScenes)paths.Add(GameStructure.ScenePath(scene));
+  paths.Add(GameStructure.ScenePath("Area05_SummitEnding"));
   paths.Add("Assets/_OneMoreTime/Scenes/Ending.unity");return paths.ToArray();
  }}
  public static void LoadSecondChapter(){GameStructure.StartArea(3);}

@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "duration": 0.73,
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.EnteringCameraDuringRecordingIncludesObject",
+      "Status": "Passed",
+      "Duration": 0.0768452,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.FilterPushesOutInsteadOfRejecting",
+      "Status": "Passed",
+      "Duration": 0.1212818,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.IceBlocksShuttleAndRemovalLetsItContinue",
+      "Status": "Passed",
+      "Duration": 0.0884118,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.ObjectsNeverSeenKeepMovingDuringRewindAndWait",
+      "Status": "Passed",
+      "Duration": 0.064955,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.PooledObjectsOutsideViewRemainLiveIndependently",
+      "Status": "Passed",
+      "Duration": 0.0544811,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.UpdatedDownwindsProduceRequestedHeights",
+      "Status": "Passed",
+      "Duration": 0.0787116,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.VerticalMushroomPreservesHorizontalMomentum",
+      "Status": "Passed",
+      "Duration": 0.0820669,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.VisibleDamOutletRestoresEvenWithPlateOffscreen",
+      "Status": "Passed",
+      "Duration": 0.0743852,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "OneMoreTime.Tests.FiveThreeFixTests.WindRampsForOneSecondAndRestartsOnEraChange",
+      "Status": "Passed",
+      "Duration": 0.0726751,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

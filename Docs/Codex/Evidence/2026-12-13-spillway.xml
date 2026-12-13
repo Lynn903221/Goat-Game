@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.4222978">
+  <test-suite type="TestSuite" id="1388" name="Goat Game" fullname="Goat Game" runstate="Runnable" testcasecount="328" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.422298" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1770" name="OneMoreTime.PlayTests.dll" fullname="/Users/wesley/Documents/GitHub/Goat-Game/Library/ScriptAssemblies/OneMoreTime.PlayTests.dll" runstate="Runnable" testcasecount="328" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.417616" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="27930" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1771" name="OneMoreTime" fullname="OneMoreTime" runstate="Runnable" testcasecount="328" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.415955" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1772" name="Tests" fullname="OneMoreTime.Tests" runstate="Runnable" testcasecount="328" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.414402" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1500" name="FiveThreeFixTests" fullname="OneMoreTime.Tests.FiveThreeFixTests" classname="OneMoreTime.Tests.FiveThreeFixTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.215284" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1503" name="IceBlocksShuttleAndRemovalLetsItContinue" fullname="OneMoreTime.Tests.FiveThreeFixTests.IceBlocksShuttleAndRemovalLetsItContinue" methodname="IceBlocksShuttleAndRemovalLetsItContinue" classname="OneMoreTime.Tests.FiveThreeFixTests" runstate="Runnable" seed="1893008914" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.210136" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1735" name="SpillwayTests" fullname="OneMoreTime.Tests.SpillwayTests" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.195919" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1736" name="CannotSkipValveOrSaveFromBelow" fullname="OneMoreTime.Tests.SpillwayTests.CannotSkipValveOrSaveFromBelow" methodname="CannotSkipValveOrSaveFromBelow" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="2060706309" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.061746" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1738" name="RideThroughPastAndOpenFromPresent" fullname="OneMoreTime.Tests.SpillwayTests.RideThroughPastAndOpenFromPresent" methodname="RideThroughPastAndOpenFromPresent" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="1076990503" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.073856" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1737" name="ValveRewindsAndResets" fullname="OneMoreTime.Tests.SpillwayTests.ValveRewindsAndResets" methodname="ValveRewindsAndResets" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="1026922591" result="Passed" start-time="2026-12-13 15:12:21Z" end-time="2026-12-13 15:12:21Z" duration="0.058734" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/wesley/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+Saving results to: /Users/wesley/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

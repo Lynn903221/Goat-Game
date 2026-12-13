@@ -3,6 +3,7 @@ using UnityEngine;
 namespace OneMoreTime {
 // Inactive bridge sections stay visible as darker background remnants.
 public sealed class ChapterEraGroup : MonoBehaviour {
+ public bool hideWhenInactive;
  public bool activeInPast;
  public Collider2D[] solids=new Collider2D[0];
  public SpriteRenderer[] artwork=new SpriteRenderer[0];
@@ -19,7 +20,7 @@ public sealed class ChapterEraGroup : MonoBehaviour {
  public void Apply(bool past){
   Initialize();bool active=past==activeInPast;
   foreach(var solid in solids)if(solid!=null)solid.enabled=active;
-  for(int i=0;i<artwork.Length;i++)if(artwork[i]!=null){var c=activeColors[i];if(!active)c=new Color(c.r*.42f,c.g*.42f,c.b*.42f,c.a*.5f);artwork[i].color=c;artwork[i].sortingOrder=active?activeOrders[i]:Mathf.Min(-12,activeOrders[i]-15);}
+  for(int i=0;i<artwork.Length;i++)if(artwork[i]!=null){artwork[i].enabled=active||!hideWhenInactive;var c=activeColors[i];if(!active)c=new Color(c.r*.42f,c.g*.42f,c.b*.42f,c.a*.5f);artwork[i].color=c;artwork[i].sortingOrder=active?activeOrders[i]:Mathf.Min(-12,activeOrders[i]-15);}
  }
  public bool WouldEmbed(Rect body){
   foreach(var solid in solids){

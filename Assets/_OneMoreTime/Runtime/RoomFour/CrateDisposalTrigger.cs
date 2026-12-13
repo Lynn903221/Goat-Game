@@ -9,7 +9,7 @@ public sealed class CrateDisposalTrigger:MonoBehaviour {
  void OnTriggerEnter2D(Collider2D other){var crate=other.GetComponent<FloatingObject2D>();if(crate==null||owner==null)return;if(sinkBeforeDisposal)Check(crate);else owner.Dispose(crate);}
  // Explicit boundary evaluation also works when simulation is stepped by tests/rewind.
  public void Check(FloatingObject2D crate){
-  if(crate==null||owner==null||owner.AwaitingReplay||!crate.gameObject.activeSelf||crate.Sinking)return;
+  if(crate==null||owner==null||owner.IsHeld(crate)||!crate.gameObject.activeSelf||crate.Sinking)return;
   if(!(disposeToRight?crate.transform.position.x>boundaryX:crate.transform.position.x<boundaryX))return;
   if(!sinkBeforeDisposal){owner.Dispose(crate);return;}
   foreach(var owned in owner.pool)if(owned==crate){

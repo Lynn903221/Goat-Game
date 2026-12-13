@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="1.1356551">
+  <test-suite type="TestSuite" id="1390" name="Goat Game" fullname="Goat Game" runstate="Runnable" testcasecount="329" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="1.135655" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1774" name="OneMoreTime.PlayTests.dll" fullname="/Users/wesley/Documents/GitHub/Goat-Game/Library/ScriptAssemblies/OneMoreTime.PlayTests.dll" runstate="Runnable" testcasecount="329" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="1.121023" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29262" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1775" name="OneMoreTime" fullname="OneMoreTime" runstate="Runnable" testcasecount="329" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="1.117764" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1776" name="Tests" fullname="OneMoreTime.Tests" runstate="Runnable" testcasecount="329" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="1.114751" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1737" name="SpillwayTests" fullname="OneMoreTime.Tests.SpillwayTests" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="0.368677" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1738" name="CannotSkipValveOrSaveFromBelow" fullname="OneMoreTime.Tests.SpillwayTests.CannotSkipValveOrSaveFromBelow" methodname="CannotSkipValveOrSaveFromBelow" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="211679255" result="Passed" start-time="2026-12-13 15:26:44Z" end-time="2026-12-13 15:26:45Z" duration="0.223036" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1740" name="RideThroughPastAndOpenFromPresent" fullname="OneMoreTime.Tests.SpillwayTests.RideThroughPastAndOpenFromPresent" methodname="RideThroughPastAndOpenFromPresent" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="1821477434" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.081338" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1739" name="ValveRewindsAndResets" fullname="OneMoreTime.Tests.SpillwayTests.ValveRewindsAndResets" methodname="ValveRewindsAndResets" classname="OneMoreTime.Tests.SpillwayTests" runstate="Runnable" seed="596872870" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.058650" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1763" name="WaterfallPhotoTemp" fullname="OneMoreTime.Tests.WaterfallPhotoTemp" classname="OneMoreTime.Tests.WaterfallPhotoTemp" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.504306" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1764" name="RideThroughPastAndOpenFromPresent" fullname="OneMoreTime.Tests.WaterfallPhotoTemp.RideThroughPastAndOpenFromPresent" methodname="RideThroughPastAndOpenFromPresent" classname="OneMoreTime.Tests.WaterfallPhotoTemp" runstate="Runnable" seed="1409282932" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.503498" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1759" name="WaterFeatureTests" fullname="OneMoreTime.Tests.WaterFeatureTests" classname="OneMoreTime.Tests.WaterFeatureTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.237974" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1762" name="NewWaterAccentsHaveFourAlignedFramesAndMatchingLayerVariants" fullname="OneMoreTime.Tests.WaterFeatureTests.NewWaterAccentsHaveFourAlignedFramesAndMatchingLayerVariants" methodname="NewWaterAccentsHaveFourAlignedFramesAndMatchingLayerVariants" classname="OneMoreTime.Tests.WaterFeatureTests" runstate="Runnable" seed="1337282934" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.012949" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1761" name="WaterFeaturesResizeWithoutChangingPixelsAndCloseTheirAnimationLoop" fullname="OneMoreTime.Tests.WaterFeatureTests.WaterFeaturesResizeWithoutChangingPixelsAndCloseTheirAnimationLoop" methodname="WaterFeaturesResizeWithoutChangingPixelsAndCloseTheirAnimationLoop" classname="OneMoreTime.Tests.WaterFeatureTests" runstate="Runnable" seed="1264536558" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.211668" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1760" name="WaterKitHasNonCollidingForegroundAndDarkBackgroundVersions" fullname="OneMoreTime.Tests.WaterFeatureTests.WaterKitHasNonCollidingForegroundAndDarkBackgroundVersions" methodname="WaterKitHasNonCollidingForegroundAndDarkBackgroundVersions" classname="OneMoreTime.Tests.WaterFeatureTests" runstate="Runnable" seed="2089573214" result="Passed" start-time="2026-12-13 15:26:45Z" end-time="2026-12-13 15:26:45Z" duration="0.011275" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/wesley/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+Saving results to: /Users/wesley/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

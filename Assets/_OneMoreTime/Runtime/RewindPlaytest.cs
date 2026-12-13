@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 namespace OneMoreTime {
 // Isolated opt-in debug room. Every dynamic participant is sampled on this clock.
-public sealed class RewindPlaytest:MonoBehaviour {
+public sealed partial class RewindPlaytest:MonoBehaviour {
  public const string SceneName="Debug_Rewind";public const float HoldSeconds=.25f,MaxSeconds=10,StepSeconds=.02f;
  public static readonly Color ReplayColor=new Color(1f,.69f,.36f,.72f);
  public enum Mode{Idle,Recording,Rewinding,Ready,Playing}
@@ -11,6 +11,20 @@ public sealed class RewindPlaytest:MonoBehaviour {
  public RoomPlatform[] platforms;public RewindCrate[] crates;public PressurePlate plate;public LinkedDoor door;
  public bool AutoTick=true;public bool externalCamera,externalHud;public string hudFooter="Push crates or stand on the plate while recording. Hold Q for 0.25 seconds to record again.",pauseTitle="Rewind Playtest";public RewindParticipant[] participants=new RewindParticipant[0];public Vector2 spawn=new Vector2(3,0);public Rect bounds=new Rect(0,-4,40,15);
  public float deathY=-5;
+ public bool CurrentEraPast{get;private set;}
+ public bool RecordedInPast{get;private set;}
+ public void SetEra(bool past){CurrentEraPast=past;player.CurrentEraPast=past;RefreshEchoEra();}
+ void RefreshEchoEra(){
+  bool sameEra=Memory==null||RecordedInPast==CurrentEraPast;
+  echo.BindEra(RecordedInPast);echo.SetEraVisible(sameEra,true);
+  if(!sameEra){
+   var window=GetComponent<ReplayEraWindow>();
+   if(window==null)window=gameObject.AddComponent<ReplayEraWindow>();
+   window.replay=this;
+  }
+  var line=path.GetComponent<LineRenderer>();if(line!=null)line.enabled=sameEra;
+ }
+
  public event System.Action Retried;
  public event System.Action RetryRestored;
  public event System.Action WorldRewindFinished;
@@ -59,18 +73,18 @@ public sealed class RewindPlaytest:MonoBehaviour {
    if(echo.Active)State=Mode.Playing;
   }
   if(State==Mode.Rewinding){
-   rewindTime=Mathf.Max(0,rewindTime-StepSeconds*5);int index=Mathf.Clamp(Mathf.CeilToInt(rewindTime/StepSeconds),0,frames.Count-1);Restore(frames[index]);
-   if(rewindTime<=0){Restore(frames[0]);State=Mode.Ready;holdTime=0;holdTriggered=true;input.ClearActions();WorldRewindFinished?.Invoke();}Pose();return;
+   rewindTime=Mathf.Max(0,rewindTime-StepSeconds*5);int index=Mathf.Clamp(Mathf.CeilToInt(rewindTime/StepSeconds),0,frames.Count-1);Restore(frames[index]);AdvanceUnrecorded();
+   if(rewindTime<=0){Restore(frames[0]);State=Mode.Ready;holdTime=0;holdTriggered=true;input.ClearActions();echo.WaitForGroundContact(player);WorldRewindFinished?.Invoke();}Pose();return;
   }
   if(command.retry){Retry();return;}
   Vector2 oldEcho=echo.Active?echo.Pose.position:Vector2.zero;
   if(State==Mode.Playing&&!PlaybackHeld){playbackTime=Mathf.Clamp(playbackTime+(PlaybackBackwards?-StepSeconds*reverseRate:StepSeconds),0,Memory.Duration);ShowEcho(Memory.Sample(playbackTime));if(PlaybackBackwards?playbackTime<=0:playbackTime>=Memory.Duration)State=Mode.Ready;}
   EvaluatePlate();
-  foreach(var p in platforms){if(AwaitingReplay&&p.affectedByRewind)p.HoldFrame();else p.Tick(StepSeconds);}
+  foreach(var p in platforms){if(ShouldHold(p)&&p.affectedByRewind)p.HoldFrame();else p.Tick(StepSeconds);}
   bool replayCrates=recordedCrates&&Memory!=null&&echo.Active&&(State==Mode.Playing||State==Mode.Ready);
   WorldFrame replayFrame=replayCrates?frames[Mathf.Clamp(Mathf.RoundToInt(playbackTime/StepSeconds),0,frames.Count-1)]:null;
-  for(int i=0;i<crates.Length;i++){if(AwaitingReplay&&crates[i].affectedByRewind)crates[i].ReplayTo(crates[i].transform.position,false);else if(replayCrates&&crates[i].affectedByRewind)crates[i].ReplayTo(replayFrame.crates[i],!playbackRestarted);else crates[i].Tick(player,command.move,StepSeconds);}
-  for(int i=0;i<participants.Length;i++){if(AwaitingReplay&&participants[i].affectedByRewind)participants[i].HoldFrame();else if(replayCrates&&participants[i].affectedByRewind&&participants[i] is CrateSpawner source)source.RestorePlayback(replayFrame.participants[i],!playbackRestarted);else participants[i].Tick(StepSeconds);}
+  for(int i=0;i<crates.Length;i++){if(ShouldHold(crates[i])&&crates[i].affectedByRewind)crates[i].ReplayTo(crates[i].transform.position,false);else if(replayCrates&&IsRecorded(crates[i])&&crates[i].affectedByRewind)crates[i].ReplayTo(replayFrame.crates[i],!playbackRestarted);else crates[i].Tick(player,command.move,StepSeconds);}
+  for(int i=0;i<participants.Length;i++){if(ShouldHold(participants[i])&&!participants[i].HasScopedChildren&&participants[i].affectedByRewind)participants[i].HoldFrame();else if(replayCrates&&participants[i].affectedByRewind&&participants[i] is CrateSpawner source)source.RestorePlayback(replayFrame.participants[i],!playbackRestarted);else participants[i].Tick(StepSeconds);}
   playbackRestarted=false;EvaluateDoor();Physics2D.SyncTransforms();
   bool stationaryActive=fallbackSupport!=null&&fallbackSupport.CanSupport(player);
   player.Step(command,StepSeconds,echo.CanSupport(player),oldEcho,echo.Active?echo.Pose.position:Vector2.zero,platforms,stationaryActive,stationaryActive?fallbackSupport.Pose.position:Vector2.zero);
@@ -78,12 +92,12 @@ public sealed class RewindPlaytest:MonoBehaviour {
   EvaluatePlate();EvaluateDoor();echo.TickFade(StepSeconds);
   bool fell=player.Position.y<deathY||ExternalDeath;ExternalDeath=false;
   if(fell)Died?.Invoke();
-  if(State==Mode.Recording){frames.Add(Capture(frames.Count*StepSeconds));objectPaths.Sample();if(frames.Count>=501||fell)FinishRecording();}
+  if(State==Mode.Recording){ObserveScope();frames.Add(Capture(frames.Count*StepSeconds));objectPaths.Sample();if(frames.Count>=501||fell)FinishRecording();}
   else if(fell){Retry();return;}
   Pose();
  }
- void EvaluatePlate(){if(plate!=null&&!(AwaitingReplay&&plate.affectedByRewind))plate.Evaluate(player,echo,additionalPlateSource);}
- void EvaluateDoor(){if(door!=null&&!(AwaitingReplay&&door.affectedByRewind))door.Evaluate(player);}
+ void EvaluatePlate(){if(plate!=null&&!(ShouldHold(plate)&&plate.affectedByRewind))plate.Evaluate(player,echo,additionalPlateSource);}
+ void EvaluateDoor(){if(door!=null&&!(ShouldHold(door)&&door.affectedByRewind))door.Evaluate(player);}
  void HandleKey(bool held){
   if(State==Mode.Rewinding){qWasHeld=held;holdTriggered=true;holdTime=0;return;}
   if(held){
@@ -96,7 +110,7 @@ public sealed class RewindPlaytest:MonoBehaviour {
   }
   qWasHeld=held;
  }
- void BeginRecording(){recordedCrates=true;echo.Clear();Memory=null;path.Show(null);frames.Clear();playbackTime=0;PlaybackBackwards=false;State=Mode.Recording;frames.Add(Capture(0));objectPaths.Begin(this);}
+ void BeginRecording(){RecordedInPast=CurrentEraPast;recordedCrates=true;echo.Clear();Memory=null;path.Show(null);frames.Clear();playbackTime=0;PlaybackBackwards=false;State=Mode.Recording;BeginScope();frames.Add(Capture(0));objectPaths.Begin(this);RefreshEchoEra();}
  // Shutter has its own memory. Its brief pause leaves the replay and timeline intact.
  public bool TryUseShutter(ShutterAbility shutter){
   if(Paused||State==Mode.Recording||State==Mode.Rewinding||shutter==null||!shutter.Press())return false;
@@ -126,10 +140,21 @@ public sealed class RewindPlaytest:MonoBehaviour {
   }
   player.RestoreRewind(live);FinishRecording();recordedCrates=false;
  }
- void ShowEcho(RecordedFrame pose){echo.Show(pose,true,true);echo.visual.renderer2D.color=ReplayColor;echo.support.enabled=false;}
- void Play(){playbackRestarted=true;State=Mode.Playing;playbackTime=PlaybackBackwards?Memory.Duration:0;ShowEcho(Memory.Sample(playbackTime));echo.WaitForGroundContact(player);}
+ void ShowEcho(RecordedFrame pose){echo.Show(pose,true,true);echo.visual.renderer2D.color=ReplayColor;echo.support.enabled=false;RefreshEchoEra();}
+ void Play(){playbackRestarted=true;State=Mode.Playing;playbackTime=PlaybackBackwards?Memory.Duration:0;ShowEcho(Memory.Sample(playbackTime));}
  WorldFrame Capture(float time){var f=new WorldFrame{player=player.CaptureRewind(),pose=new RecordedFrame(time,player),platforms=new RoomPlatform.RewindState[platforms.Length],crates=new Vector3[crates.Length],sources=plate!=null?plate.Sources:0,door=door!=null&&door.Open,participants=new object[participants.Length]};for(int i=0;i<platforms.Length;i++)f.platforms[i]=platforms[i].CaptureRewind();for(int i=0;i<crates.Length;i++)f.crates[i]=crates[i].transform.position;for(int i=0;i<participants.Length;i++)f.participants[i]=participants[i].Capture();return f;}
- void Restore(WorldFrame f,bool restart=false){for(int i=0;i<platforms.Length;i++)if(restart||platforms[i].affectedByRewind)platforms[i].RestoreRewind(f.platforms[i]);for(int i=0;i<crates.Length;i++)if(restart||crates[i].affectedByRewind)crates[i].transform.position=f.crates[i];if(plate!=null&&(restart||plate.affectedByRewind))plate.RestoreRewind(f.sources);if(door!=null&&(restart||door.affectedByRewind))door.RestoreRewind(f.door);for(int i=0;i<participants.Length;i++)if(restart||participants[i].affectedByRewind)participants[i].Restore(f.participants[i]);player.RestoreRewind(f.player);Physics2D.SyncTransforms();}
+ void Restore(WorldFrame f,bool restart=false){
+  RestoringRetry=restart;
+  try{
+   for(int i=0;i<platforms.Length;i++)if(restart||platforms[i].affectedByRewind&&IsRecorded(platforms[i]))platforms[i].RestoreRewind(f.platforms[i]);
+   for(int i=0;i<crates.Length;i++)if(restart||crates[i].affectedByRewind&&IsRecorded(crates[i]))crates[i].transform.position=f.crates[i];
+   if(plate!=null&&(restart||plate.affectedByRewind&&IsRecorded(plate)))plate.RestoreRewind(f.sources);
+   if(door!=null&&(restart||door.affectedByRewind&&IsRecorded(door)))door.RestoreRewind(f.door);
+   for(int i=0;i<participants.Length;i++)if(restart||participants[i].affectedByRewind&&(IsRecorded(participants[i])||participants[i].HasScopedChildren))participants[i].Restore(f.participants[i]);
+   player.RestoreRewind(f.player);Physics2D.SyncTransforms();
+  }finally{RestoringRetry=false;}
+ }
+
  void Pose(){objectPaths.Tint(State==Mode.Rewinding);visual.Pose(player.Position,player.Facing,player.VisualState,player.VisualFrame,State==Mode.Rewinding?ReplayColor:Color.white);}
  void LateUpdate(){if(externalCamera)return;view.rect=GameUI.GameplayViewport(Screen.width,Screen.height);view.orthographicSize=10/view.aspect;view.transform.position=new Vector3(Mathf.Clamp(player.Position.x+3,bounds.xMin+10,bounds.xMax-10),Mathf.Min(4,bounds.yMax-view.orthographicSize),-10);}
  public void DrawHUD(){hud.Draw(this);}
@@ -141,7 +166,7 @@ public sealed class RewindPlaytest:MonoBehaviour {
   SetPaused(false);
   if(PauseResetRequested!=null)PauseResetRequested();else Retry();
  }
- public void Retry(){if(State==Mode.Recording&&frames.Count>=2){FinishRecording();return;}Restore(initial,true);echo.Clear();State=Memory==null?Mode.Idle:Mode.Ready;holdTime=0;qWasHeld=qHeld=false;holdTriggered=true;directionPressed=shiftTracking=false;PlaybackHeld=false;input.ClearActions();RetryRestored?.Invoke();Pose();Retried?.Invoke();}
+ public void Retry(){if(State==Mode.Recording&&frames.Count>=2){FinishRecording();return;}Restore(initial,true);echo.Clear();if(Memory!=null)echo.WaitForGroundContact(player);State=Memory==null?Mode.Idle:Mode.Ready;holdTime=0;qWasHeld=qHeld=false;holdTriggered=true;directionPressed=shiftTracking=false;PlaybackHeld=false;input.ClearActions();RetryRestored?.Invoke();Pose();Retried?.Invoke();}
  public void ChargeWhileSuspended(bool held){if(!Paused)HandleKey(held);}
 }
 }

@@ -17,6 +17,7 @@ public sealed class CaveMushroom : MonoBehaviour {
   if(!ceilingMounted&&(player.Velocity.y>0||previous.y<b.min.y-.1f))return false;
   if(touching)return false;touching=true;pulse=.3f;Bounces++;var velocity=launchVelocity;
   if(flightTime>0)velocity.x+=(transform.position.x-p.x)/flightTime;
+  else if(launchVelocity.x==0)velocity.x=player.Velocity.x;
   player.Launch(velocity);return true;
  }
  public struct RewindState {public bool touching;public float pulse;public int bounces;}

@@ -6,9 +6,13 @@ public sealed class AbilityLab:MonoBehaviour {
  public CaveExploration photoflash;
  public int tier=1;public RewindPlaytest replay;public ShutterAbility shutter;public ChapterEraGroup[] eras;
  readonly KeyboardPlayerInput input=new KeyboardPlayerInput();readonly PastLensEffect lens=new PastLensEffect();
+ bool recordingDeath;
  bool flashQueued;bool recording,filterQueued,directionQueued,shiftTracking,past;float shiftTime;
- void Start(){replay.AutoTick=false;replay.externalHud=true;replay.SetReplayUpgradeAvailable(tier>=3);ApplyEra();if(photoflash!=null)photoflash.Init();}
- void OnDestroy(){lens.Dispose();}
+ void Start(){replay.RetryRestored+=RespawnInPresent;replay.Died+=OnDeath;replay.WorldRewindFinished+=AfterDeathRewind;replay.AutoTick=false;replay.externalHud=true;replay.SetReplayUpgradeAvailable(tier>=3);ApplyEra();if(photoflash!=null)photoflash.Init();}
+ void OnDestroy(){replay.RetryRestored-=RespawnInPresent;replay.Died-=OnDeath;replay.WorldRewindFinished-=AfterDeathRewind;lens.Dispose();}
+ void OnDeath(){recordingDeath=replay.State==RewindPlaytest.Mode.Recording;}
+ void AfterDeathRewind(){if(recordingDeath)RespawnInPresent();}
+ void RespawnInPresent(){recordingDeath=false;past=false;filterQueued=false;lens.Reset();ApplyEra();}
  void Update(){
   if(replay.Controls.IsOpen){replay.Controls.Tick();return;}
   if(KeyBindings.WasPressed(GameAction.Pause)){replay.SetPaused(!replay.Paused);input.Clear();recording=filterQueued=directionQueued=shiftTracking=false;}
@@ -26,17 +30,15 @@ public sealed class AbilityLab:MonoBehaviour {
   flashQueued=false;
   var frame=input.Consume();
   if(frame.freeze&&replay.TryUseShutter(shutter))return;
-  if(filterQueued&&replay.State!=RewindPlaytest.Mode.Rewinding){
-   var player=replay.player;var body=new Rect(player.Position.x-player.tuning.width/2,player.Position.y,player.tuning.width,player.tuning.height);bool blocked=false;
-   foreach(var group in eras)if(group.activeInPast!=past&&group.WouldEmbed(body))blocked=true;
-   if(!blocked){past=!past;ApplyEra();lens.Switch(past);}
+  if(filterQueued&&replay.State!=RewindPlaytest.Mode.Recording&&replay.State!=RewindPlaytest.Mode.Rewinding){
+   past=!past;ApplyEra();EraDepenetration.Resolve(replay.player,replay.bounds);lens.Switch(past);
   }
   filterQueued=false;lens.Tick(RewindPlaytest.StepSeconds);
   replay.Step(frame,recording,directionQueued,tier>=3&&KeyBindings.IsHeld(GameAction.ReplayDirection),shutter.echo);directionQueued=false;
   // Both copies can operate the practice plate.
   if(replay.plate!=null)replay.plate.Evaluate(replay.player,replay.echo,shutter.echo);
  }
- void ApplyEra(){foreach(var group in eras)group.Apply(past);Physics2D.SyncTransforms();}
+ void ApplyEra(){replay.SetEra(past);foreach(var group in eras)group.Apply(past);Physics2D.SyncTransforms();}
  void OnGUI(){
   if(tier>=5)lens.Draw();
   // The lab owns presentation because its MainRoom component is disabled.

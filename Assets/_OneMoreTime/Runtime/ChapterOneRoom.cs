@@ -7,7 +7,9 @@ namespace OneMoreTime {
 // for the motor, recorded platforms and floating objects.
 [DefaultExecutionOrder(100)]
 public sealed class ChapterOneRoom : RewindParticipant {
+ public override bool HasScopedChildren=>true;
  public enum Phase { Entering, Playing, Exiting, Drowning, Complete }
+ public TundraLandscape landscape;
  public MainRoom room;
  public RoomPlatformReveal platformReveal;
  public MovingRoomCheckpoint movingCheckpoint;
@@ -28,7 +30,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
  public Phase CurrentPhase {get;private set;}
  public bool Past {get;private set;}
  public bool DebugAbilities {get;private set;}
- public bool FilterAvailable=>DebugAbilities&&filterEnabled;
+ public bool FilterAvailable=>filterEnabled&&(DebugAbilities||landscape!=null&&landscape.FilterUnlocked);
  // Riverworks now precedes the acquisition. A debug launch of Room 4 still
  // teaches Shutter only, regardless of any previous session's replay flag.
  public bool ReplayAvailable=>roomNumber>4&&MainGameProgress.BasicReplayUnlocked;
@@ -38,6 +40,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
  public override bool HasTransformHistory=>false;
  readonly KeyboardPlayerInput input=new KeyboardPlayerInput();
  float phaseTime,noticeTime,shiftTime;
+ bool recordingDeath;
  bool recordHeld,switchQueued,directionQueued,shiftTracking;
  WorldOneSequence drowning;
 
@@ -57,12 +60,15 @@ public sealed class ChapterOneRoom : RewindParticipant {
   replay.deathY=room.deathY;
   replay.PauseResetRequested+=ResetFromPause;
   replay.Died+=ResetPlatformReveal;
+  replay.RetryRestored+=RespawnInPresent;
+  replay.WorldRewindFinished+=AfterDeathRewind;
   CurrentPhase=Phase.Entering;
  }
  void Start(){
   movingCheckpoint?.Initialize();
   if(roomNumber>4)MainGameProgress.GrantReplay();
-  replay.SetReplayUpgradeAvailable(false);
+  replay.SetReplayUpgradeAvailable(landscape!=null);
+  landscape?.Initialize();
   if(ReplayAvailable&&DebugAbilities&&replayUpgradeOnEntry)MainGameProgress.GrantReplayUpgrade();
   if(ReplayAvailable&&DebugAbilities&&MainGameProgress.ReplayUpgradeUnlocked){replay.UnlockReplayUpgrade();if(replayUpgradePickup!=null)replayUpgradePickup.gameObject.SetActive(false);}
   if(!DebugAbilities)ConfigureChapterStreams();
@@ -73,8 +79,10 @@ public sealed class ChapterOneRoom : RewindParticipant {
   if(room.entranceBarrier!=null)room.entranceBarrier.enabled=false;
   FrameCamera();Pose();
  }
- void OnDestroy(){if(replay!=null){replay.PauseResetRequested-=ResetFromPause;replay.Died-=ResetPlatformReveal;}Lens.Dispose();}
- void ResetPlatformReveal(){platformReveal?.ResetReveal();}
+ void OnDestroy(){if(replay!=null){replay.PauseResetRequested-=ResetFromPause;replay.Died-=ResetPlatformReveal;replay.RetryRestored-=RespawnInPresent;replay.WorldRewindFinished-=AfterDeathRewind;}Lens.Dispose();}
+ void RespawnInPresent(){recordingDeath=false;Past=false;Lens.Reset();switchQueued=false;landscape?.ClearInput();ApplyEra();}
+ void AfterDeathRewind(){if(recordingDeath)RespawnInPresent();}
+ void ResetPlatformReveal(){if(replay.State==RewindPlaytest.Mode.Recording)recordingDeath=true;platformReveal?.ResetReveal();}
  void MarkMovingCheckpointDeath(){movingCheckpoint?.MarkDeath();ResetPlatformReveal();}
  void ResetFromPause(){
   MarkMovingCheckpointDeath();room.PrepareInstantDeath(CurrentPhase==Phase.Drowning);
@@ -90,6 +98,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
   var k=Keyboard.current;if(k==null)return;
   if(KeyBindings.WasPressed(GameAction.Pause)&&CurrentPhase!=Phase.Complete){replay.SetPaused(!replay.Paused);input.Clear();recordHeld=false;switchQueued=directionQueued=false;shiftTracking=false;}
   if(replay.Paused||CurrentPhase!=Phase.Playing||room.IsReviving||trapdoor!=null&&trapdoor.Revealing||platformReveal!=null&&platformReveal.Revealing)return;
+  landscape?.QueueInput();
   input.Poll(room.shutter!=null&&room.shutter.Snapping);
   recordHeld=ReplayAvailable&&KeyBindings.IsHeld(GameAction.RecordReplay);switchQueued|=KeyBindings.WasPressed(GameAction.Filter);
   if(ReplayAvailable&&KeyBindings.WasPressed(GameAction.ReplayDirection)){shiftTracking=true;shiftTime=0;}
@@ -103,7 +112,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
 
  // The public fixed step is also used by deterministic room traversal checks.
  public void Step(InputFrame command,bool rewindHeld,bool toggleEra=false,bool toggleDirection=false,bool holdPlayback=false){
-  if(replay.Paused||CurrentPhase==Phase.Complete)return;
+  if(replay.Paused||CurrentPhase==Phase.Complete){landscape?.ClearInput();return;}
   const float dt=RewindPlaytest.StepSeconds;
   if(CurrentPhase==Phase.Playing&&trapdoor!=null){
    // The live trigger is outside rewind. Once revealing, all other clocks and
@@ -158,13 +167,15 @@ public sealed class ChapterOneRoom : RewindParticipant {
    if(drowning!=null){drowning.Tick(dt);if(!drowning.Finished)return;Destroy(drowning.gameObject);drowning=null;}
    room.visual.renderer2D.enabled=true;replay.Retry();CurrentPhase=Phase.Playing;phaseTime=0;Pose();return;
   }
+  if(landscape!=null&&landscape.ConsumeInteraction())command.freeze=false;
   if(room.shutter!=null){
    if(room.shutter.Tick(dt)){input.ClearActions();Pose();return;}
    if(command.freeze&&replay.TryUseShutter(room.shutter)){input.ClearActions();Pose();return;}
   }
   if(toggleEra&&replay.State!=RewindPlaytest.Mode.Rewinding)TrySwitchEra();
   EvaluateMechanisms();
-  replay.Step(command,ReplayAvailable&&rewindHeld,ReplayAvailable&&DebugAbilities&&toggleDirection,ReplayAvailable&&DebugAbilities&&holdPlayback,room.shutter!=null?room.shutter.echo:null);
+  landscape?.PrepareMotor();
+  replay.Step(command,ReplayAvailable&&rewindHeld,ReplayAvailable&&(DebugAbilities||landscape!=null)&&toggleDirection,ReplayAvailable&&(DebugAbilities||landscape!=null)&&holdPlayback,room.shutter!=null?room.shutter.echo:null);
   movingCheckpoint?.SyncCheckpoint();
   if(room.IsReviving){input.Clear();return;}
   if(replay.State==RewindPlaytest.Mode.Rewinding){Pose();return;}
@@ -193,10 +204,8 @@ public sealed class ChapterOneRoom : RewindParticipant {
   Pose();
  }
  public bool TrySwitchEra(){
-  if(!FilterAvailable)return false;
-  var body=new Rect(room.player.Position+new Vector2(-room.player.tuning.width*.5f+.01f,.03f),new Vector2(room.player.tuning.width-.02f,room.player.tuning.height-.05f));
-  foreach(var group in eraGroups)if(group!=null&&group.activeInPast!=Past&&group.WouldEmbed(body)){Say("Move clear of the bridge before switching the filter");return false;}
-  Past=!Past;ApplyEra();Lens.Switch(Past);return true;
+  if(!FilterAvailable||replay.State==RewindPlaytest.Mode.Recording||replay.State==RewindPlaytest.Mode.Rewinding)return false;
+  Past=!Past;ApplyEra();EraDepenetration.Resolve(room.player,room.roomBounds);Lens.Switch(Past);return true;
  }
  // The campaign travels downstream with basic replay. The upstream/reverse
  // puzzle remains available when this room is explicitly opened in Debug Mode.
@@ -210,17 +219,17 @@ public sealed class ChapterOneRoom : RewindParticipant {
    if(source.disposal!=null){source.disposal.disposeToRight=true;source.disposal.boundaryX=current.right+2;source.disposal.transform.position=new Vector3(current.right+3,current.surfaceY,0);}
   }
  }
- public void ApplyEra(){foreach(var group in eraGroups)if(group!=null)group.Apply(FilterAvailable?Past:group.activeInPast);Physics2D.SyncTransforms();}
+ public void ApplyEra(){replay.SetEra(Past);foreach(var group in eraGroups)if(group!=null)group.Apply(landscape!=null?Past:FilterAvailable?Past:group.activeInPast);landscape?.ApplyEra();Physics2D.SyncTransforms();}
  void EvaluateMechanisms(){
   foreach(var plate in plates){
-   if(plate==null||affectedByRewind&&replay.AwaitingReplay&&plate.affectedByRewind)continue;
-   int sources=plate.Accepts(room.player.Position,room.player.Grounded)?1:0;
-   if(replay.echo.Active&&plate.Accepts(replay.echo.Pose.position,replay.echo.Pose.grounded))sources++;
+   if(plate==null||affectedByRewind&&replay.ShouldHold(plate)&&plate.affectedByRewind)continue;
+   int sources=plate.AcceptsPlayer(room.player)?1:0;
+   if(plate.AcceptsEcho(replay.echo,Past))sources++;
    var frozen=room.shutter!=null?room.shutter.echo:null;
-   if(frozen!=null&&frozen.Active&&plate.Accepts(frozen.Pose.position,frozen.Pose.grounded))sources++;
+   if(plate.AcceptsEcho(frozen,Past))sources++;
    plate.RestoreRewind(sources);
   }
-  foreach(var door in doors)if(door!=null&&!(affectedByRewind&&replay.AwaitingReplay&&door.affectedByRewind))door.Evaluate(room.player);
+  foreach(var door in doors)if(door!=null&&!(affectedByRewind&&replay.ShouldHold(door)&&door.affectedByRewind))door.Evaluate(room.player);
  }
  public override object Capture(){
   var s=new State{past=Past,plateSources=new int[plates.Length],openDoors=new bool[doors.Length]};
@@ -230,8 +239,8 @@ public sealed class ChapterOneRoom : RewindParticipant {
  }
  public override void Restore(object value){
   var s=(State)value;bool changed=Past!=s.past;Past=FilterAvailable&&s.past;ApplyEra();if(changed)Lens.Switch(Past);
-  for(int i=0;i<plates.Length;i++)if(plates[i]!=null&&plates[i].affectedByRewind)plates[i].RestoreRewind(s.plateSources[i]);
-  for(int i=0;i<doors.Length;i++)if(doors[i]!=null&&doors[i].affectedByRewind)doors[i].RestoreRewind(s.openDoors[i]);
+  for(int i=0;i<plates.Length;i++)if(plates[i]!=null&&plates[i].affectedByRewind&&replay.CanRestore(plates[i]))plates[i].RestoreRewind(s.plateSources[i]);
+  for(int i=0;i<doors.Length;i++)if(doors[i]!=null&&doors[i].affectedByRewind&&replay.CanRestore(doors[i]))doors[i].RestoreRewind(s.openDoors[i]);
  }
  // Registered as a participant solely for state capture; never recursively advance the clock.
  public override void Tick(float dt){}
@@ -256,6 +265,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
   h=camera.orthographicSize;var position=camera.transform.position;
   position.y=bounds.height<=h*2?bounds.center.y:Mathf.Clamp(position.y,bounds.yMin+h,bounds.yMax-h);
   camera.transform.position=position;x=position.x;y=position.y;
+  landscape?.ConstrainCamera(camera);
   if(room.sky!=null)room.sky.position=new Vector3(x+(bounds.center.x-x)*.025f,y+1,3);
  }
  void OnGUI(){
@@ -273,7 +283,7 @@ public sealed class ChapterOneRoom : RewindParticipant {
   if(replay.Paused){replay.DrawHUD();return;}
   if(CurrentPhase==Phase.Complete){
    GameUI.Begin(room.font);GameUI.Text(new Rect(150,180,660,50),chapterFinale?"第二區完成":GameStructure.CurrentLabel+" 完成",32,GameUI.Cream,TextAnchor.MiddleCenter);
-   GameUI.Text(new Rect(150,235,660,50),chapterFinale?"下一區：洞窟 · 進階回放":"本房練習完成",22,GameUI.Muted,TextAnchor.MiddleCenter);
+   GameUI.Text(new Rect(150,235,660,50),chapterFinale?"下一區：洞窟 · 進階回放":landscape!=null?(GameLanguage.English?"The next room is not built yet":"下一房間尚未製作"):"本房練習完成",22,GameUI.Muted,TextAnchor.MiddleCenter);
    if(GameUI.Button(new Rect(330,320,300,45),"Main menu",true))SceneFlow.Load(0);
   }
  }

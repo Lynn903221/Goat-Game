@@ -7,9 +7,9 @@ public static class GameStructure {
  public static readonly string[] Parts={"森林","瀑布","洞窟","宅邸","雪地／櫻花林"};
  public static readonly string[] Abilities={"定格","錄影與回放","進階回放","閃光","懷舊濾鏡"};
  public static readonly string[] RoomScenes={"Main_Room01","Main_Room02","Main_Room03","Main_Room05","Main_Room06","Main_Room08",
-  "Area03_Room01","Area03_Room02","Area03_Room03","Area04_Room01","Area04_Room02","Area04_Room03"};
+  "Area03_Room01","Area03_Room02","Area03_Room03","Area04_Room01","Area04_Room02","Area04_Room03","Area05_Room01","Area05_Room02","Area05_Room03"};
  public static readonly int[] ExistingRooms={1,2,3,5,6,8};
- public const int AvailableAreas=4;
+ public const int AvailableAreas=5;
  static bool selectionRequested;
  public static bool ConsumeSelectionRequest(){bool value=selectionRequested;selectionRequested=false;return value;}
  public static void OpenSelection(){selectionRequested=true;SceneFlow.Load(0);}
