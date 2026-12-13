@@ -1,0 +1,8 @@
+using System.Linq;using UnityEngine;using UnityEngine.InputSystem;using OneMoreTime;
+namespace Area04ArtPreview{[DefaultExecutionOrder(1100)]public sealed class PreviewRoomStyle:MonoBehaviour{
+ public GameObject Overlay{get;private set;}public bool ShowingNew=>PreviewSession.NewArt;Renderer[] hidden;bool[] originalEnabled;CaveRoom room;ManorJourney.Inscription[] labels;bool ready;
+ public void Apply(RoomStyle style,PreviewLibrary data){room=GetComponent<CaveRoom>();hidden=style.hiddenRoots.SelectMany(p=>{var t=CaveArtPath.Resolve(room.transform,p);return t!=null?t.GetComponents<Renderer>():new Renderer[0];}).Distinct().ToArray();originalEnabled=hidden.Select(r=>r.enabled).ToArray();labels=room.manor.inscriptions.ToArray();Overlay=Instantiate(style.overlay,transform);Overlay.name="Area04 editable art overlay / no physics";foreach(var s in Overlay.GetComponentsInChildren<ManorSkin>(true))s.Bind(room);ready=true;SetArt(PreviewSession.NewArt);}
+ public void SetArt(bool value){PreviewSession.NewArt=value;if(!ready)return;Overlay.SetActive(value);for(int i=0;i<hidden.Length;i++)if(hidden[i]!=null)hidden[i].enabled=value?false:originalEnabled[i];for(int i=0;i<labels.Length;i++){var label=labels[i];if(value&&room.manor.clues.Contains(label.anchor.gameObject)){label.text="";label.size=0;}room.manor.inscriptions[i]=label;}}
+ void LateUpdate(){if(!ready)return;var k=Keyboard.current;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew)foreach(var r in hidden)if(r!=null)r.enabled=false;}
+ void OnDestroy(){if(room!=null&&labels!=null)for(int i=0;i<labels.Length;i++)room.manor.inscriptions[i]=labels[i];}
+}}

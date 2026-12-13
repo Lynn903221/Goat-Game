@@ -1,3 +1,11 @@
+## 2026-12-14 Area04 切房工具修復
+
+PASS：GameView 自動完整顯示；自有 GUI 狀態與可換行工具列；三房原生 GUI 點擊、原版切房、單一巡覽控制器、Input System PageUp／PageDown、窄直向視窗實際點擊。Unity 保持 Room01 巡覽。未重跑完整玩法；未改 Overlay／素材／正式關卡，未推送。詳見 AREA04_ART_PREVIEW.md 切房修正節。
+
+## 2026-12-14 第四區美術預覽驗證
+
+PASS Unity6000.6.0f1編譯／Native Prefab保存，10/10針對性PlayMode：三房原InputFrame完整路線及機關／回溯、狀態綁定、對齊、巡覽／切換。PASS 57必要PNG引用與零新增物理；3518檔基線Assets/Packages原件未變，BuildSettings僅增預覽入口（Unity自動VCS模式另列）。PASS手調guard拒絕試驗，最終guard匹配。32張同鏡位GPU圖＋雨窗，第三房視角1/2暫時顯影／隱霧已恢復。NOT RUN 長時間人工自由探索／所有另解／Web。詳Artifacts/Area04ArtPreview與AREA04_ART_PREVIEW.md。
+
 ## 2026-12-13 宅邸與遠端主線整合
 
 Unity 6000.6.0f1 Pipeline EditMode 38/38 PASS，PlayMode 選測 107/107 PASS。涵蓋森林美術預覽與巡覽 10 項、洞窟及宅邸通關路線、黃晶回門、閃光練習房暫停與冷卻、技能顯示和舊場景排除。測試結果位於 Artifacts/QA/ManorMerge/edit.xml 和 play.xml。未執行全部歷史 PlayMode 測試。
