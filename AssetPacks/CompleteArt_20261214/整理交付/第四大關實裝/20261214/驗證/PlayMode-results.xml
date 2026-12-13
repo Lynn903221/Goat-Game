@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Passed" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.5535862">
+  <test-suite type="TestSuite" id="1413" name="Goat Game" fullname="Goat Game" runstate="Runnable" testcasecount="346" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.553586" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1440" name="Area04ArtPreview.PlayTests.dll" fullname="/Users/Lynn/Documents/ChatGPT/遊戲/Goat-Game-level4-preview/Library/ScriptAssemblies/Area04ArtPreview.PlayTests.dll" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.549544" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="74431" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1441" name="Area04ArtPreview" fullname="Area04ArtPreview" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.548852" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1442" name="Tests" fullname="Area04ArtPreview.Tests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.548238" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1429" name="Area04Tests" fullname="Area04ArtPreview.Tests.Area04Tests" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:09Z" duration="4.547280" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1430" name="ActualThreeRoomsArtTogglePreservesCollisionAndState" fullname="Area04ArtPreview.Tests.Area04Tests.ActualThreeRoomsArtTogglePreservesCollisionAndState" methodname="ActualThreeRoomsArtTogglePreservesCollisionAndState" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="866771799" result="Passed" start-time="2026-12-13 16:44:05Z" end-time="2026-12-13 16:44:06Z" duration="1.027460" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1439" name="ExistingEntryClueRulesWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.ExistingEntryClueRulesWithArt" methodname="ExistingEntryClueRulesWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="847474183" result="Passed" start-time="2026-12-13 16:44:06Z" end-time="2026-12-13 16:44:06Z" duration="0.182518" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1438" name="ExistingGreenStairRulesWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.ExistingGreenStairRulesWithArt" methodname="ExistingGreenStairRulesWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="1017065621" result="Passed" start-time="2026-12-13 16:44:06Z" end-time="2026-12-13 16:44:06Z" duration="0.290321" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1437" name="ExistingHauntingPauseWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.ExistingHauntingPauseWithArt" methodname="ExistingHauntingPauseWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="25948266" result="Passed" start-time="2026-12-13 16:44:06Z" end-time="2026-12-13 16:44:07Z" duration="0.301227" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1436" name="FullAuthoredGalleryRouteWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.FullAuthoredGalleryRouteWithArt" methodname="FullAuthoredGalleryRouteWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="17689151" result="Passed" start-time="2026-12-13 16:44:07Z" end-time="2026-12-13 16:44:07Z" duration="0.373842" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1434" name="FullAuthoredStudyRouteWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.FullAuthoredStudyRouteWithArt" methodname="FullAuthoredStudyRouteWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="1748386898" result="Passed" start-time="2026-12-13 16:44:07Z" end-time="2026-12-13 16:44:07Z" duration="0.430327" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1435" name="FullAuthoredTheatreRouteWithArt" fullname="Area04ArtPreview.Tests.Area04Tests.FullAuthoredTheatreRouteWithArt" methodname="FullAuthoredTheatreRouteWithArt" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="788860094" result="Passed" start-time="2026-12-13 16:44:07Z" end-time="2026-12-13 16:44:08Z" duration="0.467619" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1431" name="HauntedLampLiftAndWeightsFollowAuthoritativeRestore" fullname="Area04ArtPreview.Tests.Area04Tests.HauntedLampLiftAndWeightsFollowAuthoritativeRestore" methodname="HauntedLampLiftAndWeightsFollowAuthoritativeRestore" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="436626232" result="Passed" start-time="2026-12-13 16:44:08Z" end-time="2026-12-13 16:44:08Z" duration="0.477640" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1432" name="RealFlashRevealsCorrectNumericCluesAndRestoresOriginalLabels" fullname="Area04ArtPreview.Tests.Area04Tests.RealFlashRevealsCorrectNumericCluesAndRestoresOriginalLabels" methodname="RealFlashRevealsCorrectNumericCluesAndRestoresOriginalLabels" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="2041236326" result="Passed" start-time="2026-12-13 16:44:08Z" end-time="2026-12-13 16:44:09Z" duration="0.439429" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1433" name="TourInputAndVisualPauseAreIsolatedAndRestorePlayer" fullname="Area04ArtPreview.Tests.Area04Tests.TourInputAndVisualPauseAreIsolatedAndRestorePlayer" methodname="TourInputAndVisualPauseAreIsolatedAndRestorePlayer" classname="Area04ArtPreview.Tests.Area04Tests" runstate="Runnable" seed="1285505723" result="Passed" start-time="2026-12-13 16:44:09Z" end-time="2026-12-13 16:44:09Z" duration="0.549482" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/Lynn/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

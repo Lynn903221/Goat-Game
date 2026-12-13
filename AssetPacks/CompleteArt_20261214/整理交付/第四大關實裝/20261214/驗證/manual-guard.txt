@@ -1,0 +1,1 @@
+PASS simulated stale generation hash refused before rebuilding; original guard restored exactly, no prefab modified

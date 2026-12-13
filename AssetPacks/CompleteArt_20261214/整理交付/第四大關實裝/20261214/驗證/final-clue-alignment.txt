@@ -1,0 +1,1 @@
+PASS 6 digit overlays use the exact portrait canvas transform; no glyph magnification; current library valid3 rooms. Interrupted generator reached all asset saves before C# asset paths unloaded; finalization uses fixed managed paths now.

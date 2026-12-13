@@ -1,0 +1,1 @@
+PASS 05_SnowSakura: actual Play7s frames=7492 loops=0 all authored phases observed; refs/materials supported

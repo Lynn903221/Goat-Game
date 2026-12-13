@@ -1,0 +1,1 @@
+Fog remaining unchanged=True; flash unlocked=False; pure renderer inspection, no stage unlock

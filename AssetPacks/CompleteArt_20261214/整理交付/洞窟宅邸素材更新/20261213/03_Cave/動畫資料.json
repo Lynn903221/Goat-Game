@@ -1,0 +1,2967 @@
+{
+  "entries": [
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B8_C2Surface_98a899accb94.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface0_294018d7022c.png:Water_B8_C2Surface0_294018d7022c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface1_fa6a4700aa5a.png:Water_B8_C2Surface1_fa6a4700aa5a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface2_c7034e75408b.png:Water_B8_C2Surface2_c7034e75408b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface3_f36ee7dbd6f0.png:Water_B8_C2Surface3_f36ee7dbd6f0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface0_294018d7022c.png:Water_B8_C2Surface0_294018d7022c"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle4u_CaveDripVisual_splashFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash1_6a0af066018b.png:Splash1_6a0af066018b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash2_4134f0ab9f8c.png:Splash2_4134f0ab9f8c",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash3_96238f269d1e.png:Splash3_96238f269d1e",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Splash_84d991f25bc6.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B1_C8Surface_2f4d7018d0ee.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface0_4d6ca5c249f2.png:Water_B1_C8Surface0_4d6ca5c249f2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface1_ba3d9d5b5bd4.png:Water_B1_C8Surface1_ba3d9d5b5bd4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface2_cd3be491ffc9.png:Water_B1_C8Surface2_cd3be491ffc9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface3_61d78aa7cc12.png:Water_B1_C8Surface3_61d78aa7cc12",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface0_4d6ca5c249f2.png:Water_B1_C8Surface0_4d6ca5c249f2"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EndToNorthSurface_55f3ed4111c4.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface0_8ee6ffd1f3a6.png:Water_EndToNorthSurface0_8ee6ffd1f3a6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface1_20553637d01f.png:Water_EndToNorthSurface1_20553637d01f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface2_8e772bd60905.png:Water_EndToNorthSurface2_8e772bd60905",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface3_5944fcfebc22.png:Water_EndToNorthSurface3_5944fcfebc22",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface0_8ee6ffd1f3a6.png:Water_EndToNorthSurface0_8ee6ffd1f3a6"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MossStatesPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MossNormal_890866e366d2.png:MossNormal_890866e366d2",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MossPressed_99f61d3d3a3a.png:MossPressed_99f61d3d3a3a",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MossSlideLeft_e9251c118277.png:MossSlideLeft_e9251c118277",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MossSlideRight_95040443bf25.png:MossSlideRight_95040443bf25",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MossNormal_890866e366d2.png:MossNormal_890866e366d2"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C7_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface0_7041c0547ef4.png:Water_B0_C7Surface0_7041c0547ef4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface1_a8447c6b24e8.png:Water_B0_C7Surface1_a8447c6b24e8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface2_0052ded6589e.png:Water_B0_C7Surface2_0052ded6589e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface3_8580c5ac736e.png:Water_B0_C7Surface3_8580c5ac736e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface0_7041c0547ef4.png:Water_B0_C7Surface0_7041c0547ef4"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C10_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface0_f06754a1ffa2.png:Water_B0_C10Surface0_f06754a1ffa2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface1_0fc6d43580e5.png:Water_B0_C10Surface1_0fc6d43580e5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface2_aa3e0f089af5.png:Water_B0_C10Surface2_aa3e0f089af5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface3_9919dc5ebc91.png:Water_B0_C10Surface3_9919dc5ebc91",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface0_f06754a1ffa2.png:Water_B0_C10Surface0_f06754a1ffa2"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_InnerSW_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface0_6bb185bfab48.png:Water_InnerSWSurface0_6bb185bfab48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface1_8f2213ebfbdc.png:Water_InnerSWSurface1_8f2213ebfbdc",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface2_7a5fa5bf2e76.png:Water_InnerSWSurface2_7a5fa5bf2e76",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface3_3a0dac6fbc56.png:Water_InnerSWSurface3_3a0dac6fbc56",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface0_6bb185bfab48.png:Water_InnerSWSurface0_6bb185bfab48"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_ChannelHorizontalSurface_73557babf0a7.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface0_ef86bff91475.png:Water_ChannelHorizontalSurface0_ef86bff91475",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface1_8c1920c925b7.png:Water_ChannelHorizontalSurface1_8c1920c925b7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface2_e048a6bf2905.png:Water_ChannelHorizontalSurface2_e048a6bf2905",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface3_ba1aa86ce5a2.png:Water_ChannelHorizontalSurface3_ba1aa86ce5a2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface0_ef86bff91475.png:Water_ChannelHorizontalSurface0_ef86bff91475"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B1_C12_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface0_80daa7c5f9d9.png:Water_B1_C12Surface0_80daa7c5f9d9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface1_a4b070de2532.png:Water_B1_C12Surface1_a4b070de2532",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface2_3c0e123a12c6.png:Water_B1_C12Surface2_3c0e123a12c6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface3_be81f613162b.png:Water_B1_C12Surface3_be81f613162b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface0_80daa7c5f9d9.png:Water_B1_C12Surface0_80daa7c5f9d9"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C7Surface_6c3885633dba.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface0_7041c0547ef4.png:Water_B0_C7Surface0_7041c0547ef4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface1_a8447c6b24e8.png:Water_B0_C7Surface1_a8447c6b24e8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface2_0052ded6589e.png:Water_B0_C7Surface2_0052ded6589e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface3_8580c5ac736e.png:Water_B0_C7Surface3_8580c5ac736e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C7Surface0_7041c0547ef4.png:Water_B0_C7Surface0_7041c0547ef4"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B2_C9_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface0_0e9b11191713.png:Water_B2_C9Surface0_0e9b11191713",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface1_d8d961fe6062.png:Water_B2_C9Surface1_d8d961fe6062",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface2_66742b9ad04d.png:Water_B2_C9Surface2_66742b9ad04d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface3_138f902c0d2c.png:Water_B2_C9Surface3_138f902c0d2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface0_0e9b11191713.png:Water_B2_C9Surface0_0e9b11191713"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EdgeWest_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface0_4b9ca6305714.png:Water_EdgeWestSurface0_4b9ca6305714",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface1_ceb74eaf23e7.png:Water_EdgeWestSurface1_ceb74eaf23e7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface2_4e3ad2807e18.png:Water_EdgeWestSurface2_4e3ad2807e18",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface3_eecb74132216.png:Water_EdgeWestSurface3_eecb74132216",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface0_4b9ca6305714.png:Water_EdgeWestSurface0_4b9ca6305714"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_InnerSE_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface0_f15123939ae2.png:Water_InnerSESurface0_f15123939ae2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface1_34fa8a7f0d5f.png:Water_InnerSESurface1_34fa8a7f0d5f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface2_749f62b0ca49.png:Water_InnerSESurface2_749f62b0ca49",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface3_45cbe9332674.png:Water_InnerSESurface3_45cbe9332674",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface0_f15123939ae2.png:Water_InnerSESurface0_f15123939ae2"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C6_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface0_8c774daba15d.png:Water_B0_C6Surface0_8c774daba15d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface1_a0ab32f73738.png:Water_B0_C6Surface1_a0ab32f73738",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface2_950bcffb86c2.png:Water_B0_C6Surface2_950bcffb86c2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface3_b32254ef0c4d.png:Water_B0_C6Surface3_b32254ef0c4d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface0_8c774daba15d.png:Water_B0_C6Surface0_8c774daba15d"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B8_C4_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface0_9d21e6dce58f.png:Water_B8_C4Surface0_9d21e6dce58f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface1_26e78e38478d.png:Water_B8_C4Surface1_26e78e38478d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface2_d477f996a7ff.png:Water_B8_C4Surface2_d477f996a7ff",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface3_ffb00aa087e5.png:Water_B8_C4Surface3_ffb00aa087e5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface0_9d21e6dce58f.png:Water_B8_C4Surface0_9d21e6dce58f"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EndToWestSurface_b4b891ad313d.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface0_255a69b95290.png:Water_EndToWestSurface0_255a69b95290",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface1_58941a3a32a8.png:Water_EndToWestSurface1_58941a3a32a8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface2_83c04f122754.png:Water_EndToWestSurface2_83c04f122754",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface3_6bf9588b781b.png:Water_EndToWestSurface3_6bf9588b781b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface0_255a69b95290.png:Water_EndToWestSurface0_255a69b95290"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B2_C8_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface0_8e0082eaaeac.png:Water_B2_C8Surface0_8e0082eaaeac",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface1_f0cd964d97f7.png:Water_B2_C8Surface1_f0cd964d97f7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface2_06a162b237db.png:Water_B2_C8Surface2_06a162b237db",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface3_0e52b4118222.png:Water_B2_C8Surface3_0e52b4118222",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface0_8e0082eaaeac.png:Water_B2_C8Surface0_8e0082eaaeac"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C9_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface0_b139ceccf184.png:Water_B0_C9Surface0_b139ceccf184",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface1_5108fa00cc91.png:Water_B0_C9Surface1_5108fa00cc91",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface2_306bb5a505f1.png:Water_B0_C9Surface2_306bb5a505f1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface3_567b8ba0e435.png:Water_B0_C9Surface3_567b8ba0e435",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface0_b139ceccf184.png:Water_B0_C9Surface0_b139ceccf184"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B6_C1_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface0_47a7b051f6c9.png:Water_B6_C1Surface0_47a7b051f6c9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface1_d9e19a795201.png:Water_B6_C1Surface1_d9e19a795201",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface2_8c6097430c60.png:Water_B6_C1Surface2_8c6097430c60",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface3_76f98a898fb1.png:Water_B6_C1Surface3_76f98a898fb1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface0_47a7b051f6c9.png:Water_B6_C1Surface0_47a7b051f6c9"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/PuddleStripRippleLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 3.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip0_4e17f939b2cf.png:PuddleStrip0_4e17f939b2cf",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip1_37326513adba.png:PuddleStrip1_37326513adba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip2_22830ba57e20.png:PuddleStrip2_22830ba57e20",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip3_7e163a8b765a.png:PuddleStrip3_7e163a8b765a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip0_4e17f939b2cf.png:PuddleStrip0_4e17f939b2cf"
+      ],
+      "times": [
+        0.0,
+        0.3333333432674408,
+        0.6666666865348816,
+        1.0,
+        1.3333333730697632
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/PuddleStrip_b3781594ed90.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushSmallRightPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallRightCompressed_4efd4d537077.png:MushSmallRightCompressed_4efd4d537077",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallRightRebound_04b8a95bbea5.png:MushSmallRightRebound_04b8a95bbea5",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallRightBright_723104e1f33b.png:MushSmallRightBright_723104e1f33b",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallRightBright_723104e1f33b.png:MushSmallRightBright_723104e1f33b",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C14_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface0_0857986aefe5.png:Water_B0_C14Surface0_0857986aefe5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface1_77894ead50d4.png:Water_B0_C14Surface1_77894ead50d4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface2_228c8b5e93d1.png:Water_B0_C14Surface2_228c8b5e93d1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface3_82cec81cd757.png:Water_B0_C14Surface3_82cec81cd757",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface0_0857986aefe5.png:Water_B0_C14Surface0_0857986aefe5"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B8_C6Surface_8a133f5e6721.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface0_db65fa988e58.png:Water_B8_C6Surface0_db65fa988e58",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface1_68111f939c2c.png:Water_B8_C6Surface1_68111f939c2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface2_c655ac7986e7.png:Water_B8_C6Surface2_c655ac7986e7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface3_e5702cec066c.png:Water_B8_C6Surface3_e5702cec066c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface0_db65fa988e58.png:Water_B8_C6Surface0_db65fa988e58"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_InnerNW_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface0_2dc0dbbfa34c.png:Water_InnerNWSurface0_2dc0dbbfa34c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface1_d728d738c337.png:Water_InnerNWSurface1_d728d738c337",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface2_eed04f2c7cf8.png:Water_InnerNWSurface2_eed04f2c7cf8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface3_07285bafc77f.png:Water_InnerNWSurface3_07285bafc77f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface0_2dc0dbbfa34c.png:Water_InnerNWSurface0_2dc0dbbfa34c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EdgeEastSurface_7dbf001acbb9.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface0_3c42c13584bb.png:Water_EdgeEastSurface0_3c42c13584bb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface1_fbee5d93c8db.png:Water_EdgeEastSurface1_fbee5d93c8db",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface2_771a7dd0a7cb.png:Water_EdgeEastSurface2_771a7dd0a7cb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface3_d2b0cb327da3.png:Water_EdgeEastSurface3_d2b0cb327da3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface0_3c42c13584bb.png:Water_EdgeEastSurface0_3c42c13584bb"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B4_C2_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface0_2a1328d4851b.png:Water_B4_C2Surface0_2a1328d4851b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface1_f469f6c77d34.png:Water_B4_C2Surface1_f469f6c77d34",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface2_14ab20fb96a7.png:Water_B4_C2Surface2_14ab20fb96a7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface3_41aa28e6dcf9.png:Water_B4_C2Surface3_41aa28e6dcf9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface0_2a1328d4851b.png:Water_B4_C2Surface0_2a1328d4851b"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B2_C8Surface_36698c77393c.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface0_8e0082eaaeac.png:Water_B2_C8Surface0_8e0082eaaeac",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface1_f0cd964d97f7.png:Water_B2_C8Surface1_f0cd964d97f7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface2_06a162b237db.png:Water_B2_C8Surface2_06a162b237db",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface3_0e52b4118222.png:Water_B2_C8Surface3_0e52b4118222",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C8Surface0_8e0082eaaeac.png:Water_B2_C8Surface0_8e0082eaaeac"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EndToSouthSurface_17ab195e6594.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface0_5c6a8f80dbe1.png:Water_EndToSouthSurface0_5c6a8f80dbe1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface1_dcdf19b61f39.png:Water_EndToSouthSurface1_dcdf19b61f39",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface2_a44071ba8278.png:Water_EndToSouthSurface2_a44071ba8278",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface3_a45761368bba.png:Water_EndToSouthSurface3_a45761368bba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface0_5c6a8f80dbe1.png:Water_EndToSouthSurface0_5c6a8f80dbe1"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C5_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface0_f4e252397804.png:Water_B0_C5Surface0_f4e252397804",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface1_ff6d39fdb0d8.png:Water_B0_C5Surface1_ff6d39fdb0d8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface2_c5216234600a.png:Water_B0_C5Surface2_c5216234600a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface3_3060a09540f7.png:Water_B0_C5Surface3_3060a09540f7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface0_f4e252397804.png:Water_B0_C5Surface0_f4e252397804"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C3Surface_8e7f916e0598.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface0_eb31625a13b5.png:Water_B0_C3Surface0_eb31625a13b5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface1_bd94065d39af.png:Water_B0_C3Surface1_bd94065d39af",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface2_a3466e56a6c1.png:Water_B0_C3Surface2_a3466e56a6c1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface3_0d13df12a5b4.png:Water_B0_C3Surface3_0d13df12a5b4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface0_eb31625a13b5.png:Water_B0_C3Surface0_eb31625a13b5"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushLargeLeftPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeLeftCompressed_5008cf3bc89d.png:MushLargeLeftCompressed_5008cf3bc89d",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeLeftRebound_bb50e951c513.png:MushLargeLeftRebound_bb50e951c513",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeLeftBright_10a6febef840.png:MushLargeLeftBright_10a6febef840",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeLeftBright_10a6febef840.png:MushLargeLeftBright_10a6febef840",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_ChannelHorizontal_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface0_ef86bff91475.png:Water_ChannelHorizontalSurface0_ef86bff91475",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface1_8c1920c925b7.png:Water_ChannelHorizontalSurface1_8c1920c925b7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface2_e048a6bf2905.png:Water_ChannelHorizontalSurface2_e048a6bf2905",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface3_ba1aa86ce5a2.png:Water_ChannelHorizontalSurface3_ba1aa86ce5a2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelHorizontalSurface0_ef86bff91475.png:Water_ChannelHorizontalSurface0_ef86bff91475"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EdgeNorthSurface_c8c48d587ee6.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface0_00c9d42b9d9e.png:Water_EdgeNorthSurface0_00c9d42b9d9e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface1_6f8443cb0e12.png:Water_EdgeNorthSurface1_6f8443cb0e12",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface2_13812a519b50.png:Water_EdgeNorthSurface2_13812a519b50",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface3_40de652b82f2.png:Water_EdgeNorthSurface3_40de652b82f2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface0_00c9d42b9d9e.png:Water_EdgeNorthSurface0_00c9d42b9d9e"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Splash_84d991f25bc6.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash1_6a0af066018b.png:Splash1_6a0af066018b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash2_4134f0ab9f8c.png:Splash2_4134f0ab9f8c",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash3_96238f269d1e.png:Splash3_96238f269d1e",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/PuddleSmallRippleLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 3.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/PuddleSmall0_86b49451bf83.png:PuddleSmall0_86b49451bf83",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/PuddleSmall1_777e38516664.png:PuddleSmall1_777e38516664",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/PuddleSmall2_a21cad51f8e4.png:PuddleSmall2_a21cad51f8e4",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/PuddleSmall3_b0773621aeed.png:PuddleSmall3_b0773621aeed",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/PuddleSmall0_86b49451bf83.png:PuddleSmall0_86b49451bf83"
+      ],
+      "times": [
+        0.0,
+        0.3333333432674408,
+        0.6666666865348816,
+        1.0,
+        1.3333333730697632
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/GroundRippleLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 4.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple1_612339cdbfaa.png:Ripple1_612339cdbfaa",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple2_476d836d012b.png:Ripple2_476d836d012b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple3_eb4ffbabadf2.png:Ripple3_eb4ffbabadf2",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30"
+      ],
+      "times": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B3_C8Surface_1724cd64f759.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface0_ff749c78597d.png:Water_B3_C8Surface0_ff749c78597d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface1_c4d0c87f5a57.png:Water_B3_C8Surface1_c4d0c87f5a57",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface2_63d2bcc51a03.png:Water_B3_C8Surface2_63d2bcc51a03",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface3_a910eb3ed420.png:Water_B3_C8Surface3_a910eb3ed420",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface0_ff749c78597d.png:Water_B3_C8Surface0_ff749c78597d"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_OuterSESurface_1d3da6d99b95.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface0_56300a47f9a6.png:Water_OuterSESurface0_56300a47f9a6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface1_365aab826a09.png:Water_OuterSESurface1_365aab826a09",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface2_792f19dd18c7.png:Water_OuterSESurface2_792f19dd18c7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface3_7d67a6152d4d.png:Water_OuterSESurface3_7d67a6152d4d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface0_56300a47f9a6.png:Water_OuterSESurface0_56300a47f9a6"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_InnerNE_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface0_21ee25e94548.png:Water_InnerNESurface0_21ee25e94548",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface1_d13e59d5d8ba.png:Water_InnerNESurface1_d13e59d5d8ba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface2_9cd2684d8d5a.png:Water_InnerNESurface2_9cd2684d8d5a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface3_987e69896cd5.png:Water_InnerNESurface3_987e69896cd5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface0_21ee25e94548.png:Water_InnerNESurface0_21ee25e94548"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_IsolatedSurface_6a4e62f4b521.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface0_aff6c23ffebb.png:Water_IsolatedSurface0_aff6c23ffebb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface1_b51f17d1946a.png:Water_IsolatedSurface1_b51f17d1946a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface2_a5539fcc39b3.png:Water_IsolatedSurface2_a5539fcc39b3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface3_502934d89f1d.png:Water_IsolatedSurface3_502934d89f1d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface0_aff6c23ffebb.png:Water_IsolatedSurface0_aff6c23ffebb"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C10Surface_b284cc0a3826.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface0_f06754a1ffa2.png:Water_B0_C10Surface0_f06754a1ffa2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface1_0fc6d43580e5.png:Water_B0_C10Surface1_0fc6d43580e5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface2_aa3e0f089af5.png:Water_B0_C10Surface2_aa3e0f089af5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface3_9919dc5ebc91.png:Water_B0_C10Surface3_9919dc5ebc91",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C10Surface0_f06754a1ffa2.png:Water_B0_C10Surface0_f06754a1ffa2"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/PuddleStrip_b3781594ed90.anim",
+      "binding": "",
+      "fps": 3.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip0_4e17f939b2cf.png:PuddleStrip0_4e17f939b2cf",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip1_37326513adba.png:PuddleStrip1_37326513adba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip2_22830ba57e20.png:PuddleStrip2_22830ba57e20",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip3_7e163a8b765a.png:PuddleStrip3_7e163a8b765a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/PuddleStrip0_4e17f939b2cf.png:PuddleStrip0_4e17f939b2cf"
+      ],
+      "times": [
+        0.0,
+        0.3333333432674408,
+        0.6666666865348816,
+        1.0,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EndToEast_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface0_d4bbc001d216.png:Water_EndToEastSurface0_d4bbc001d216",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface1_7f434fdbe090.png:Water_EndToEastSurface1_7f434fdbe090",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface2_22aaf3ebd075.png:Water_EndToEastSurface2_22aaf3ebd075",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface3_8b3f439bd8f8.png:Water_EndToEastSurface3_8b3f439bd8f8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface0_d4bbc001d216.png:Water_EndToEastSurface0_d4bbc001d216"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C3_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface0_eb31625a13b5.png:Water_B0_C3Surface0_eb31625a13b5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface1_bd94065d39af.png:Water_B0_C3Surface1_bd94065d39af",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface2_a3466e56a6c1.png:Water_B0_C3Surface2_a3466e56a6c1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface3_0d13df12a5b4.png:Water_B0_C3Surface3_0d13df12a5b4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C3Surface0_eb31625a13b5.png:Water_B0_C3Surface0_eb31625a13b5"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B4_C1Surface_d67eef83428a.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface0_cf38bf34d8d3.png:Water_B4_C1Surface0_cf38bf34d8d3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface1_f060735a4471.png:Water_B4_C1Surface1_f060735a4471",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface2_09cc5ec75b52.png:Water_B4_C1Surface2_09cc5ec75b52",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface3_e017a7bf4f20.png:Water_B4_C1Surface3_e017a7bf4f20",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface0_cf38bf34d8d3.png:Water_B4_C1Surface0_cf38bf34d8d3"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C12_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface0_ec5d029c1c40.png:Water_B0_C12Surface0_ec5d029c1c40",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface1_cafd1dc4b41a.png:Water_B0_C12Surface1_cafd1dc4b41a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface2_45a47cee77c4.png:Water_B0_C12Surface2_45a47cee77c4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface3_99805d874001.png:Water_B0_C12Surface3_99805d874001",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface0_ec5d029c1c40.png:Water_B0_C12Surface0_ec5d029c1c40"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C15_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface0_1916b56a4b8d.png:Water_B0_C15Surface0_1916b56a4b8d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface1_34bda065d958.png:Water_B0_C15Surface1_34bda065d958",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface2_5a23179432da.png:Water_B0_C15Surface2_5a23179432da",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface3_2b26186a86cb.png:Water_B0_C15Surface3_2b26186a86cb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface0_1916b56a4b8d.png:Water_B0_C15Surface0_1916b56a4b8d"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EdgeSouthSurface_b3c797783085.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface0_dc3e31065434.png:Water_EdgeSouthSurface0_dc3e31065434",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface1_e3d75d401488.png:Water_EdgeSouthSurface1_e3d75d401488",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface2_7674e71a08bc.png:Water_EdgeSouthSurface2_7674e71a08bc",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface3_245f212f70a5.png:Water_EdgeSouthSurface3_245f212f70a5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface0_dc3e31065434.png:Water_EdgeSouthSurface0_dc3e31065434"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C12Surface_f68284e3ebdf.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface0_ec5d029c1c40.png:Water_B0_C12Surface0_ec5d029c1c40",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface1_cafd1dc4b41a.png:Water_B0_C12Surface1_cafd1dc4b41a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface2_45a47cee77c4.png:Water_B0_C12Surface2_45a47cee77c4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface3_99805d874001.png:Water_B0_C12Surface3_99805d874001",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C12Surface0_ec5d029c1c40.png:Water_B0_C12Surface0_ec5d029c1c40"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C11Surface_7d921694d189.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface0_b0ff43d0fa88.png:Water_B0_C11Surface0_b0ff43d0fa88",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface1_e965a82984ac.png:Water_B0_C11Surface1_e965a82984ac",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface2_46033eff39c5.png:Water_B0_C11Surface2_46033eff39c5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface3_2ed1ff0cf7c6.png:Water_B0_C11Surface3_2ed1ff0cf7c6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface0_b0ff43d0fa88.png:Water_B0_C11Surface0_b0ff43d0fa88"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_ChannelVertical_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface0_07e62e51c9bb.png:Water_ChannelVerticalSurface0_07e62e51c9bb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface1_a5cd1d0d9c18.png:Water_ChannelVerticalSurface1_a5cd1d0d9c18",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface2_a1e2d8df3f1e.png:Water_ChannelVerticalSurface2_a1e2d8df3f1e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface3_a78d82da801b.png:Water_ChannelVerticalSurface3_a78d82da801b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface0_07e62e51c9bb.png:Water_ChannelVerticalSurface0_07e62e51c9bb"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EdgeEast_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface0_3c42c13584bb.png:Water_EdgeEastSurface0_3c42c13584bb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface1_fbee5d93c8db.png:Water_EdgeEastSurface1_fbee5d93c8db",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface2_771a7dd0a7cb.png:Water_EdgeEastSurface2_771a7dd0a7cb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface3_d2b0cb327da3.png:Water_EdgeEastSurface3_d2b0cb327da3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeEastSurface0_3c42c13584bb.png:Water_EdgeEastSurface0_3c42c13584bb"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle2u_CaveDripVisual_splashFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash1_6a0af066018b.png:Splash1_6a0af066018b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash2_4134f0ab9f8c.png:Splash2_4134f0ab9f8c",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash3_96238f269d1e.png:Splash3_96238f269d1e",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Splash_84d991f25bc6.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B1_C12Surface_a675d31dcff4.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface0_80daa7c5f9d9.png:Water_B1_C12Surface0_80daa7c5f9d9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface1_a4b070de2532.png:Water_B1_C12Surface1_a4b070de2532",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface2_3c0e123a12c6.png:Water_B1_C12Surface2_3c0e123a12c6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface3_be81f613162b.png:Water_B1_C12Surface3_be81f613162b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C12Surface0_80daa7c5f9d9.png:Water_B1_C12Surface0_80daa7c5f9d9"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B1_C8_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface0_4d6ca5c249f2.png:Water_B1_C8Surface0_4d6ca5c249f2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface1_ba3d9d5b5bd4.png:Water_B1_C8Surface1_ba3d9d5b5bd4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface2_cd3be491ffc9.png:Water_B1_C8Surface2_cd3be491ffc9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface3_61d78aa7cc12.png:Water_B1_C8Surface3_61d78aa7cc12",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C8Surface0_4d6ca5c249f2.png:Water_B1_C8Surface0_4d6ca5c249f2"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_InnerNWSurface_9428ddb47f7a.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface0_2dc0dbbfa34c.png:Water_InnerNWSurface0_2dc0dbbfa34c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface1_d728d738c337.png:Water_InnerNWSurface1_d728d738c337",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface2_eed04f2c7cf8.png:Water_InnerNWSurface2_eed04f2c7cf8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface3_07285bafc77f.png:Water_InnerNWSurface3_07285bafc77f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNWSurface0_2dc0dbbfa34c.png:Water_InnerNWSurface0_2dc0dbbfa34c"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B4_C2Surface_3243abd3576c.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface0_2a1328d4851b.png:Water_B4_C2Surface0_2a1328d4851b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface1_f469f6c77d34.png:Water_B4_C2Surface1_f469f6c77d34",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface2_14ab20fb96a7.png:Water_B4_C2Surface2_14ab20fb96a7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface3_41aa28e6dcf9.png:Water_B4_C2Surface3_41aa28e6dcf9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C2Surface0_2a1328d4851b.png:Water_B4_C2Surface0_2a1328d4851b"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B9_C4_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface0_1eb3f38d2b2c.png:Water_B9_C4Surface0_1eb3f38d2b2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface1_1e3a1249ebe9.png:Water_B9_C4Surface1_1e3a1249ebe9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface2_c53e63ac2e1f.png:Water_B9_C4Surface2_c53e63ac2e1f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface3_b64a84c6d082.png:Water_B9_C4Surface3_b64a84c6d082",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface0_1eb3f38d2b2c.png:Water_B9_C4Surface0_1eb3f38d2b2c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle2u_CaveDripVisual_rippleFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple1_612339cdbfaa.png:Ripple1_612339cdbfaa",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple2_476d836d012b.png:Ripple2_476d836d012b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple3_eb4ffbabadf2.png:Ripple3_eb4ffbabadf2",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Ripple_5b94405d4eff.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_ChannelVerticalSurface_41ee8bccfc65.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface0_07e62e51c9bb.png:Water_ChannelVerticalSurface0_07e62e51c9bb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface1_a5cd1d0d9c18.png:Water_ChannelVerticalSurface1_a5cd1d0d9c18",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface2_a1e2d8df3f1e.png:Water_ChannelVerticalSurface2_a1e2d8df3f1e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface3_a78d82da801b.png:Water_ChannelVerticalSurface3_a78d82da801b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_ChannelVerticalSurface0_07e62e51c9bb.png:Water_ChannelVerticalSurface0_07e62e51c9bb"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B6_C1Surface_cb83532dfdda.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface0_47a7b051f6c9.png:Water_B6_C1Surface0_47a7b051f6c9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface1_d9e19a795201.png:Water_B6_C1Surface1_d9e19a795201",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface2_8c6097430c60.png:Water_B6_C1Surface2_8c6097430c60",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface3_76f98a898fb1.png:Water_B6_C1Surface3_76f98a898fb1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B6_C1Surface0_47a7b051f6c9.png:Water_B6_C1Surface0_47a7b051f6c9"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C14Surface_d9d627b2d9c0.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface0_0857986aefe5.png:Water_B0_C14Surface0_0857986aefe5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface1_77894ead50d4.png:Water_B0_C14Surface1_77894ead50d4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface2_228c8b5e93d1.png:Water_B0_C14Surface2_228c8b5e93d1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface3_82cec81cd757.png:Water_B0_C14Surface3_82cec81cd757",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C14Surface0_0857986aefe5.png:Water_B0_C14Surface0_0857986aefe5"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_OuterSWSurface_b7e563f8e44a.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface0_aea047a7ff31.png:Water_OuterSWSurface0_aea047a7ff31",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface1_0ddfe7bafeab.png:Water_OuterSWSurface1_0ddfe7bafeab",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface2_a15c93945a03.png:Water_OuterSWSurface2_a15c93945a03",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface3_1b4be2875635.png:Water_OuterSWSurface3_1b4be2875635",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface0_aea047a7ff31.png:Water_OuterSWSurface0_aea047a7ff31"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EdgeNorth_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface0_00c9d42b9d9e.png:Water_EdgeNorthSurface0_00c9d42b9d9e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface1_6f8443cb0e12.png:Water_EdgeNorthSurface1_6f8443cb0e12",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface2_13812a519b50.png:Water_EdgeNorthSurface2_13812a519b50",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface3_40de652b82f2.png:Water_EdgeNorthSurface3_40de652b82f2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeNorthSurface0_00c9d42b9d9e.png:Water_EdgeNorthSurface0_00c9d42b9d9e"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B9_C4Surface_5bcb4944560d.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface0_1eb3f38d2b2c.png:Water_B9_C4Surface0_1eb3f38d2b2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface1_1e3a1249ebe9.png:Water_B9_C4Surface1_1e3a1249ebe9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface2_c53e63ac2e1f.png:Water_B9_C4Surface2_c53e63ac2e1f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface3_b64a84c6d082.png:Water_B9_C4Surface3_b64a84c6d082",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B9_C4Surface0_1eb3f38d2b2c.png:Water_B9_C4Surface0_1eb3f38d2b2c"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C13Surface_0c4f1aaeaa15.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface0_b852fc58b8d0.png:Water_B0_C13Surface0_b852fc58b8d0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface1_74ed76a5a075.png:Water_B0_C13Surface1_74ed76a5a075",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface2_da8e96e7fe43.png:Water_B0_C13Surface2_da8e96e7fe43",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface3_4c49994e3d14.png:Water_B0_C13Surface3_4c49994e3d14",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface0_b852fc58b8d0.png:Water_B0_C13Surface0_b852fc58b8d0"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B8_C6_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface0_db65fa988e58.png:Water_B8_C6Surface0_db65fa988e58",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface1_68111f939c2c.png:Water_B8_C6Surface1_68111f939c2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface2_c655ac7986e7.png:Water_B8_C6Surface2_c655ac7986e7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface3_e5702cec066c.png:Water_B8_C6Surface3_e5702cec066c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C6Surface0_db65fa988e58.png:Water_B8_C6Surface0_db65fa988e58"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C11_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface0_b0ff43d0fa88.png:Water_B0_C11Surface0_b0ff43d0fa88",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface1_e965a82984ac.png:Water_B0_C11Surface1_e965a82984ac",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface2_46033eff39c5.png:Water_B0_C11Surface2_46033eff39c5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface3_2ed1ff0cf7c6.png:Water_B0_C11Surface3_2ed1ff0cf7c6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C11Surface0_b0ff43d0fa88.png:Water_B0_C11Surface0_b0ff43d0fa88"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B1_C4_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface0_293e7977db48.png:Water_B1_C4Surface0_293e7977db48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface1_85fd2450c871.png:Water_B1_C4Surface1_85fd2450c871",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface2_4eb9007f1062.png:Water_B1_C4Surface2_4eb9007f1062",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface3_315a625251b4.png:Water_B1_C4Surface3_315a625251b4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface0_293e7977db48.png:Water_B1_C4Surface0_293e7977db48"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_OuterNW_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface0_71d22f79aaca.png:Water_OuterNWSurface0_71d22f79aaca",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface1_5bc21ae0cfa2.png:Water_OuterNWSurface1_5bc21ae0cfa2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface2_a6a6fb17f188.png:Water_OuterNWSurface2_a6a6fb17f188",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface3_62cf84589ef9.png:Water_OuterNWSurface3_62cf84589ef9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface0_71d22f79aaca.png:Water_OuterNWSurface0_71d22f79aaca"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C5Surface_91515bec0f05.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface0_f4e252397804.png:Water_B0_C5Surface0_f4e252397804",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface1_ff6d39fdb0d8.png:Water_B0_C5Surface1_ff6d39fdb0d8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface2_c5216234600a.png:Water_B0_C5Surface2_c5216234600a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface3_3060a09540f7.png:Water_B0_C5Surface3_3060a09540f7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C5Surface0_f4e252397804.png:Water_B0_C5Surface0_f4e252397804"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushroomArtLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 4.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomNormal_f25be63b3db3.png:MushroomNormal_f25be63b3db3",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomCompressed_173b71512d98.png:MushroomCompressed_173b71512d98",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomRebound_a3149748c279.png:MushroomRebound_a3149748c279",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomBright_0c9986c43111.png:MushroomBright_0c9986c43111",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomNormal_f25be63b3db3.png:MushroomNormal_f25be63b3db3",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushroomNormal_f25be63b3db3.png:MushroomNormal_f25be63b3db3"
+      ],
+      "times": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_InnerSWSurface_317eb7bea5df.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface0_6bb185bfab48.png:Water_InnerSWSurface0_6bb185bfab48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface1_8f2213ebfbdc.png:Water_InnerSWSurface1_8f2213ebfbdc",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface2_7a5fa5bf2e76.png:Water_InnerSWSurface2_7a5fa5bf2e76",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface3_3a0dac6fbc56.png:Water_InnerSWSurface3_3a0dac6fbc56",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSWSurface0_6bb185bfab48.png:Water_InnerSWSurface0_6bb185bfab48"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EndToSouth_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface0_5c6a8f80dbe1.png:Water_EndToSouthSurface0_5c6a8f80dbe1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface1_dcdf19b61f39.png:Water_EndToSouthSurface1_dcdf19b61f39",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface2_a44071ba8278.png:Water_EndToSouthSurface2_a44071ba8278",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface3_a45761368bba.png:Water_EndToSouthSurface3_a45761368bba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToSouthSurface0_5c6a8f80dbe1.png:Water_EndToSouthSurface0_5c6a8f80dbe1"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushLargeRightPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeRightCompressed_1e4e56d0b92b.png:MushLargeRightCompressed_1e4e56d0b92b",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeRightRebound_b32f8c01eeef.png:MushLargeRightRebound_b32f8c01eeef",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeRightBright_90f6c0cd1dd4.png:MushLargeRightBright_90f6c0cd1dd4",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushLargeRightBright_90f6c0cd1dd4.png:MushLargeRightBright_90f6c0cd1dd4",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushVerticalPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushVerticalCompressed_aa97b1196ed0.png:MushVerticalCompressed_aa97b1196ed0",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushVerticalRebound_0ff7e1ad05de.png:MushVerticalRebound_0ff7e1ad05de",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushVerticalBright_11a85c185adb.png:MushVerticalBright_11a85c185adb",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushVerticalBright_11a85c185adb.png:MushVerticalBright_11a85c185adb",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_OuterNE_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface0_2bb40605ddc6.png:Water_OuterNESurface0_2bb40605ddc6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface1_59f4625386ed.png:Water_OuterNESurface1_59f4625386ed",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface2_94b19aa76f3c.png:Water_OuterNESurface2_94b19aa76f3c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface3_41027272bbb4.png:Water_OuterNESurface3_41027272bbb4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface0_2bb40605ddc6.png:Water_OuterNESurface0_2bb40605ddc6"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_OuterSW_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface0_aea047a7ff31.png:Water_OuterSWSurface0_aea047a7ff31",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface1_0ddfe7bafeab.png:Water_OuterSWSurface1_0ddfe7bafeab",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface2_a15c93945a03.png:Water_OuterSWSurface2_a15c93945a03",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface3_1b4be2875635.png:Water_OuterSWSurface3_1b4be2875635",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSWSurface0_aea047a7ff31.png:Water_OuterSWSurface0_aea047a7ff31"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_InnerSESurface_dc0bf4241c75.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface0_f15123939ae2.png:Water_InnerSESurface0_f15123939ae2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface1_34fa8a7f0d5f.png:Water_InnerSESurface1_34fa8a7f0d5f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface2_749f62b0ca49.png:Water_InnerSESurface2_749f62b0ca49",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface3_45cbe9332674.png:Water_InnerSESurface3_45cbe9332674",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerSESurface0_f15123939ae2.png:Water_InnerSESurface0_f15123939ae2"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B8_C2_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface0_294018d7022c.png:Water_B8_C2Surface0_294018d7022c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface1_fa6a4700aa5a.png:Water_B8_C2Surface1_fa6a4700aa5a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface2_c7034e75408b.png:Water_B8_C2Surface2_c7034e75408b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface3_f36ee7dbd6f0.png:Water_B8_C2Surface3_f36ee7dbd6f0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C2Surface0_294018d7022c.png:Water_B8_C2Surface0_294018d7022c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle4u_CaveDripVisual_formingFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm0_23f92becfe95.png:DropForm0_23f92becfe95",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm1_52068dce9620.png:DropForm1_52068dce9620",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm2_c41bc9ecaa09.png:DropForm2_c41bc9ecaa09",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm0_23f92becfe95.png:DropForm0_23f92becfe95"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle2u_CaveDripVisual_formingFrames.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EndToEastSurface_3edb5628b7cd.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface0_d4bbc001d216.png:Water_EndToEastSurface0_d4bbc001d216",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface1_7f434fdbe090.png:Water_EndToEastSurface1_7f434fdbe090",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface2_22aaf3ebd075.png:Water_EndToEastSurface2_22aaf3ebd075",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface3_8b3f439bd8f8.png:Water_EndToEastSurface3_8b3f439bd8f8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToEastSurface0_d4bbc001d216.png:Water_EndToEastSurface0_d4bbc001d216"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B2_C1_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface0_3f34750d36c8.png:Water_B2_C1Surface0_3f34750d36c8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface1_bc5149e3a950.png:Water_B2_C1Surface1_bc5149e3a950",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface2_2ce4e80e835c.png:Water_B2_C1Surface2_2ce4e80e835c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface3_1779c2bf6948.png:Water_B2_C1Surface3_1779c2bf6948",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface0_3f34750d36c8.png:Water_B2_C1Surface0_3f34750d36c8"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/FloorStatesPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/FloorIntact_0f9cb2a96c90.png:FloorIntact_0f9cb2a96c90",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/FloorWarning_b1901175d543.png:FloorWarning_b1901175d543",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/FloorBroken_1be87e9db579.png:FloorBroken_1be87e9db579",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/FloorIntact_0f9cb2a96c90.png:FloorIntact_0f9cb2a96c90"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B1_C4Surface_5750b2e39cf5.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface0_293e7977db48.png:Water_B1_C4Surface0_293e7977db48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface1_85fd2450c871.png:Water_B1_C4Surface1_85fd2450c871",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface2_4eb9007f1062.png:Water_B1_C4Surface2_4eb9007f1062",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface3_315a625251b4.png:Water_B1_C4Surface3_315a625251b4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B1_C4Surface0_293e7977db48.png:Water_B1_C4Surface0_293e7977db48"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_CenterSurface_c8b8da5b57a5.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface0_717bdcb923b7.png:Water_CenterSurface0_717bdcb923b7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface1_845515040abb.png:Water_CenterSurface1_845515040abb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface2_c0f73142f5d1.png:Water_CenterSurface2_c0f73142f5d1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface3_8c49c6238296.png:Water_CenterSurface3_8c49c6238296",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface0_717bdcb923b7.png:Water_CenterSurface0_717bdcb923b7"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Ripple_5b94405d4eff.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple1_612339cdbfaa.png:Ripple1_612339cdbfaa",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple2_476d836d012b.png:Ripple2_476d836d012b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple3_eb4ffbabadf2.png:Ripple3_eb4ffbabadf2",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B4_C3_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface0_49a6c9f9fb48.png:Water_B4_C3Surface0_49a6c9f9fb48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface1_e168250a5359.png:Water_B4_C3Surface1_e168250a5359",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface2_17e23838ba7e.png:Water_B4_C3Surface2_17e23838ba7e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface3_470931683c40.png:Water_B4_C3Surface3_470931683c40",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface0_49a6c9f9fb48.png:Water_B4_C3Surface0_49a6c9f9fb48"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B4_C1_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface0_cf38bf34d8d3.png:Water_B4_C1Surface0_cf38bf34d8d3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface1_f060735a4471.png:Water_B4_C1Surface1_f060735a4471",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface2_09cc5ec75b52.png:Water_B4_C1Surface2_09cc5ec75b52",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface3_e017a7bf4f20.png:Water_B4_C1Surface3_e017a7bf4f20",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C1Surface0_cf38bf34d8d3.png:Water_B4_C1Surface0_cf38bf34d8d3"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C15Surface_f80e0414c386.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface0_1916b56a4b8d.png:Water_B0_C15Surface0_1916b56a4b8d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface1_34bda065d958.png:Water_B0_C15Surface1_34bda065d958",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface2_5a23179432da.png:Water_B0_C15Surface2_5a23179432da",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface3_2b26186a86cb.png:Water_B0_C15Surface3_2b26186a86cb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C15Surface0_1916b56a4b8d.png:Water_B0_C15Surface0_1916b56a4b8d"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/ImpactSplashLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 5.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash1_6a0af066018b.png:Splash1_6a0af066018b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash2_4134f0ab9f8c.png:Splash2_4134f0ab9f8c",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash3_96238f269d1e.png:Splash3_96238f269d1e",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Splash0_6b2ddb28c5a8.png:Splash0_6b2ddb28c5a8"
+      ],
+      "times": [
+        0.0,
+        0.20000000298023224,
+        0.4000000059604645,
+        0.6000000238418579,
+        0.800000011920929
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_Center_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface0_717bdcb923b7.png:Water_CenterSurface0_717bdcb923b7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface1_845515040abb.png:Water_CenterSurface1_845515040abb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface2_c0f73142f5d1.png:Water_CenterSurface2_c0f73142f5d1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface3_8c49c6238296.png:Water_CenterSurface3_8c49c6238296",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_CenterSurface0_717bdcb923b7.png:Water_CenterSurface0_717bdcb923b7"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B0_C13_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface0_b852fc58b8d0.png:Water_B0_C13Surface0_b852fc58b8d0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface1_74ed76a5a075.png:Water_B0_C13Surface1_74ed76a5a075",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface2_da8e96e7fe43.png:Water_B0_C13Surface2_da8e96e7fe43",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface3_4c49994e3d14.png:Water_B0_C13Surface3_4c49994e3d14",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C13Surface0_b852fc58b8d0.png:Water_B0_C13Surface0_b852fc58b8d0"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/互動元素/Animations/SourceSequences/MushSmallLeftPreview_CaveRevisionCycle_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallLeftCompressed_d27b30d84a8f.png:MushSmallLeftCompressed_d27b30d84a8f",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallLeftRebound_506738bf7982.png:MushSmallLeftRebound_506738bf7982",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallLeftBright_b4fc0d7a53d0.png:MushSmallLeftBright_b4fc0d7a53d0",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushSmallLeftBright_b4fc0d7a53d0.png:MushSmallLeftBright_b4fc0d7a53d0",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63",
+        "Assets/GoatFiveLevels/03_Cave/互動元素/PNG/MushNormal_132690191a63.png:MushNormal_132690191a63"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EdgeSouth_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface0_dc3e31065434.png:Water_EdgeSouthSurface0_dc3e31065434",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface1_e3d75d401488.png:Water_EdgeSouthSurface1_e3d75d401488",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface2_7674e71a08bc.png:Water_EdgeSouthSurface2_7674e71a08bc",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface3_245f212f70a5.png:Water_EdgeSouthSurface3_245f212f70a5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeSouthSurface0_dc3e31065434.png:Water_EdgeSouthSurface0_dc3e31065434"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_InnerNESurface_e7a8919393e7.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface0_21ee25e94548.png:Water_InnerNESurface0_21ee25e94548",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface1_d13e59d5d8ba.png:Water_InnerNESurface1_d13e59d5d8ba",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface2_9cd2684d8d5a.png:Water_InnerNESurface2_9cd2684d8d5a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface3_987e69896cd5.png:Water_InnerNESurface3_987e69896cd5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_InnerNESurface0_21ee25e94548.png:Water_InnerNESurface0_21ee25e94548"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B12_C2_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface0_7d750d5626a0.png:Water_B12_C2Surface0_7d750d5626a0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface1_4f60fb8b54bd.png:Water_B12_C2Surface1_4f60fb8b54bd",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface2_0338959ebda4.png:Water_B12_C2Surface2_0338959ebda4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface3_fc82f9fdb16d.png:Water_B12_C2Surface3_fc82f9fdb16d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface0_7d750d5626a0.png:Water_B12_C2Surface0_7d750d5626a0"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_OuterNWSurface_577465910299.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface0_71d22f79aaca.png:Water_OuterNWSurface0_71d22f79aaca",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface1_5bc21ae0cfa2.png:Water_OuterNWSurface1_5bc21ae0cfa2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface2_a6a6fb17f188.png:Water_OuterNWSurface2_a6a6fb17f188",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface3_62cf84589ef9.png:Water_OuterNWSurface3_62cf84589ef9",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNWSurface0_71d22f79aaca.png:Water_OuterNWSurface0_71d22f79aaca"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C6Surface_7457910ebabc.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface0_8c774daba15d.png:Water_B0_C6Surface0_8c774daba15d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface1_a0ab32f73738.png:Water_B0_C6Surface1_a0ab32f73738",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface2_950bcffb86c2.png:Water_B0_C6Surface2_950bcffb86c2",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface3_b32254ef0c4d.png:Water_B0_C6Surface3_b32254ef0c4d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C6Surface0_8c774daba15d.png:Water_B0_C6Surface0_8c774daba15d"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B12_C2Surface_cbfefda9b1f5.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface0_7d750d5626a0.png:Water_B12_C2Surface0_7d750d5626a0",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface1_4f60fb8b54bd.png:Water_B12_C2Surface1_4f60fb8b54bd",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface2_0338959ebda4.png:Water_B12_C2Surface2_0338959ebda4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface3_fc82f9fdb16d.png:Water_B12_C2Surface3_fc82f9fdb16d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B12_C2Surface0_7d750d5626a0.png:Water_B12_C2Surface0_7d750d5626a0"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B2_C1Surface_2e4a99bef11a.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface0_3f34750d36c8.png:Water_B2_C1Surface0_3f34750d36c8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface1_bc5149e3a950.png:Water_B2_C1Surface1_bc5149e3a950",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface2_2ce4e80e835c.png:Water_B2_C1Surface2_2ce4e80e835c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface3_1779c2bf6948.png:Water_B2_C1Surface3_1779c2bf6948",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C1Surface0_3f34750d36c8.png:Water_B2_C1Surface0_3f34750d36c8"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/BatFlightLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 9.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightUp_047ba3fdd835.png:BatFlightUp_047ba3fdd835",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightHalf_3e39df248676.png:BatFlightHalf_3e39df248676",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightOut_c6efc95db4c4.png:BatFlightOut_c6efc95db4c4",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightDown_1b62760f464e.png:BatFlightDown_1b62760f464e",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightOut_c6efc95db4c4.png:BatFlightOut_c6efc95db4c4",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightHalf_3e39df248676.png:BatFlightHalf_3e39df248676",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/BatFlightUp_047ba3fdd835.png:BatFlightUp_047ba3fdd835"
+      ],
+      "times": [
+        0.0,
+        0.1111111119389534,
+        0.2222222238779068,
+        0.3333333432674408,
+        0.4444444477558136,
+        0.5555555820465088,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle2u_CaveDripVisual_formingFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm0_23f92becfe95.png:DropForm0_23f92becfe95",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm1_52068dce9620.png:DropForm1_52068dce9620",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm2_c41bc9ecaa09.png:DropForm2_c41bc9ecaa09",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/DropForm0_23f92becfe95.png:DropForm0_23f92becfe95"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EndToNorth_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface0_8ee6ffd1f3a6.png:Water_EndToNorthSurface0_8ee6ffd1f3a6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface1_20553637d01f.png:Water_EndToNorthSurface1_20553637d01f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface2_8e772bd60905.png:Water_EndToNorthSurface2_8e772bd60905",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface3_5944fcfebc22.png:Water_EndToNorthSurface3_5944fcfebc22",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToNorthSurface0_8ee6ffd1f3a6.png:Water_EndToNorthSurface0_8ee6ffd1f3a6"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B0_C9Surface_6f6e8823f704.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface0_b139ceccf184.png:Water_B0_C9Surface0_b139ceccf184",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface1_5108fa00cc91.png:Water_B0_C9Surface1_5108fa00cc91",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface2_306bb5a505f1.png:Water_B0_C9Surface2_306bb5a505f1",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface3_567b8ba0e435.png:Water_B0_C9Surface3_567b8ba0e435",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B0_C9Surface0_b139ceccf184.png:Water_B0_C9Surface0_b139ceccf184"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_OuterSE_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface0_56300a47f9a6.png:Water_OuterSESurface0_56300a47f9a6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface1_365aab826a09.png:Water_OuterSESurface1_365aab826a09",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface2_792f19dd18c7.png:Water_OuterSESurface2_792f19dd18c7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface3_7d67a6152d4d.png:Water_OuterSESurface3_7d67a6152d4d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterSESurface0_56300a47f9a6.png:Water_OuterSESurface0_56300a47f9a6"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_EndToWest_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface0_255a69b95290.png:Water_EndToWestSurface0_255a69b95290",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface1_58941a3a32a8.png:Water_EndToWestSurface1_58941a3a32a8",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface2_83c04f122754.png:Water_EndToWestSurface2_83c04f122754",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface3_6bf9588b781b.png:Water_EndToWestSurface3_6bf9588b781b",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EndToWestSurface0_255a69b95290.png:Water_EndToWestSurface0_255a69b95290"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/SourceSequences/DripCycle4u_CaveDripVisual_rippleFrames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple1_612339cdbfaa.png:Ripple1_612339cdbfaa",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple2_476d836d012b.png:Ripple2_476d836d012b",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple3_eb4ffbabadf2.png:Ripple3_eb4ffbabadf2",
+        "Assets/GoatFiveLevels/03_Cave/背景素材/PNG/Ripple0_046acd392e30.png:Ripple0_046acd392e30"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/03_Cave/背景素材/Animations/Ripple_5b94405d4eff.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_EdgeWestSurface_2f5f350ba0f6.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface0_4b9ca6305714.png:Water_EdgeWestSurface0_4b9ca6305714",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface1_ceb74eaf23e7.png:Water_EdgeWestSurface1_ceb74eaf23e7",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface2_4e3ad2807e18.png:Water_EdgeWestSurface2_4e3ad2807e18",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface3_eecb74132216.png:Water_EdgeWestSurface3_eecb74132216",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_EdgeWestSurface0_4b9ca6305714.png:Water_EdgeWestSurface0_4b9ca6305714"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B2_C9Surface_08e4a2feb7b4.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface0_0e9b11191713.png:Water_B2_C9Surface0_0e9b11191713",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface1_d8d961fe6062.png:Water_B2_C9Surface1_d8d961fe6062",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface2_66742b9ad04d.png:Water_B2_C9Surface2_66742b9ad04d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface3_138f902c0d2c.png:Water_B2_C9Surface3_138f902c0d2c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B2_C9Surface0_0e9b11191713.png:Water_B2_C9Surface0_0e9b11191713"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_B3_C8_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface0_ff749c78597d.png:Water_B3_C8Surface0_ff749c78597d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface1_c4d0c87f5a57.png:Water_B3_C8Surface1_c4d0c87f5a57",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface2_63d2bcc51a03.png:Water_B3_C8Surface2_63d2bcc51a03",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface3_a910eb3ed420.png:Water_B3_C8Surface3_a910eb3ed420",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B3_C8Surface0_ff749c78597d.png:Water_B3_C8Surface0_ff749c78597d"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B4_C3Surface_1db4a52bbdb4.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface0_49a6c9f9fb48.png:Water_B4_C3Surface0_49a6c9f9fb48",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface1_e168250a5359.png:Water_B4_C3Surface1_e168250a5359",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface2_17e23838ba7e.png:Water_B4_C3Surface2_17e23838ba7e",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface3_470931683c40.png:Water_B4_C3Surface3_470931683c40",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B4_C3Surface0_49a6c9f9fb48.png:Water_B4_C3Surface0_49a6c9f9fb48"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/SourceSequences/Water_Isolated_CaveWaterTilePreview_frames.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface0_aff6c23ffebb.png:Water_IsolatedSurface0_aff6c23ffebb",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface1_b51f17d1946a.png:Water_IsolatedSurface1_b51f17d1946a",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface2_a5539fcc39b3.png:Water_IsolatedSurface2_a5539fcc39b3",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface3_502934d89f1d.png:Water_IsolatedSurface3_502934d89f1d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_IsolatedSurface0_aff6c23ffebb.png:Water_IsolatedSurface0_aff6c23ffebb"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_B8_C4Surface_1fcb7f9b8aeb.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface0_9d21e6dce58f.png:Water_B8_C4Surface0_9d21e6dce58f",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface1_26e78e38478d.png:Water_B8_C4Surface1_26e78e38478d",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface2_d477f996a7ff.png:Water_B8_C4Surface2_d477f996a7ff",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface3_ffb00aa087e5.png:Water_B8_C4Surface3_ffb00aa087e5",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_B8_C4Surface0_9d21e6dce58f.png:Water_B8_C4Surface0_9d21e6dce58f"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/03_Cave/循環背景素材/Animations/Water_OuterNESurface_023005882bf6.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface0_2bb40605ddc6.png:Water_OuterNESurface0_2bb40605ddc6",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface1_59f4625386ed.png:Water_OuterNESurface1_59f4625386ed",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface2_94b19aa76f3c.png:Water_OuterNESurface2_94b19aa76f3c",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface3_41027272bbb4.png:Water_OuterNESurface3_41027272bbb4",
+        "Assets/GoatFiveLevels/03_Cave/循環背景素材/PNG/Water_OuterNESurface0_2bb40605ddc6.png:Water_OuterNESurface0_2bb40605ddc6"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    }
+  ],
+  "newClips": [
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/AmberCrystalActive.anim",
+      "pack": "03_Cave",
+      "fps": 3.0,
+      "duration": 1.6666667461395264,
+      "loop": true,
+      "bindings": [
+        {
+          "target": "AmberCrystalIdle0",
+          "property": "m_Sprite",
+          "type": "Sprite sequence",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalActive0.png"
+            },
+            {
+              "time": 0.6666666865348816,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalActive1.png"
+            },
+            {
+              "time": 1.3333333730697632,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalActive0.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/AmberCrystalIdle.anim",
+      "pack": "03_Cave",
+      "fps": 3.0,
+      "duration": 1.6666667461395264,
+      "loop": true,
+      "bindings": [
+        {
+          "target": "AmberCrystalIdle0",
+          "property": "m_Sprite",
+          "type": "Sprite sequence",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalIdle0.png"
+            },
+            {
+              "time": 0.6666666865348816,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalIdle1.png"
+            },
+            {
+              "time": 1.3333333730697632,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/黃水晶與凹槽/PNG/AmberCrystalIdle0.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/BasementDoor_Close.anim",
+      "pack": "03_Cave",
+      "fps": 12.0,
+      "duration": 1.0,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.x",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.5,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.5,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.y",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 4.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.z",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/BasementDoor_Open.anim",
+      "pack": "03_Cave",
+      "fps": 12.0,
+      "duration": 1.0,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.x",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.5,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.5,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.y",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 4.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "BasementDoorPanel",
+          "property": "m_LocalPosition.z",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/CavePlatePressActivate.anim",
+      "pack": "03_Cave",
+      "fps": 12.0,
+      "duration": 0.4833333492279053,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "CavePlateNormal",
+          "property": "m_Sprite",
+          "type": "Sprite sequence",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/洞窟壓板/PNG/CavePlateNormal.png"
+            },
+            {
+              "time": 0.10000000149011612,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/洞窟壓板/PNG/CavePlatePressed.png"
+            },
+            {
+              "time": 0.20000000298023224,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/洞窟壓板/PNG/CavePlateActive.png"
+            },
+            {
+              "time": 0.4000000059604645,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/洞窟壓板/PNG/CavePlateActive.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/NaturalDoor_Close.anim",
+      "pack": "03_Cave",
+      "fps": 12.0,
+      "duration": 1.0,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.x",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.5,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.5,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.y",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 3.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.z",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/NaturalDoor_Open.anim",
+      "pack": "03_Cave",
+      "fps": 12.0,
+      "duration": 1.0,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.x",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.5,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.5,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.y",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 3.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "NaturalDoorPanel",
+          "property": "m_LocalPosition.z",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 1.0,
+              "value": 0.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/03_Cave/動畫/TorchFlameLoop_8fps.anim",
+      "pack": "03_Cave",
+      "fps": 8.0,
+      "duration": 0.625,
+      "loop": true,
+      "bindings": [
+        {
+          "target": "TorchFlame0",
+          "property": "m_Sprite",
+          "type": "Sprite sequence",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/門側火把/PNG/TorchFlame0.png"
+            },
+            {
+              "time": 0.125,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/門側火把/PNG/TorchFlame1.png"
+            },
+            {
+              "time": 0.25,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/門側火把/PNG/TorchFlame2.png"
+            },
+            {
+              "time": 0.375,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/門側火把/PNG/TorchFlame3.png"
+            },
+            {
+              "time": 0.5,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/03_Cave/互動元素/門側火把/PNG/TorchFlame0.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

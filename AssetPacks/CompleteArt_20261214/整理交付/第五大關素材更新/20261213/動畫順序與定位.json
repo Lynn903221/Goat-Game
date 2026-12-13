@@ -1,0 +1,61 @@
+{
+  "entries": [
+    {
+      "clip": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Animations/SourceSequences/BirdFlyAwayLoop_SakuraBirdPreview_flight.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingUp_224e76c8da65.png:BirdWingUp_224e76c8da65",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingOut_da3f3f33d004.png:BirdWingOut_da3f3f33d004",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingDown_9ca53cd2e50f.png:BirdWingDown_9ca53cd2e50f",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingOut_da3f3f33d004.png:BirdWingOut_da3f3f33d004",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingUp_224e76c8da65.png:BirdWingUp_224e76c8da65"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    }
+  ],
+  "newGateAnimations": {
+    "Open": {
+      "clip": "Assets/GoatFifthUpdate/動畫/GateOpen.anim",
+      "duration": 1,
+      "fps": 12,
+      "type": "continuous localPosition.y curve",
+      "keys": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1.6
+        ]
+      ],
+      "pivot": "stable root, moving panel only"
+    },
+    "Close": {
+      "clip": "Assets/GoatFifthUpdate/動畫/GateClose.anim",
+      "duration": 1,
+      "fps": 12,
+      "keys": [
+        [
+          0,
+          1.6
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "visualPreviewCycle": "8s: closed2s,open transition1s,open hold2s,close1s,closed2s"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Unity": "6000.6.0f1",
+  "officialPackages": {},
+  "purpose": "Cave SpriteMask-Default material; no GraphicsSettings replacement",
+  "sharedGUID": "Same shared assets retain identical GUID and bytes across the two packages",
+  "gameplay": "visual only; old package behavior preserved"
+}

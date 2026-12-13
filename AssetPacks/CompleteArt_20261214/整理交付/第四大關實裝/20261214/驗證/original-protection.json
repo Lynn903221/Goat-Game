@@ -1,0 +1,12 @@
+{
+  "base_commit": "917bcf6",
+  "branch": "art/area04-manor-preview",
+  "baseline_files": 3518,
+  "changed_existing": [
+    "ProjectSettings/VersionControlSettings.asset",
+    "ProjectSettings/EditorBuildSettings.asset"
+  ],
+  "all_original_assets_and_scenes": "byte-identical",
+  "packages": "byte-identical",
+  "notes": "Build Settings only adds explicit preview entry; Unity automatically switched VCS mode, uncommitted and not part of art"
+}

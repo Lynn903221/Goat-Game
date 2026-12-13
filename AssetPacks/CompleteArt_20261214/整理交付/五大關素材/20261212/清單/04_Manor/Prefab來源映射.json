@@ -1,0 +1,1740 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ColumnModule.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/ColumnModule_66dec93f9f17.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/WallTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/WallTile_b54ca9e8bd29.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/TimberJoint.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/TimberJoint_04caa51a825d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FloorWornTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/FloorWornTile_ca9001f04e93.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FloorTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/FloorTile_281613a0e9f9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WallpaperPeelingTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/WallpaperPeelingTile_050e0fad8726.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WainscotDamagedTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/WainscotDamagedTile_9f61c4375e7e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WainscotTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/WainscotTile_3a5aadba5d5c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WallpaperTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/WallpaperTile_8d1ec3bf7904.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CeilingTile.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CeilingTile_e7399eee1db2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetRight__x0_y0_1f480e9484ca.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetRight__x1_y0_19572f9c3789.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/BeamHorizontal.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/BeamHorizontal_a5c209b19329.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetLeft__x0_y0_8349e04900ff.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetLeft__x1_y0_d2890f891e99.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetTorn.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetTorn__x0_y0_e34796a4cc19.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetTorn.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetTorn__x1_y0_8e34cfc7935a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetMiddle.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetMiddle__x0_y0_8985a980a868.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetMiddle.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CarpetMiddle__x1_y0_a2358d47e21b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CeilingEnd.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Prefabs/CeilingEnd_cc79e1959292.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryCrest.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/TapestryCrest_2b0094958b42.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GhostHorizontalMove_216e4c7176c9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebLargeRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebLargeRight_6c30221bc623.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StairsRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/StairsRight_f44faef8f4ca.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleTableBare.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/CandleTableBare_552250afe8ba.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalIdle0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GhostHorizontalIdle_e1c8d17f4511.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorBreakRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorBreakRight_fa2374c351c5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain00.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/Rain_ae6d4afbaffa.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/RailingPost.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/RailingPost_b6c200c63a55.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/LivingUprightMove_9a295a62ecc6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebSmallLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebSmallLeft_275c7370214b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Idle_9656a1fc7967.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebHanging.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebHanging_0a75d5895bc7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GoatPortraitNobleEyesLeft_e71bb90cdfb6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowGlassShards.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowGlassShards_8fcfd81aba8f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Wardrobe.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Wardrobe_6633f3dab6c6.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebWide.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebWide_e1ed67ca2296.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GhostUprightMove_2ff733e63fe3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorLeafLoose.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/DoorLeafLoose_8a20d0826cbc.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierHanging.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChandelierHanging_e420a0d6331b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebLargeLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebLargeLeft_1fb4ed9d513e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Outside.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/Outside_de75e9bc3e80.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChandelierBroken_02915e7bd0ab.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose1.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestPose1_38f8a43773c8.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowMuntin.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowMuntin_5b505b5259c1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowBrokenSquare.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowBrokenSquare_eb59600cfe7a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/MoonBeamLeft_310c85f9b09b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightIdle0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/LivingUprightIdle_013c6062120e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorBreakLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorBreakLeft_0b320841016b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierLoose.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChandelierLoose_11d8f999088a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Chair.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Chair_59e514231ca1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorSplitBoards.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorSplitBoards_88b957a63e7f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogThin.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/FogThin_65db271721ab.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryGoat.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/TapestryGoat_1a518b1f2284.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamNarrow.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/MoonBeamNarrow_5367b090793e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebSmallRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/WebSmallRight_408fe4b6179c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashGlow.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FlashGlow_b16be736e177.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthEmbers.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/HearthEmbers_3428e0e3b8db.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bed.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Bed_4dfd7d56075f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/RoomLight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/RoomLight_7076392ea42f.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Armchair.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Armchair_0363d274eb50.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Table.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Table_2f10ccffe5e5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/MoonBeamRight_ec9cd0920d27.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Run_db2d445d18a4.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorBoardDebris.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/DoorBoardDebris_b11028084dd5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Frame.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/Frame_b3736379a959.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightIdle0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GhostUprightIdle_6ce424eda803.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/WindowGlow.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowGlow_e07e39ebafd5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StepModuleRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/StepModuleRight_c1e006564e1c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowBrokenTall.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowBrokenTall_95d06d8c9ce9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChairBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChairBroken_9bb4b6a483eb.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFlame1.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/CandleFlame1_4219feca6de2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/RailingRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/RailingRight_8fee5dffed1d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestRevealPose.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestRevealPose_c85575af9842.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bookcase.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Bookcase_79235def0e18.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Sideboard.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Sideboard_17841783812e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesRight.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GoatPortraitNobleEyesRight_8b16bc2f3714.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestPose0_d040c0efa62b.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFlame0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/CandleFlame0_58e656676fb2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthFlame0.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/HearthFlame0_40d31b779a35.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/GoatPortraitSmall.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GoatPortraitSmall_b4fc7d4c8aff.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestClosedSource.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestClosedSource_256d8f9a705c.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StairsLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/StairsLeft_ad6e835209a2.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorLoosePlank.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorLoosePlank_cfd8c9dc1685.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Lightning.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/Lightning_a2daef736f92.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose2.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestPose2_5471203f57c9.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesCenter.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GoatPortraitNobleEyesCenter_166ebde2c538.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthFlame1.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/HearthFlame1_bc0c1ac7aae7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorLeafBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/DoorLeafBroken_069cb0dd9d85.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryNarrow.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/TapestryNarrow_f5f647ca54b1.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/TableBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/TableBroken_698a09e60189.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorSnappedPair.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorSnappedPair_f1ba4a203743.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorFrame.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/DoorFrame_47261b228661.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bench.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/Bench_57d2ff540a0e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogMedium.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/FogMedium_df670f322fc7.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashSkillIcon.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FlashSkillIcon_b171d9bffae5.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/GoatPortraitWorn.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/GoatPortraitWorn_dc392543c442.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFloorBare.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/CandleFloorBare_cd726ad5363a.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashWorld.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FlashWorld_7f129d44361d.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestEmptySource.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestEmptySource_70110d86ff91.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ColumnFull.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/ColumnFull_432539411652.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogDense.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/FogDense_315d66732412.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowSillBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowSillBroken_d83368dccb2e.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestOpenSource.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ChestOpenSource_4dd9eb3abfd3.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonWindowProjection.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/MoonWindowProjection_063bd28d6e03.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowOuterFrame.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/WindowOuterFrame_3d84309f0e53.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ArmchairBroken.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/ArmchairBroken_6a242c273135.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorGapShadow.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/FloorGapShadow_6490efe163cd.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StepModuleLeft.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Prefabs/StepModuleLeft_6799b8b87919.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FireplaceCold.png",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Prefabs/FireplaceCold_90555d5ec267.prefab",
+      "mode": "sprite family",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StepModuleLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StepModuleLeft_9f95ae76fd93.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorSnappedPair.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorSnappedPair_e1b8d04b405a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/TapestryGoat.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/TapestryGoat_65a590fdacbb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowBrokenSquare.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowBrokenSquare_da0a22849cdd.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestRevealPose.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestRevealPose_5e54b070ba6d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleFlameLoop.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleFlameLoop_f99202469242.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebLargeRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebLargeRight_498b8dfb8758.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WainscotTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/WainscotTile_b44db495e585.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowBrokenTall.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowBrokenTall_13642db2bf40.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/DoorLeafLoose.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/DoorLeafLoose_9a305a69583d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowGlassShards.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowGlassShards_94aaaf6f5817.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowSillBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowSillBroken_268bf7b16e5e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowOuterFrame.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowOuterFrame_68a70a21aeec.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CarpetRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CarpetRight_49d78d89da0a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/HearthFlame1.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/HearthFlame1_d2fb5447f102.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CeilingEnd.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CeilingEnd_afa23b1b74ab.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StepModuleRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StepModuleRight_a98893faec5c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/TapestryNarrow.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/TapestryNarrow_dc3ecfc57e40.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/HearthEmbers.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/HearthEmbers_2f46e1898ac4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/MoonBeamNarrow.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/MoonBeamNarrow_1b4f22bd231c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestStatePreview.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestStatePreview_07235354cd80.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/BrokenDoorAssembly.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/BrokenDoorAssembly_e701e9da8170.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/TableBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/TableBroken_9229df5abda4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestPose1.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestPose1_55a2b2056941.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StairsLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StairsLeft_15fa0f8263c7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChandelierBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChandelierBroken_faad4dff5161.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FogMedium.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/FogMedium_7f9c545d4e89.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestPose2.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestPose2_81d81e85cf27.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FlashGlow.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FlashGlow_3336dd3dc272.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestWithSeparateFlash.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestWithSeparateFlash_efd5858e6733.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestOpenSource.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestOpenSource_ca76de137722.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FlashWorld.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FlashWorld_cadd54bd38e9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestClosed.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestClosed_e69180da7977.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/TimberJoint.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/TimberJoint_95361819a3d1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebSmallLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebSmallLeft_6941dc0731c5.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/GoatPortraitWorn.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/GoatPortraitWorn_dff7a35213d3.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleFlame1.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleFlame1_aa1a83607fb0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestEmpty.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestEmpty_50fd2791ae34.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorLoosePlank.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorLoosePlank_52910782019d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StairsAssembly.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StairsAssembly_8fa1eae0648a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/LordQuadrupedV3/LivingQuadrupedPlayer.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/LivingQuadrupedPlayer_a3f8f148f231.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/DoorBoardDebris.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/DoorBoardDebris_73e403f808d5.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebLargeLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebLargeLeft_c96435ba35ea.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/TapestryCrest.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/TapestryCrest_cf13dbcc2181.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestClosedSource.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestClosedSource_f42941a08649.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/DoorLeafBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/DoorLeafBroken_39520468760a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChairBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChairBroken_5ee07ad715c2.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorBreakRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorBreakRight_7f32e8a3c247.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FloorTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/FloorTile_4aeaebdb2e66.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/BeamHorizontal.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/BeamHorizontal_33cfe3391e72.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorBreakLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorBreakLeft_8b517a5bf95f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Sideboard.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Sideboard_885c52350c5f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/LordV2/GhostUpright.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/GhostUpright_506a00937154.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/PortraitEyes/GoatPortraitNobleWatching.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/GoatPortraitNobleWatching_4fe06612b780.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WindowMuntin.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/WindowMuntin_47d40b493535.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WallpaperTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/WallpaperTile_0d45f02800a4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/LordV2/LivingUpright.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/LivingUpright_c32d3d55d2f9.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestPose0.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestPose0_c8cc41415efe.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Bench.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Bench_e98995c053fa.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ColumnFull.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/ColumnFull_707e1603f434.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/MoonBeamLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/MoonBeamLeft_a4c3ab5e6889.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Chair.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Chair_f09f893f834f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebWide.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebWide_540ed239d025.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/GoatPortraitSmall.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/GoatPortraitSmall_98c83801d173.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CarpetMiddle.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CarpetMiddle_2492722b42ca.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StairsRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StairsRight_0bcf73771d86.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FogDense.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/FogDense_ce38a4a25da6.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/StormWindow/StormWindow.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/StormWindow_6853a44af601.prefab",
+      "mode": "layered rain/lightning, visual only",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/RailingRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/RailingRight_ba56e261e3e0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/DoorFrame.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/DoorFrame_52842c70db72.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChandelierHanging.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChandelierHanging_9c03d25cc9e0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleFlame0.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleFlame0_00d9fa4b2c38.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ColumnModule.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/ColumnModule_d9b44c0090a4.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ArmchairBroken.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ArmchairBroken_3fbae737422f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Wardrobe.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Wardrobe_4370339e63c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/MoonBeamRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/MoonBeamRight_dfe0c7d1872a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FireplaceCold.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/FireplaceCold_a9da0cdba02c.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleFloorBare.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleFloorBare_31775af6947b.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Armchair.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Armchair_19bf12a15e53.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WallpaperPeelingTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/WallpaperPeelingTile_0c4145bc6c18.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/RailingPost.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/RailingPost_b666c0dbe405.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChandelierLoose.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChandelierLoose_ac2da4cb2971.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Bookcase.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Bookcase_b0379dda199d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CeilingTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CeilingTile_ececebf65217.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorSplitBoards.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorSplitBoards_92504062c7cd.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CarpetLeft.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CarpetLeft_ddb0c43675c1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FireplaceEmbersPreview.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/FireplaceEmbersPreview_9c3e87535acc.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleTableBare.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleTableBare_227c168a9a02.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebHanging.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebHanging_a6d121daeb28.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/CarpetTorn.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/CarpetTorn_95223bd9f760.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestEmptySource.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestEmptySource_e0346dce3f40.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WebSmallRight.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/WebSmallRight_11d8448ce3bb.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FlashSkillIcon.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FlashSkillIcon_f8137def6036.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/WallTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/WallTile_88de581667d1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/LordV2/GhostHorizontal.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/GhostHorizontal_7b3033a5e90a.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/ChestOpen.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/ChestOpen_45e17b74e34d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FogThin.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/FogThin_d00065115f74.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/HearthFlame0.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/HearthFlame0_534a41cb0412.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/FloorWornTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/FloorWornTile_156321b80c4d.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/FloorGapShadow.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/FloorGapShadow_e403d2e4d319.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleTableLit.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleTableLit_122dd9afd71e.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/HearthFlameLoop.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/背景素材/Assemblies/HearthFlameLoop_b915723406c7.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/CandleFloorLit.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/CandleFloorLit_e40f1dee3462.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Bed.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Bed_69154365e57f.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/MoonWindowProjection.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/MoonWindowProjection_f3cff41654e1.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Table.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/互動元素/Assemblies/Table_037aad4c6e75.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    },
+    {
+      "source": "Assets/_OneMoreTime/Prefabs/Manor/Expansion/WainscotDamagedTile.prefab",
+      "path": "Assets/GoatFiveLevels/04_Manor/循環背景素材/Assemblies/WainscotDamagedTile_27f712d74bc0.prefab",
+      "mode": "source renderer hierarchy; gameplay components removed",
+      "packs": [
+        "04_Manor"
+      ]
+    }
+  ]
+}

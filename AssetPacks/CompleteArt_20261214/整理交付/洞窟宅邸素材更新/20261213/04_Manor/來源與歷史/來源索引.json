@@ -1,0 +1,2173 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/LordAnimationAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 8597,
+      "sha256": "4756f6fde09e53431d8a3f21cb54211169e4bb660b6ed46895c878cdaec420a1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/LivingQuadrupedPlayerAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "動畫圖集來源，正式單幀另列",
+      "bytes": 842463,
+      "sha256": "fc7c69e3830d37e19e7e356f50ea3bedf7786cffa29cce33b91a9f5c14178f4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1829,
+      "sha256": "75905dbe34b50018150f759e5bc847da4b4fe189b74dffaa866a07681f47012d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1836,
+      "sha256": "f2dddd38a5acfbe89234d6d51daca0161a91f935455e21a0d24137ae7a1212e5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/PortraitEyes/GoatPortraitNobleEyesCenter.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1832,
+      "sha256": "17bd6e8bb0d7de9cdffab609bdb521ff2abb2b22ee936c0993eeebb340f9f079"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/GhostUprightAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "動畫圖集來源，正式單幀另列",
+      "bytes": 7186,
+      "sha256": "eb920b4190f65f7855307b3b41e85a4a9d5eacb03eca07bd43ddf6ee5931dfba"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/GhostHorizontalAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "動畫圖集來源，正式單幀另列",
+      "bytes": 11439,
+      "sha256": "23f73f319f91f18f384ae9fc2797e6fefe0a89f87eb66426040b603452a9dfbe"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/LivingUprightAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "動畫圖集來源，正式單幀另列",
+      "bytes": 8832,
+      "sha256": "8724ab599cded4dcb4033babafa4e6eea5e1570078560ddc60395f5b80d8d217"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/LivingQuadrupedAtlas.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 8394,
+      "sha256": "2e4b5d366eeec86d82dd70bf0de4c3b17a5c4112bd97165fcf81503c1c779a59"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Carpet.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 751008,
+      "sha256": "d8a2ef219606c22b7b8305e99adedb34b1322cb1d8cb044fbe909162331941bf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Fog.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1193740,
+      "sha256": "d511bd28d297d5b48f4ffa6e70765af53a9ab42f032472f6d14f9604fcbcafc3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Chest.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1839080,
+      "sha256": "e596504c920ec108cfb07d5b7a2ace591d234ea3a3b6efa3b0f03c58a4468e3f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Damage.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1766749,
+      "sha256": "827bfbf8215edf2691d6fa9688b5ea0efef8fe798804e53021a2d9b56b43dbdb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Stairs.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1867684,
+      "sha256": "3a64e92f0665aa3c751b7895a5c054e844bff1cfb7afd8f26b3624fd90494278"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Furniture.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1415194,
+      "sha256": "cbae2146a64e624ad456d71147038cb29eb6082a14289deb3be8347c9c269483"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sources/Architecture.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1410033,
+      "sha256": "c78260f36218fe4e0f12a3cae0a0a6ff38ab79d2d0b27eb019c2ff8dd15281c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CeilingTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 374,
+      "sha256": "185d2a88bd58f62dd6a109ed71c6d48b6fd5dca73b12bbb0e1a847c6bbb736d8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogDense.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2223,
+      "sha256": "28319f2449682b68cecd3b6b0c4a3f27067ecb2f1a77ab804e962bd85d45fea7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 178,
+      "sha256": "375c4b6ef4562794ab4cfd6351eafd36c69924766bb30b67406168c855cf0746"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/TableBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1046,
+      "sha256": "8f3a9fcf3697eef8bd2b91060059765da17865767a64490fec3a7ad87cc194d7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ColumnFull.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 572,
+      "sha256": "18efc8b2f686179a85296a71f2b8c6a97e94b64d5202b8afc96185a711bf854a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StepModuleRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1132,
+      "sha256": "427892ebfc8d1c00762749b03ef577a5bc0bcaf4b3679aba339ec10c762ec0bb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StairsRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2225,
+      "sha256": "268936b51320ff27798e3a70ba53b7b94213af7f0bf80968910ee1bcf3ab362d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ColumnModule.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 353,
+      "sha256": "d19909909801b7f944eafdf80c48f18c60db611a58496a189e4ac2b7bbd68da6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bench.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1047,
+      "sha256": "5bfe2ff54802c2cc089ec99254a7dfee0e86e0e8ad540b08f45c773ef6196542"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/BeamHorizontal.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 250,
+      "sha256": "fa187fa469a0cd76c681e84ee48181889729311bfe96bdea523f540eb911f2ff"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestEmptySource.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1119,
+      "sha256": "c98edb039cdb8a502d75d462901de89aee4b683cea480ec645a298b4d715454a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "b9f5491a0e1caf7641521d44e39505bbeadc475536d06eca51436af9f36530ab"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetTorn.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 196,
+      "sha256": "b87e85f74dca2de18c27d789ab9dc45b09674cb1c8e775f7cb17f61ad9ab392e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ArmchairBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1997,
+      "sha256": "28a24e72e20121774a5aaccfd9d4c19cd9c4193ce7ffff537c956cc3054af285"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/WallTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 168,
+      "sha256": "97a80c78d3107cbf5217d75dfb8f4e7a1793502537563314e6aad66ab1511623"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestOpenSource.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1125,
+      "sha256": "20e5cb20580e8c0e6c37d94f2564af29d6106e635a2012be2b5be44b3ccf6eb3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Sideboard.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 811,
+      "sha256": "d24578b3f07d188aa3b4c7ad7e96906ddf4e240f29c98b0101473e9fad919e49"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/RailingRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1942,
+      "sha256": "14575ed36a38784402306c936352a7044655b35021661ca4031e3f112004adec"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bed.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1357,
+      "sha256": "4da626f820dc6cc802cde87da79aad8af72c256134b194ce7db4327d1e930de7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Bookcase.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 979,
+      "sha256": "8a6d078f5a1bbcaa3b9dd1c4ac60c0e4729c3a8b5158fabb2be5bd1cb6e75b38"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashGlow.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 874,
+      "sha256": "775f54e4bbd2fa4b5f384dfe278a8b236bce8d98cada5fce9574df36cf4b5d72"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestClosedSource.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1011,
+      "sha256": "60f9d74b6f432afaabbd32bbdaebd68bda7db75db5712d22a422ed54036fd1fa"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1093,
+      "sha256": "1364b7323444731744400d09fac7e0355d97d54bb02fe3921e22de2fbdd48a92"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CarpetMiddle.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 158,
+      "sha256": "3f07b1b57853b5d5bb5c37c30f5207105bc584d8a7df443d057d793376b110f2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogMedium.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2173,
+      "sha256": "2a0f73ccd0ffae380ebbc59fa56365992ab1c715d9696e33a2d0d3e4b5d115c1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChairBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1183,
+      "sha256": "73de8fc53b97d82cda0f6ac985e8091daddec78880fc1917519d691b67f8776d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Chair.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 664,
+      "sha256": "f36f3c861042ae8b88bf49df86607de496f65ec16a4778be6f8ad6afdcbbfb91"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FogThin.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1719,
+      "sha256": "4ffb760ec42d5d055c88eaf5c4ec4695e4b910fffed53e1f50d8ff6e15bc02e9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/TimberJoint.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 373,
+      "sha256": "675d120d3fedb9d274405049d51c0758ec517bab34cf710030571871915b0b7c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierLoose.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1252,
+      "sha256": "f5d0f110354e17698affb7160024ff436fc25537c55c778d3e31910968b165d3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestRevealPose.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1563,
+      "sha256": "01bf5007cda413a9c6f5cee92eff18092f8007be71181fad40e9a8a924886b6c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Armchair.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 955,
+      "sha256": "efa8dfc9efa4961538890c2dcbf785ebada8317399646458edd8b3bb07c2075c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Wardrobe.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 840,
+      "sha256": "581804b1f9f7b8d4f75a29d5df7c3c355d2a7bedd94aa6bc9ed6d4925dc0a7ea"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FloorWornTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 348,
+      "sha256": "0905564ab3690891601e2c40719d3a36aee84d4e5e49ac2aff2ac58ade0286dc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1229,
+      "sha256": "603767e7e9e9896ea1e2e9ac91d3478c38edceec7692aae95d28c15e8bbf34a7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChandelierHanging.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1457,
+      "sha256": "d88637200b49f3e83357d946b0cabf5b49116afff349b55e101b1307ab5bd7a2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StairsLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2385,
+      "sha256": "1850978f724a006c0413235dc0973c2f8ed9de3ba539f4c52d7ae7ad9c8bd093"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/Table.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 938,
+      "sha256": "8dcd8281fead7bec4f83a0cfa5804f15dc8c638c152b8e491d1bdafb6a762044"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1086,
+      "sha256": "ec3dd5a84d9ebf23c02a8a2feb888348a793494189935677130b797e14e49730"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/CeilingEnd.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 409,
+      "sha256": "a1aa6208128e5aebbfe8ba0d5ebbd76a268e6b4bfe62481c98164924d64e60db"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/RailingPost.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 811,
+      "sha256": "0d1b72edb6f1254d0c6bddb4ab50f23ee44f416fb2a1baae028d6a5a4bdb68cc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/ChestPose2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1112,
+      "sha256": "81c5ff8fe0a9aee279ee528f9da8952b55d28e4631104826ebe2174c05c15df0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FloorTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 317,
+      "sha256": "b4f18743ef300fe0c11f5d95f3bc03c20322b5243f33ccc9554dfe215873b2b3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/StepModuleLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1204,
+      "sha256": "c1984b2ee1999364b104a660897b30ccc2d46d8f1e6543f2b38366d82b8160c4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashSkillIcon.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 778,
+      "sha256": "29ce6634fdd9e1abf6b1463caae8eacc48f228048b9ec169bf4301e3c9728ded"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Sprites/FlashWorld.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 861,
+      "sha256": "8a20974dbbae894a802862a45d50f883e61610186fdfc6455185aa5cd60a0de4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Carpet.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 524717,
+      "sha256": "243b9065f6607af9cebcd2ef1d868ed3b83347610dc04a1c66a67b7450b91a3c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Fog.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 947024,
+      "sha256": "198795d557daf9d5d9e4570878dea461ec14f132f9b81ba63e1a02ee58c54fc2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Chest.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1319904,
+      "sha256": "a70c3162ad675ed3d9bb736414ddc3151f1ac4b3905c91e8d7bc2c9b1e1457f5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Damage.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1409312,
+      "sha256": "c0456e4162979df603710194fd9ad645dc29f6fdb07935d0205d1545c92a297f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Stairs.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1347165,
+      "sha256": "4ac58a2188e213e9d2bbe967204dbe64c7eaa53ed73d7195d8aaf1ea54aeacbf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Furniture.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1001331,
+      "sha256": "11d14f877320241c7318faba0893085ce96c12e3b3e109e55db40f68f3301423"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/SourcesStyleV2/Architecture.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 949837,
+      "sha256": "18ac3cb464139266c2aa16259e2e979891a353d1867d29e217855a071b7e2fa5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sources/StormOutside.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1191602,
+      "sha256": "3945958bfb03b6c2c7be6cd152cd81b0b22cced95b3f62763589fdd63896d3f7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sources/StormWindowFrame.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 618039,
+      "sha256": "e7d8b1dffc1320c45997b31acd6a0b6ec74939ed957e8cdff9446924627f5c08"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain08.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1429,
+      "sha256": "94f82f97e0c9528300e122b665ad66bf15e257873989f3f69a42671c3fb462c5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain09.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1445,
+      "sha256": "60853ff033b56ee026f6c8a11c6357ed3bc5584e504a0906c339625e915c0e01"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/WindowGlow.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 959,
+      "sha256": "237f9aeeb17cd11f0d9a1c87b7e063fbb776cdb189022537f4d7a6233e1c9185"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Outside.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6426,
+      "sha256": "5b6c93f340943c2d7c13cc9e11058432542563b4efb90f751a6318deca3131c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Lightning.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1051,
+      "sha256": "821afb8d12838b55ddbddc6ab1812b689f73de8cd1136b5bdc147df978cf0a8f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/RoomLight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 454,
+      "sha256": "b8c46f7c2ee3d6735680c7f8162b6c326d459218ece69ddfb0f59fc6b0e5af26"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Frame.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2560,
+      "sha256": "fa72a4f5bbb5dcdbcf307567d89d337208b0e0bc78d533ffc6939d3da9cd3824"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain15.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1401,
+      "sha256": "55113c7a9ab8f9ad3c960b493c21f16b9a285a3f9684c3cf796ca24e089592f6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain01.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1389,
+      "sha256": "4f244bc853603331b0f55789a63ea097edd3ef4be44ffb1359dec5a9a3b81899"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain00.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1409,
+      "sha256": "311a9d4f5e76d89672442d6514c446c5017ce33f5d9fbddb8ec312361c7dd03b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain14.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1383,
+      "sha256": "f2b4e63d6bbf0b50d14a28202c623127fcfee1f470e5b936ffafd63354959de5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain02.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1411,
+      "sha256": "8a8134bb2024fad97db860657b5fd30f12afa6f47f3f2308ed11b2b9968b07c0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain03.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1418,
+      "sha256": "c035fa5877980b4e6805b0a0ad7948c07755a0f21c6b8429aab901dbb4a0ac73"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain07.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1444,
+      "sha256": "377775932a34f741741086ba10b0206b078949cc17ad17179ae04b28225f61c6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain13.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1416,
+      "sha256": "a8f69400246e2c29d30801aac021f525ac7d151e70b4ea0ca490b80d256ecbeb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain12.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1442,
+      "sha256": "bf5af4e944a315987e8d45f9ecb0dad4af44aaf3129cae4fbcae5df201e8b921"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain06.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1383,
+      "sha256": "1da07a94aa672aa678f6d737755eb8f71c3f0d2e26a3a963adacbec0ef2e1ae0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain10.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1458,
+      "sha256": "9821502bb357847b2f58fefc97a1def4634fb9b9780952149c78987bf30fc2ae"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain04.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1400,
+      "sha256": "e6e198ffd3c222c042b68dc91b3bf4f39e0411af4e9d20c9e66f493ee9421be0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain05.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1431,
+      "sha256": "b5dba03dc661bcc2bd67f4a2b7691e37e8db82dae23cfa00f733dd6e048ca1bf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/StormWindow/Sprites/Rain11.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1417,
+      "sha256": "630665695f3e8a6492e81e2044aa0eb9cbf16b44a45e2dc43f09e251e4e489d3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/FireCandlesInitial.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 654719,
+      "sha256": "e3a8c622a26995e05afb2c779b400daa36e8dcf969c787dad1b288456632dd32"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/Moonlight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 512395,
+      "sha256": "3ff75066da0f334ea07dd12e9c2fd5d787ea05f9bf7ea97249364796e29b97eb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/WallpaperPlain.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1213812,
+      "sha256": "d9bc30e1479183e7142c0aecfdb076290b9ee5172ae12bd3c858840c39f108ff"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/Tapestries.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 963909,
+      "sha256": "50d06872a54b207820e1bb25b2bb7c6a276fa8104855d225285fbf7fe60bf9fe"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/Webs.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1116121,
+      "sha256": "56a91e9300c970fe2c45037e1259fa996c67e7d7c6e955c1c48eca2cf21a36b2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/FireCandles.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 607387,
+      "sha256": "8ad01fe9a3cd76388ea442d3b3c7958374fda93a5bbb132eac5d78340e7077e1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/Portraits.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 955768,
+      "sha256": "0a6927eaf83ad8d9a9958beae948b899c6c1b4a82546c8348a7d3cb429f50925"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/WallsDoors.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1019706,
+      "sha256": "318519e2897d11b214c1084f597ca05f8f7c8c97a0b3306b95cb2b1c60003c88"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/Windows.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1247667,
+      "sha256": "88910ab605c6f3d70b1acbeb212083ac482fed83db0bff37f1b88925042802ea"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sources/BrokenFloor.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1085850,
+      "sha256": "3ce8bdd3850ef8f23150adf221f304ed84f85235525199457d080c7763859fcb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebLargeRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 540,
+      "sha256": "999de7a5ef968ddd8c2cba406dad63fcf2e8d220e98104c0a6eacf5c31b50ea5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WallpaperPeelingTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 174,
+      "sha256": "208a2c53222bf27f993f6e7798b8e3f1eb77c4e3d280a4d8a41fbab90fdc524d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebSmallLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 253,
+      "sha256": "96ec54f7a197322d59241df98784cf395687baf9cf735f065555d18d67a2029a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorBreakRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 810,
+      "sha256": "5c5cdb4e2e637378f6487bf377b690cd78fc1d7210ed1134d21a345f80320b5e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryCrest.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1519,
+      "sha256": "ad3f3bf650e4aed7ba421ef899608dd5c463df5cea42add60eff403fe3b814eb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorBoardDebris.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 438,
+      "sha256": "986be75eb262b0ab70b9cf547a51c0b07794a3582fe6814d8c2558fb2d1025be"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WainscotDamagedTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 446,
+      "sha256": "beae7bf3d5c2c5a74cfa39fbe5d056d604140ba5c2a8a06a25b3d5f566801db4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/GoatPortraitSmall.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 838,
+      "sha256": "efec3fc55aae0bd966c8da3795655d019fb93f03653fd22605d3b3a78d4e5f91"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleTableBare.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 842,
+      "sha256": "010a173494be6b3c159fb47ec1d32f156d1ad8442f2d58f6d8f42d068e2a2a4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorLeafBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1024,
+      "sha256": "3b797509693db394e6ad10e0b0f17911ad50187cb6643f43da8716e12eefc4bd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FireplaceCold.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2842,
+      "sha256": "4a4e2b83501a15fe2c093da274df730bcefbe0d60d06275b758880f0323bf0ea"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFloorBare.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1036,
+      "sha256": "26eb6f9369cb60895b0eba438f8be6c166efbc4c75aba9c8fd7ba385e3bd1742"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryNarrow.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 795,
+      "sha256": "bcf487c7554423059aa8cf81c895b7e948c415652e823a86ba38d33f9d879fb4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/TapestryGoat.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1791,
+      "sha256": "488ee759d713aa6bf15259b1213cf6c759b7d76cc8262e2ca306964a70d944a0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthFlame1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 457,
+      "sha256": "2b6da6190d602cf47faaec55243328a4166082e4d1408cb9da28fa8a13e36049"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFlame0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 178,
+      "sha256": "3a6cc3c66ed7dc04b644960f1066294e1a01a3107cab3e7b449a174e5f925017"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonWindowProjection.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 710,
+      "sha256": "0f3516a2784a52b4ebfcdda331b37d274da933380ce8e776ca0636453134be40"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/CandleFlame1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 159,
+      "sha256": "128c048baec7acf736ea27b20914c44886fffe68e50f8c56c6061f485bf35ae4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebHanging.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 452,
+      "sha256": "b68c2d85db526c792cdad0887b0dab094fe394bed38a7975ce31285801fc6f4b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthFlame0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 510,
+      "sha256": "f88a049fdc1eaa0d19e083bd8c3b5aa137c671919b961dd4fc96d440e643888d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamNarrow.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1472,
+      "sha256": "12fc415f8325f5d6d8d50991d4cdad7a7b0ba1f93a27741620cbfa94afea7243"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorLoosePlank.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 299,
+      "sha256": "431c31ccc3420ebd6c794010a78e7d83fb39b86acecc5f1b8f873cdfac4dfbd5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorGapShadow.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 133,
+      "sha256": "4a2171e9ddc065b0cc2936b1c586d724d340711aeb694ae0f2faaeb57dc5d2a9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowBrokenTall.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1662,
+      "sha256": "a78e6b22e21663ef19d2b4dbb15756fba191bf60381947c0e0147f3e4faa7d82"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowSillBroken.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 521,
+      "sha256": "b7b87a0758a3086491e5e56547ad1eaedfae8de0f853778ea38769e089df12d1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebLargeLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 520,
+      "sha256": "5816c4da723af7089ebb546b5679e90c9c946f1b02380c2969b5089a1f5869c5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1543,
+      "sha256": "86de3004958b2e9e978b957ca52aa50242651b2cb65d75e9283f62cebd415408"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowBrokenSquare.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1448,
+      "sha256": "f19446e326aa6af16c3543afb2947ca3e565f4fddbd62c8d2749bd168058ef7a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/MoonBeamRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1776,
+      "sha256": "fffcdef8aed981c9058ca24c3b6ae5beebc73d6be3e4ba1a426ea0879b8a92bd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebSmallRight.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 230,
+      "sha256": "d4041c959c32b5428a3bf07d8a17ffc13c4648b596ac3b459e9193893af89b1b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/GoatPortraitNoble.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "原閉眼肖像；最新版睜眼三姿態另列",
+      "bytes": 1737,
+      "sha256": "1fe77ff1ae9560e952e4b0759bc45ea5c783233a2708b467ab2c9778e1e07e09"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/HearthEmbers.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 698,
+      "sha256": "d144cc88f42a1fa491d04cc3e6608dd043eacfec0fe29c5ee07ea1ef3de13225"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorSnappedPair.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 576,
+      "sha256": "03eafe7667406be6154028cf22b9a27d3b8f4e4dadd3006f114fdc7366bc02d6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorFrame.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1514,
+      "sha256": "1a56ff2c46f7edd673a8fb0968fde53a1787f998aca80c7b17875a52579e98d8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorSplitBoards.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 587,
+      "sha256": "68b6725afa96df715980e545aea3d4572a3f8f2f09ccdb54b6b67d81fd9d88c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/FloorBreakLeft.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 829,
+      "sha256": "67836e49e16a1314b1ffd90aa0ee3d08dde783366b816c7a7a79291c9446dcb2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/DoorLeafLoose.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1097,
+      "sha256": "2699fb387afd07a605847253b2054a493b41d9d63880327d590be96dca5e1edf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowMuntin.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 547,
+      "sha256": "9d96a52359cacaee591ec41b7e67f397f9a0a0de1150b52a94dff6546cd7faac"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowGlassShards.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 613,
+      "sha256": "7f163a0731b4b11d576ab49f4de57caa034b74d9b5419c0e22fec0a2b672423e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WainscotTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 317,
+      "sha256": "b5a7c917e66f1442ba365d3a6eadb8d8e098bd12e130f7900f00f326029bdfb9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WindowOuterFrame.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1286,
+      "sha256": "394bfcbec93e8871f3dfe2648b9325f2892743631f3e08922ff2c500b2d98899"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WebWide.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 315,
+      "sha256": "0c6c0eef68a64e680e7fa9bd13cdcbcda6ef468a88697e3f08f6d773005cf6c1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/WallpaperTile.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 113,
+      "sha256": "be56697aa1ddd8704cc5df4b7ba780f75558ec4a0f5eca042d5fda3cb2404778"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Expansion/Sprites/GoatPortraitWorn.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1483,
+      "sha256": "bf05e9a5f8d616446de8a0af1ba9a68bd4987cffe291f1b10aa8ff24462a9010"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sources/LivingQuadruped.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 605327,
+      "sha256": "aae967535cd7a2c59afee9da566be465a7ef0dcea2cc22e1b0cdea92f611b44f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sources/GhostUpright.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1129008,
+      "sha256": "56604f93997770ab77b857e6789f358e7eac7542ba1c1bc83a9ca55ffc3bf692"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sources/GhostHorizontal.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 717964,
+      "sha256": "ac1e494b2dc6f7b99b56010f35b669a90ffaf5a3a8d1eb224a94865b4b2d962c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sources/LivingUpright.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1057267,
+      "sha256": "82946db712083f55590bf89457feb7ff957a56b3aa1412c3b354d0fd8386b5a7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生成處理中間圖",
+      "bytes": 1528,
+      "sha256": "1db850d3b322e062f1d175924d739b12f6784de6138feca1629d19957c007c4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1441,
+      "sha256": "1d27207b077b144b9f4705216f95cccfcbd1940265031ab9f38acd8c86c4a54f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1528,
+      "sha256": "1db850d3b322e062f1d175924d739b12f6784de6138feca1629d19957c007c4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生成處理中間圖",
+      "bytes": 1672,
+      "sha256": "76d2b9b102dcec8853136528be76ec0d85b4a7572f128f15db9d3c6e77032686"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1528,
+      "sha256": "1db850d3b322e062f1d175924d739b12f6784de6138feca1629d19957c007c4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1441,
+      "sha256": "1d27207b077b144b9f4705216f95cccfcbd1940265031ab9f38acd8c86c4a54f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1448,
+      "sha256": "c079c22f66b69742307b3ebdf0e6f9b4fb4d6af72210fd18a621bf888c264490"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1528,
+      "sha256": "1db850d3b322e062f1d175924d739b12f6784de6138feca1629d19957c007c4e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1543,
+      "sha256": "00c7b817586995c73b16be936aded1a1872d3e2c4a5088432d609a8d4dde63a2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1441,
+      "sha256": "1d27207b077b144b9f4705216f95cccfcbd1940265031ab9f38acd8c86c4a54f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove7.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1541,
+      "sha256": "254a342772a84c6230fedaf02f621985f9b3424be00c73aed13cc7f5ff0e02b4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove6.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1442,
+      "sha256": "bdfcd255180da27070cd5bb302386e3425f16a90cce1757f187c0241356283df"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove7.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1456,
+      "sha256": "58bd27654fe94e34caa63fa84c4fdd1805ace5f7040befa83248063c775a121b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove6.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1545,
+      "sha256": "8663a9c7721e735be149a28a1a3c45bbafd64071a768a1944cfe6dc09f599cf4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1540,
+      "sha256": "a911b84ad27062fd9925bec3982fb7b564ac785f2b651f624cb85bfda9267ac3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1475,
+      "sha256": "5f7d9642f1afabafd7eb3971b8458f662fd6562b5bed7874539738c8686db392"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1441,
+      "sha256": "1d27207b077b144b9f4705216f95cccfcbd1940265031ab9f38acd8c86c4a54f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1464,
+      "sha256": "b16cb38a7cf2fff4743cc880b73bb3dcf252115932eec038f880785407962a5c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1557,
+      "sha256": "57d5b374881459d9b6157e92d1b54b8719bcb2a3bf5ada0a7dd61aac0d32e025"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1554,
+      "sha256": "1859a6b53bc4756e6acfd11aabe9631e467eb319247e569fe7dfa889fa8438ff"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1444,
+      "sha256": "e8cc5c8ecf5bb4b11737ea0b83695f5386088116733789299e4b0c91e73b272e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1466,
+      "sha256": "4abcbad7676df2a00d990f2f9f592d975054b21196a5db75f1eabf4bb1d19a8d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1513,
+      "sha256": "ff8b5512078a15a0f92a2c11beabc106c7d98896d4b81c03515d15312d8812ca"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1536,
+      "sha256": "299f30ed36d6e329626f5cf9a8f77871d6fd82b22d09b61758ba949999fc2ff4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1467,
+      "sha256": "c356e39550b176b4802f78445f0c988c7aa96c67ad0b9dd2b40d1e6f552d3ecd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingQuadrupedMove2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生前四足V2已由玩家步態V3取代",
+      "bytes": 1442,
+      "sha256": "b3905fba8b7419b0d7786f3cebb4949749ae84f3f9f65f51f308e8c63d16aa1f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/LivingUprightMove3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1547,
+      "sha256": "cd109f3fc8f00e3fcc4cee52a9c8156431235d9fecc8a46dc99b5c3c24352894"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1463,
+      "sha256": "fa018383d947a115c90edcaccc1cde7174412d766b814c2fc8f232333ef282c6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1709,
+      "sha256": "ab6b481c553bf83ca61e2556f267124b328eed4b2a444696622d0f06dc3945a9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1727,
+      "sha256": "45ae99dde6161aab7e837295c47e5703999947e15caf904ecbe70679cc827c2c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1440,
+      "sha256": "561f35c90007fc459f7922d031e334143aba8e8d11f4ee2f9560de516b950419"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1440,
+      "sha256": "754f8eed0efaa9f5ecae651533180760ea6900a41030dbfefb3441544152c131"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1738,
+      "sha256": "4d1d121dca9d95f9a3f350b884736ef2170fd1627153b4a9b8a5256fe12d96c8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1677,
+      "sha256": "705692a5b6f23442107bf89b5ea5b526de535d09aeda106fb7f5621d8acedb35"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1460,
+      "sha256": "653d68035790ae6da0632d590ec755f604f4af323ef69d3a29790f0290acb210"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove6.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1456,
+      "sha256": "d9757a3ce22987b5f654a820eb9d725fa32ccb086499f478437902a24dba1bb6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove7.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1449,
+      "sha256": "a9342ca78fecca8f1d364118dd70c4924b58d64194ecda7fbf12eaf0aa5d6554"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1455,
+      "sha256": "dc4aad2148033d5f216e5a9620c7ac83c4cfa36178eb7229bbd38c22e5aed554"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMove4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1463,
+      "sha256": "d83c21ba66b0f507ac37c319e96b971a57b3ecccd8524b612880e9f4fd8870db"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1727,
+      "sha256": "45ae99dde6161aab7e837295c47e5703999947e15caf904ecbe70679cc827c2c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1463,
+      "sha256": "d83c21ba66b0f507ac37c319e96b971a57b3ecccd8524b612880e9f4fd8870db"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1456,
+      "sha256": "d9757a3ce22987b5f654a820eb9d725fa32ccb086499f478437902a24dba1bb6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1692,
+      "sha256": "51f9072038024b540a3c3f2c57f91a5de7ed0ab22699efee9d9b0216abceb591"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "生成處理中間圖",
+      "bytes": 1460,
+      "sha256": "6050c543e924da6f33730f02c46db46465e7b90632226ed3f9f13b6b0adf3b32"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1687,
+      "sha256": "1dabf191f7ca6121ded595416270ff006dc248bb93b2a0cd043cf89e30b45848"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1460,
+      "sha256": "653d68035790ae6da0632d590ec755f604f4af323ef69d3a29790f0290acb210"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostUprightIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1463,
+      "sha256": "fa018383d947a115c90edcaccc1cde7174412d766b814c2fc8f232333ef282c6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1709,
+      "sha256": "ab6b481c553bf83ca61e2556f267124b328eed4b2a444696622d0f06dc3945a9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1677,
+      "sha256": "705692a5b6f23442107bf89b5ea5b526de535d09aeda106fb7f5621d8acedb35"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1691,
+      "sha256": "81d054a6cb7d7f030fdf0c337ec3f2fb9340fe6544d62ff9008afd934ce2288a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove7.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1726,
+      "sha256": "af92f0dbfcff08fe341a54bccf0100f5bf3748a19ff99fb0586e52d861a81209"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordV2/Sprites/GhostHorizontalMove6.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1738,
+      "sha256": "4d1d121dca9d95f9a3f350b884736ef2170fd1627153b4a9b8a5256fe12d96c8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sources/DressedPlayerMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 615068,
+      "sha256": "868b28d8e1e6f4064b8806bc419f58b9f7c8304e9b0e5e216866f18d71b76b55"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 81492,
+      "sha256": "eec24ce6ee955da665c9e285821f8a5675be412207d669c035781eab499c83c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 82984,
+      "sha256": "6e6a9d8c882704fcc71173bf221aeb1ddfafd84c76003a71f1a2b735ef7e5b88"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 82052,
+      "sha256": "7822e34d39f3515bc879ac1916b2a9d3bf1bd828faaa8f51eee3ea222b3323b4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 83388,
+      "sha256": "bc798871ae56df5addee25e59aadbb91f533f1d9d4129c6f404878dc7246789c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 82812,
+      "sha256": "3f901e7999437fce42d24adc877eb7095985adb53c6a482a891609d3e03fc9c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 82343,
+      "sha256": "0223f9b8c84e3247a1986003298567a9c8ea72515595006bee9314465e4c3d2d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 83161,
+      "sha256": "55062d2ed3ef40dd68ca724df2f0bb9bba9c06638182a37ad23de3c943bbe604"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 79653,
+      "sha256": "9297de8eeb7af997eff21027efcf7697deb34e14087fa3da88e7889a7fccc351"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 83659,
+      "sha256": "9b4653cbd0d8375a5d2c7c33580f63b81f2d92dc168fb73b91834f9c06da5313"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 83251,
+      "sha256": "345db81f4edec069aef3ab3dcbdb66d31a8198cba7d6f863a8c8763e65812082"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 82271,
+      "sha256": "8e9e25d4c77faf2c5d0d5c0bd8c7e39c33db3e743be173eeec13f840f60cf41e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Comparison/PlayerRun1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源圖或步態對照",
+      "bytes": 78971,
+      "sha256": "9fb6eb038729c470ee9a2da71b72ec205b1cd5106542660dbc7e794867381277"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 69974,
+      "sha256": "a0610673e6645f84286c06f311d01c583585df37d29713630bca68fc4600e7c7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 71400,
+      "sha256": "e4e5624a82151e2a69d53eaebd7da2b11e1a7366b4f243bede9a269e0e4a7e40"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 70941,
+      "sha256": "0b90e352b1e712a5ec2fa1c2c05d6766be9258d5d3dd0329654ab42aff4eceb2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 70143,
+      "sha256": "f3a055ef974e60af675a0e5ffbbfb3eb209ffbd093bbc97ebb0f98f7e541e15f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 70557,
+      "sha256": "e9cb74428d06532525b603ef2cff086bde06863e526c0a30420ae33339640b18"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Idle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 71128,
+      "sha256": "ec40a2bd202927132ca1bc4615cbbb97ed9284cbb3bf39e0638910dc08d452f0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 70262,
+      "sha256": "b76835213beada793d509000a36005fd04623b178ec535e0540fc405cbbaf22e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 68798,
+      "sha256": "3a4f04bd43be378b35185a238682b480008c9178958804da8aebdd7ecc777ec3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 67884,
+      "sha256": "a24ed4ccf35b68354fc9fc1c333f2073f0166a965b2dae5190ba5448ef76d35e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 71095,
+      "sha256": "e3e6ef972e45d0251b7241a1a5f481971c43beed01324f3824023f1ac8cfcf13"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 66406,
+      "sha256": "9e4e5ffbf440d0e898eee356763fb239c04460fe06231f1f30b06c05272d55b0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/LordQuadrupedV3/Sprites/Run3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 70011,
+      "sha256": "e95b3b7601f3d21333c4eceb2f0ba29951ee20caa1aa49b498bf5819f82c3e52"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sources/LordMaster.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 700435,
+      "sha256": "8fe84f03b70c6b05fd95f2ac1fd0266edf1a5a73857bf2d0200cbe4bd03e363b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordIdle2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1273,
+      "sha256": "686c4239982727f7c31297c1df2877fa96b7fcac0ac912668d8b00a6a938d376"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordIdle3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1260,
+      "sha256": "57b6fb9a9d02c535fff7962ceb1726f0865f4f5c36bc04b2b764c9959f71da19"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordIdle1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1273,
+      "sha256": "686c4239982727f7c31297c1df2877fa96b7fcac0ac912668d8b00a6a938d376"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordIdle0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1260,
+      "sha256": "57b6fb9a9d02c535fff7962ceb1726f0865f4f5c36bc04b2b764c9959f71da19"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk6.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1276,
+      "sha256": "4a1c4ed46518c6856c547a2467836126e8cca020ae5aff3611ed307d8d1060be"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordMasterCoarse.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1538,
+      "sha256": "ccdf2da97e33560bc7aab7f36607d7b90074bddeee3c4d17c7c6b508518df6bc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk7.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1297,
+      "sha256": "1c4544ce67a7255a8256df35e08b63766eba1826d5c54b0f75a409cb6871bf42"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk5.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1295,
+      "sha256": "99394bd88d28c8bcf891a9f5939e26ee9afa3fa6c587b26e06c9184dd1df2505"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk4.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1237,
+      "sha256": "ba4f1ca3bf04af356b4c150a843f48a44f3b39240bb41b1cd4b2a07019bc6335"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk0.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1260,
+      "sha256": "591e0c81f4fd8c426173435d212fd6adbfd702df81aba08a77cc28107f59085c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk1.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1296,
+      "sha256": "b18136bfa9346d04ac303e15a2c4a382ace910e3be32be87517bf6621f429cd5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk3.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1240,
+      "sha256": "d4d53ce7599c61bf3ecca492f1b0aae7e913cfabff39f78d6b82986f187e69b5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Manor/Lord/Sprites/LordWalk2.png",
+      "packs": [
+        "04_Manor"
+      ],
+      "status": "舊領主V1，已由四形態V2/V3取代",
+      "bytes": 1245,
+      "sha256": "400b143a95737f832dba52e25910613cb31cc69580836a33eac18dbed082efa5"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+PASS actual Unity Play7s: 8948 advanced frames; 141 module animations synchronized; Tilemap phases=4; 2/4 seen=4;8/8 seen=8;8/4 seen=4;3/4 seen=4;6/4 seen=4;1/3 seen=3; standard1u/thin padding/corners/floor3states and original-size arcs captured. Pure art, no gameplay.

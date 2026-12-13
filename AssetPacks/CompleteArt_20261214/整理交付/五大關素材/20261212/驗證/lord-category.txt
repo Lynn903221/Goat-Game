@@ -1,0 +1,1 @@
+PASS all four lord forms in interactive visual category; same GUIDs and animation frame references preserved

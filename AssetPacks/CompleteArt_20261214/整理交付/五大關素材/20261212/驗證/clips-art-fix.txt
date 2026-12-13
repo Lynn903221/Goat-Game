@@ -1,0 +1,1 @@
+PASS every exported animation has nonempty Sprite curves, saved immediately; source-frame ordering retained; tree and tiny snow source clipping cleaned

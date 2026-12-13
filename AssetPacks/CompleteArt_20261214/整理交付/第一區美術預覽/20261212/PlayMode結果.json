@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "duration": 4.59,
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.AllThreeRoomsToggleWithoutChangingCollisionTuningOrMechanisms",
+      "Status": "Passed",
+      "Duration": 0.9622262,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.LegacyRoomTwoFixtureHasSameOutcomeInOriginalAndPreview",
+      "Status": "Passed",
+      "Duration": 0.1258782,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.PreviewBootLoadsOfficialForestAndWaterActuallyAnimates",
+      "Status": "Passed",
+      "Duration": 3.1109959,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomOneOriginalTraversalFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0970702,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomThreeOriginalShuttleFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.1407938,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomThreeOriginalTimerFixtureWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0719439,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "Area01ArtPreview.Tests.PreviewIntegrationTests.RoomTwoCurrentClearanceReachesCheckpointWithNewArt",
+      "Status": "Passed",
+      "Duration": 0.0646027,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}
