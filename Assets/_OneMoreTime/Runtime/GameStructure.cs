@@ -29,7 +29,7 @@ public static class GameStructure {
   PrepareArea((slot+1)/3+1);Time.timeScale=1;SceneManager.LoadScene(RoomScenes[slot+1]);return true;
  }
  public static void OpenRoom(int slot){if(slot<0||slot>=RoomScenes.Length)return;CaveChapter.Leave();MainGameProgress.BeginDebug();PrepareArea(slot/3+1);Time.timeScale=1;SceneManager.LoadScene(RoomScenes[slot]);}
- public static void OpenAbility(int tier){if(tier<1||tier>5)return;if(tier==4){OpenRoom(9);return;}CaveChapter.Leave();MainGameProgress.BeginDebug();PrepareArea(tier);if(tier==3)MainGameProgress.GrantReplayUpgrade();Time.timeScale=1;SceneManager.LoadScene("Debug_Ability"+tier);}
+ public static void OpenAbility(int tier){if(tier<1||tier>5)return;CaveChapter.Leave();MainGameProgress.BeginDebug();PrepareArea(tier);Time.timeScale=1;SceneManager.LoadScene("Debug_Ability"+tier);}
  public static void OpenAssets(){CaveChapter.Leave();MainGameProgress.BeginDebug();Time.timeScale=1;SceneManager.LoadScene("Debug_AssetSpace");}
 }
 }

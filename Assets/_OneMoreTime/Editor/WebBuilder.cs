@@ -1,7 +1,7 @@
 using System;using System.IO;using System.Linq;using UnityEditor;using UnityEditor.Build.Reporting;using UnityEngine;
 namespace OneMoreTime.EditorTools {
 public static class WebBuilder {
- public static string[] ScenePaths()=>SceneFlow.CampaignScenePaths.Concat(new[]{"Debug_Ability1","Debug_Ability2","Debug_Ability3","Debug_Ability5","Debug_AssetSpace"}.Select(GameStructure.ScenePath)).Distinct().ToArray();
+ public static string[] ScenePaths()=>SceneFlow.CampaignScenePaths.Concat(new[]{"Debug_Ability1","Debug_Ability2","Debug_Ability3","Debug_Ability4","Debug_Ability5","Debug_AssetSpace"}.Select(GameStructure.ScenePath)).Distinct().ToArray();
  [MenuItem("Tools/One More Time/Build Web Demo")]
  public static void Build(){
   if(EditorApplication.isPlaying)throw new Exception("Stop Play before building");

@@ -1,3 +1,15 @@
+# 2026-12-11 — Updated upstream content in Debug
+
+- Integrated upstream/main `67d5b3a` into local main; pre-integration backup: `codex/backup-before-dec11-debug-update` (`234a8a1`). Resolved divergent imported-history conflicts using the newer integrated upstream versions.
+- Debug main-room list now exposes 12 rooms: three Forest, three Waterfall, three Cavern (`Campaign/Area03_Room01–03`) and three Mansion (`Campaign/Area04_Room01–03`). Area 5 remains unavailable.
+- Dedicated `Debug_Ability4.unity` uses the established CaveExploration Photoflash and CaveFog implementation (6-second fog reveal, 1.2-second cooldown). Ability 5 includes Photoflash as well as all earlier abilities. Default flash binding: I / V depending on control preset.
+- Rebuilt the five cumulative ability scenes and refreshed `Debug_AssetSpace.unity`: 572 visual exhibits, 1,450 asset inventory entries. New cavern/mansion artwork is included. Gallery walking/flying control remains Tab.
+- WebBuilder now includes Debug_Ability4 in future builds; no Web build or remote push performed in this task.
+- PASS: Unity 6000.6.0f1 batch compilation and DebugStructureBuilder.Build completed with exit 0. Evidence: `/tmp/goat-debug-refresh.log` (Structured debug created; visual exhibits: 572; asset inventory: 1450).
+- Initial scene generation failed because batch Unity started with an untitled scene; builder now opens MainMenu in batch mode before additive generation, then rerun succeeded.
+- NOT RUN: interactive gameplay, full automated suites, Web build. Existing PDF manuals were not regenerated and still describe the older availability state.
+
+---
 ## 2026-12-13 暫停選單與技能教學
 
 Unity Pipeline EditMode 38/38 PASS，PlayMode 選測 93/93 PASS。Chrome 960×540 實測森林、瀑布、洞窟、宅邸的暫停畫面。洞窟 3-3 點選五個教學頁，調整音量，將倒放從 Right Shift 改成 B，Esc 返回後教學與遊戲 HUD 均同步更新。可繼續遊戲並再次暫停。未逐房測試。證據見 Artifacts/QA/Pause 的 edit.xml、final.xml、check.log、areas.log 和截圖。
