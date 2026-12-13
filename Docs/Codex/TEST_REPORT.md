@@ -1,3 +1,11 @@
+## 2026-12-13 第四區宅邸
+
+- PASS — Unity Pipeline 執行 `bash Artifacts/QA/Manor/regression final`，PlayMode 選測 96/96，無跳過。ManorStudy、ManorTheatre、ManorGallery 以固定步長跑完三場景，涵蓋滑輪、錄影分身觸發、附身門、綠階與交付。另測暫停、閃光與畫廊踏板順序。結果見 Artifacts/QA/Manor/final.xml。
+- PASS — ManorGreenStairsRequirePlate 在未踩板前等待 10.8 秒，確認綠階保持隱藏，再確認踩板後階梯分段出現並消失。
+- 初版 Chrome 測試發現 12.1 的 TextMesh 數字不可見。改用 GameUI 將畫框世界座標投影至畫面，讓文字與 HUD 共用字型。
+- PASS — Chrome 960×540 以選關分別進入 4-1、4-2、4-3，測試閃光與暫停。12.1 輸入 I 後看到 3、1、2，等候 6.6 秒數字隱藏，再按 I 重新顯示。見 Artifacts/QA/Manor/check.log、light2.png、expired.png、again.png。瀏覽器未逐跳通關。
+- NOT RUN — 新手實際通關時間與難度評估。
+
 ## 2026-12-13 暫停選單與技能教學
 
 Unity Pipeline EditMode 38/38 PASS，PlayMode 選測 93/93 PASS。Chrome 960×540 實測森林、瀑布、洞窟、宅邸的暫停畫面。洞窟 3-3 點選五個教學頁，調整音量，將倒放從 Right Shift 改成 B，Esc 返回後教學與遊戲 HUD 均同步更新。可繼續遊戲並再次暫停。未逐房測試。證據見 Artifacts/QA/Pause 的 edit.xml、final.xml、check.log、areas.log 和截圖。

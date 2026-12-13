@@ -1,3 +1,7 @@
+## 2026-12-13 第四區宅邸
+
+Unity 6000.6.0f1 透過 Unity Pipeline 執行 OneMoreTime.EditorTools.CaveRoomBuilder.RebuildManor，再執行 OneMoreTime.EditorTools.WebBuilder.Build（WebGL）。版本 33D363AE3A976AF1，0 errors、5 warnings。Artifacts/Web 可用本機 HTTP 伺服器試玩。Artifacts/itch-release/Goat-Tower-Again-Manor-20261213.zip 通過 CRC 與逐檔 SHA-256 比對，詳見 Artifacts/QA/Manor/package.json。未發布。
+
 ## 2026-12-13 暫停選單與技能教學
 
 Unity Pipeline WebGL 0B2D88449D2B6DEE 建置成功，0 errors、5 warnings。Artifacts/itch-release/Goat-Tower-Again-Pause-20261213.zip 通過 CRC 與逐檔 SHA-256 比對。未發布。

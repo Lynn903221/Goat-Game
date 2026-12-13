@@ -137,7 +137,10 @@ public class FiveAreaCampaignTests {
    if(room.timedGate!=null)Assert.Fail("Old single-memory gate unexpectedly retained");
    if(slot>=6&&slot<=8){Assert.IsFalse(room.journey.CanExit);GameStructure.Advance(SceneManager.GetActiveScene().name);yield return null;continue;}
 
-   room.player.ResetAt(room.goal.center);room.Step(default,.02f);Assert.IsTrue(room.Complete);Tick(45);yield return null;
+   room.player.ResetAt(room.goal.center);room.Step(default,.02f);
+   if(slot==9){Assert.IsTrue(room.Complete);Tick(45);}
+   else {Assert.IsFalse(room.Complete,"Cannot skip ghost door or delivery");if(slot==10)GameStructure.Advance(SceneManager.GetActiveScene().name);}
+   yield return null;
   }
   Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);GameStructure.StartArea(5);Assert.AreEqual("Area04_Room03",SceneManager.GetActiveScene().name);
  }
@@ -147,20 +150,31 @@ public class FiveAreaCampaignTests {
  [UnityTest]public IEnumerator FlashSurvivesRetryAndDoesNotEraseEitherMemory(){
   yield return Load(3,3);var e=room.exploration;Assert.IsFalse(e.Flash());room.player.ResetAt(e.pickup);Assert.IsTrue(e.Interact());room.Step(new InputFrame{freeze=true},.02f);Tick(20);RecordAt(new Vector2(88,31));var memory=room.replay.Memory;Assert.IsTrue(e.Flash());Assert.AreSame(memory,room.replay.Memory);Assert.IsTrue(room.shutter.HasSnapshot);room.Respawn();Assert.IsTrue(e.Unlocked);Assert.IsTrue(CaveChapter.FlashUnlocked);Assert.IsTrue(room.shutter.HasSnapshot);Assert.AreSame(memory,room.replay.Memory);
  }
- [UnityTest]public IEnumerator FirstManorRouteFromSpawnReachesFlashAndExit(){
-  yield return Load(4,1);
-  foreach(var p in new[]{new Vector2(14,51),new Vector2(20,53),new Vector2(23,55.5f),new Vector2(26.5f,58),new Vector2(30,60)})Hop(p);Assert.IsTrue(room.exploration.Unlocked);
-  foreach(var p in new[]{new Vector2(34,59),new Vector2(38,60),new Vector2(42,60),new Vector2(46,60),new Vector2(50,59),new Vector2(54,57),new Vector2(58,54),new Vector2(64,51),new Vector2(70,53),new Vector2(74,55),new Vector2(78,57),new Vector2(82,59),new Vector2(86,60),new Vector2(90,58),new Vector2(94,56),new Vector2(98,54),new Vector2(106,51)}){room.exploration.Flash();Hop(p);}for(int i=0;i<120&&!room.Complete;i++)room.Step(new InputFrame{move=1},.02f);Assert.IsTrue(room.Complete);Assert.AreEqual(0,room.Deaths);
+ [UnityTest]public IEnumerator ManorHauntingAndFlashRespectPause(){
+  yield return Load(4,2);var m=room.manor;
+  Assert.IsFalse(m.haunted[0].deck.GetComponent<Collider2D>().enabled);
+  Assert.IsTrue(room.exploration.Flash());var t=m.Current.repel;
+  Assert.IsTrue(m.haunted[0].deck.GetComponent<Collider2D>().enabled);
+  room.SetPaused(true);Tick(50);Assert.AreEqual(t,m.Current.repel);
+  room.SetPaused(false);Tick(250);Assert.IsFalse(m.haunted[0].deck.GetComponent<Collider2D>().enabled);
  }
- [UnityTest]public IEnumerator SecondManorRouteFromSpawnCrossesChandeliers(){
-  yield return Load(4,2);var route=new[]{new Vector2(9,2),new Vector2(13,4),new Vector2(17,6),new Vector2(21,8),new Vector2(25,10),new Vector2(29,10),new Vector2(33,10),new Vector2(37,12),new Vector2(42,12),new Vector2(46.5f,13),new Vector2(51,12),new Vector2(55.5f,10),new Vector2(60,6),new Vector2(65,0),new Vector2(71,2),new Vector2(75,4),new Vector2(79,6),new Vector2(83,6),new Vector2(87.5f,6),new Vector2(92,5),new Vector2(97,2),new Vector2(102,0),new Vector2(108,2),new Vector2(112,4),new Vector2(116,6),new Vector2(120,7),new Vector2(124,6),new Vector2(128,4),new Vector2(132,6),new Vector2(136,7),new Vector2(140,6),new Vector2(144,5),new Vector2(148,7),new Vector2(152,8),new Vector2(157,6)};
-  foreach(var p in route){room.exploration.Flash();Hop(p);}Assert.IsTrue(room.Complete);Assert.AreEqual(0,room.Deaths);
+ [UnityTest]public IEnumerator ManorGreenStairsRequirePlate(){
+  yield return Load(4,3);var m=room.manor;
+  Tick(540);
+  Assert.Less(m.Current.stairTime,0);
+  Assert.IsFalse(m.green.Any(step=>step.activeSelf));
+  room.player.ResetAt(new Vector2(16,31));Tick(3);
+  Assert.IsTrue(m.green[0].activeSelf);
+  Assert.IsFalse(m.green[1].activeSelf);
+  Tick(225);Assert.IsFalse(m.green.Any(step=>step.activeSelf));
  }
- void Hop(Vector2 target){for(int t=0;t<230;t++){
-  var p=room.player.Position;float dx=target.x-p.x,dy=target.y-p.y;if(room.Complete||room.player.Grounded&&Mathf.Abs(dx)<1.25f&&Mathf.Abs(dy)<.18f)return;
-  float disc=room.player.tuning.jumpSpeed*room.player.tuning.jumpSpeed-2*room.player.tuning.gravity*Mathf.Max(0,dy);float reach=disc>0?(room.player.tuning.jumpSpeed+Mathf.Sqrt(disc))/room.player.tuning.gravity*room.player.tuning.speed:0;
-  bool jump=room.player.Grounded&&(dy>.2f||Mathf.Abs(dx)>2)&&Mathf.Abs(dx)<=reach+.5f;room.Step(new InputFrame{move=Mathf.Abs(dx)>.1f?Mathf.Sign(dx):0,jump=jump,held=true},.02f);Assert.AreEqual(0,room.Deaths,"Death toward "+target+" at "+room.player.Position);
- }Assert.Fail("Could not reach "+target+" from "+room.player.Position);}
+ [UnityTest]public IEnumerator ManorEntrySequenceAndHiddenClues(){
+  yield return Load(4,3);var m=room.manor;
+  Assert.IsFalse(m.clues[0].activeSelf);Assert.IsTrue(room.exploration.Flash());Assert.IsTrue(m.clues[0].activeSelf);
+  foreach(int x in new[]{8,4,12}){room.player.ResetAt(new Vector2(x,0));Tick(2);}
+  Assert.IsFalse(m.stairs[0].activeSelf);Tick(310);Assert.IsFalse(m.clues[0].activeSelf);
+  Assert.IsFalse(m.CanExit);
+ }
 }
 }
 #endif

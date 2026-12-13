@@ -9,6 +9,7 @@ public sealed class CaveChandelier : MonoBehaviour {
  Vector3 origin,lampOrigin;float speed;bool initialized;
  void Init(){if(initialized)return;initialized=true;origin=transform.position;lampOrigin=lamp.localPosition;}
  public void ResetState(){Init();transform.position=origin;lamp.localPosition=lampOrigin;lamp.localRotation=Quaternion.identity;Triggered=Falling=false;Remaining=shakeSeconds;speed=0;solid.enabled=true;if(chain!=null)chain.enabled=true;}
+ public void Possess(){Init();Triggered=true;}
  public void Tick(PlayerMotor2D player,float dt){
   Init();if(!Triggered&&player.Grounded&&player.GroundCollider==solid)Triggered=true;
   if(!Triggered)return;
