@@ -16,7 +16,13 @@ public class FiveAreaCampaignTests {
  void Tick(int n,bool hold=false,bool backwards=false){for(int i=0;i<n;i++)room.Step(default,.02f,false,backwards&&i==0,hold);}
  void RecordAt(Vector2 p){room.player.ResetAt(p);Tick(2);for(int i=0;i<14;i++)room.Step(default,.02f,true);room.Step(default,.02f);Tick(35);room.Step(default,.02f,true);room.Step(default,.02f);Tick(100);Assert.NotNull(room.replay.Memory);Assert.AreEqual(RewindPlaytest.Mode.Ready,room.replay.State);}
  void Play(bool hold=false){room.Step(default,.02f,true,false,hold);room.Step(default,.02f,false,false,hold);}
- [Test]public void CatalogHasFourPlayableAreasAndAPlannedFifth(){Assert.AreEqual(5,GameStructure.Parts.Length);Assert.AreEqual(12,GameStructure.RoomScenes.Length);Assert.AreEqual(14,SceneFlow.CampaignScenePaths.Length);Assert.AreEqual("Main_Room05",GameStructure.Next("Main_Room04"));Assert.AreEqual("Main_Room08",GameStructure.Next("Main_Room07"));foreach(var s in GameStructure.RoomScenes){string path=GameStructure.ScenePath(s);Assert.NotNull(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),path);Assert.IsTrue(EditorBuildSettings.scenes.Any(x=>x.enabled&&x.path==path),path);}Assert.IsFalse(File.Exists("Assets/_OneMoreTime/Scenes/Main_Room04.unity"));Assert.IsFalse(File.Exists("Assets/_OneMoreTime/Scenes/Main_Room07.unity"));}
+ [Test]public void CatalogHasFourPlayableAreasAndAPlannedFifth(){Assert.AreEqual(5,GameStructure.Parts.Length);Assert.AreEqual(12,GameStructure.RoomScenes.Length);Assert.AreEqual(14,SceneFlow.CampaignScenePaths.Length);Assert.AreEqual("Main_Room05",GameStructure.Next("Main_Room04"));Assert.AreEqual("Main_Room08",GameStructure.Next("Main_Room07"));foreach(var s in GameStructure.RoomScenes){string path=GameStructure.ScenePath(s);Assert.NotNull(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),path);Assert.IsTrue(EditorBuildSettings.scenes.Any(x=>x.enabled&&x.path==path),path);}
+  foreach(var legacy in new[]{"Main_Room04","Main_Room07"}){
+   CollectionAssert.DoesNotContain(GameStructure.RoomScenes,legacy);
+   CollectionAssert.DoesNotContain(SceneFlow.CampaignScenePaths,GameStructure.ScenePath(legacy));
+   Assert.IsFalse(EditorBuildSettings.scenes.Any(x=>x.enabled&&x.path==GameStructure.ScenePath(legacy)));
+  }
+ }
  [UnityTest]public IEnumerator CaveCameraTracksRenderedGoatWithoutLag(){
   yield return Load(3,1);
   room.player.ResetAt(new Vector2(63,19));room.FrameCamera();Tick(3);

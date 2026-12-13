@@ -47,21 +47,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_OneMoreTime/Scenes/Ending.unity
     guid: b1dc09ce3e3d947f5bf7b9f9858e9879
-  - enabled: 1
-    path: Assets/_OneMoreTime/Scenes/Debug_Ability1.unity
-    guid: 4f878e5df284542298eb247706179982
-  - enabled: 1
-    path: Assets/_OneMoreTime/Scenes/Debug_Ability2.unity
-    guid: 32eb82d6a69584afca4628f62245cc90
-  - enabled: 1
-    path: Assets/_OneMoreTime/Scenes/Debug_Ability3.unity
-    guid: 4cddfc79a44dd4028bedb14894f92c48
-  - enabled: 1
-    path: Assets/_OneMoreTime/Scenes/Debug_Ability5.unity
-    guid: d04c8d5f81bdc467fb23c8005e9ee7cf
-  - enabled: 1
-    path: Assets/_OneMoreTime/Scenes/Debug_AssetSpace.unity
-    guid: 23278c7e4daa14ab3a1429babca67ee0
   - enabled: 0
     path: Assets/_OneMoreTime/Scenes/Cave/Cave_Room01.unity
     guid: e80ffda797cc8409fa6b766e27d487ce
@@ -110,5 +95,23 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/_OneMoreTime/Scenes/Cave/Cave_Select.unity
     guid: f157741f959ca485e9eb33e4df1c7f14
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_Ability1.unity
+    guid: 4f878e5df284542298eb247706179982
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_Ability2.unity
+    guid: 32eb82d6a69584afca4628f62245cc90
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_Ability3.unity
+    guid: 4cddfc79a44dd4028bedb14894f92c48
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_Ability4.unity
+    guid: 44af1471ce4ab4369b88a9678dacd95d
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_Ability5.unity
+    guid: d04c8d5f81bdc467fb23c8005e9ee7cf
+  - enabled: 1
+    path: Assets/_OneMoreTime/Scenes/Debug_AssetSpace.unity
+    guid: 23278c7e4daa14ab3a1429babca67ee0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

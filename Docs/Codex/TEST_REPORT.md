@@ -1,3 +1,9 @@
+## 2026-12-13 宅邸與遠端主線整合
+
+Unity 6000.6.0f1 Pipeline EditMode 38/38 PASS，PlayMode 選測 107/107 PASS。涵蓋森林美術預覽與巡覽 10 項、洞窟及宅邸通關路線、黃晶回門、閃光練習房暫停與冷卻、技能顯示和舊場景排除。測試結果位於 Artifacts/QA/ManorMerge/edit.xml 和 play.xml。未執行全部歷史 PlayMode 測試。
+
+Chrome 960×540 PASS。從選單開啟森林、瀑布、洞窟 9.1、宅邸 12.1、能力練習 4 和 5。驗證練習房驅霧、暫停教學與畫廊數字顯示。截圖及 check.log 位於 Artifacts/QA/ManorMerge。完整路線使用 PlayMode 模擬，瀏覽器僅做流程抽查。
+
 ## 2026-12-13 第四區宅邸
 
 - PASS — Unity Pipeline 執行 `bash Artifacts/QA/Manor/regression final`，PlayMode 選測 96/96，無跳過。ManorStudy、ManorTheatre、ManorGallery 以固定步長跑完三場景，涵蓋滑輪、錄影分身觸發、附身門、綠階與交付。另測暫停、閃光與畫廊踏板順序。結果見 Artifacts/QA/Manor/final.xml。
@@ -6,6 +12,18 @@
 - PASS — Chrome 960×540 以選關分別進入 4-1、4-2、4-3，測試閃光與暫停。12.1 輸入 I 後看到 3、1、2，等候 6.6 秒數字隱藏，再按 I 重新顯示。見 Artifacts/QA/Manor/check.log、light2.png、expired.png、again.png。瀏覽器未逐跳通關。
 - NOT RUN — 新手實際通關時間與難度評估。
 
+# 2026-12-11 — Updated upstream content in Debug
+
+- Integrated upstream/main `67d5b3a` into local main; pre-integration backup: `codex/backup-before-dec11-debug-update` (`234a8a1`). Resolved divergent imported-history conflicts using the newer integrated upstream versions.
+- Debug main-room list now exposes 12 rooms: three Forest, three Waterfall, three Cavern (`Campaign/Area03_Room01–03`) and three Mansion (`Campaign/Area04_Room01–03`). Area 5 remains unavailable.
+- Dedicated `Debug_Ability4.unity` uses the established CaveExploration Photoflash and CaveFog implementation (6-second fog reveal, 1.2-second cooldown). Ability 5 includes Photoflash as well as all earlier abilities. Default flash binding: I / V depending on control preset.
+- Rebuilt the five cumulative ability scenes and refreshed `Debug_AssetSpace.unity`: 572 visual exhibits, 1,450 asset inventory entries. New cavern/mansion artwork is included. Gallery walking/flying control remains Tab.
+- WebBuilder now includes Debug_Ability4 in future builds; no Web build or remote push performed in this task.
+- PASS: Unity 6000.6.0f1 batch compilation and DebugStructureBuilder.Build completed with exit 0. Evidence: `/tmp/goat-debug-refresh.log` (Structured debug created; visual exhibits: 572; asset inventory: 1450).
+- Initial scene generation failed because batch Unity started with an untitled scene; builder now opens MainMenu in batch mode before additive generation, then rerun succeeded.
+- NOT RUN: interactive gameplay, full automated suites, Web build. Existing PDF manuals were not regenerated and still describe the older availability state.
+
+---
 ## 2026-12-13 暫停選單與技能教學
 
 Unity Pipeline EditMode 38/38 PASS，PlayMode 選測 93/93 PASS。Chrome 960×540 實測森林、瀑布、洞窟、宅邸的暫停畫面。洞窟 3-3 點選五個教學頁，調整音量，將倒放從 Right Shift 改成 B，Esc 返回後教學與遊戲 HUD 均同步更新。可繼續遊戲並再次暫停。未逐房測試。證據見 Artifacts/QA/Pause 的 edit.xml、final.xml、check.log、areas.log 和截圖。
@@ -1158,3 +1176,13 @@ HTTP server：`python3 -m http.server 8765 --bind 127.0.0.1 --directory Artifact
 - PASS: `unity command run_tests --mode playmode --filter WorldOneArtTests --async_tests --format json`: 3 passed / 0 failed, duration 0.35s. Checks full-repeat phase equivalence on both axes, negative/high travel (-1000 to 2000), camera coverage and existing animation/respawn behaviors.
 - PASS: actual camera render inspected with both wrap boundaries centered (`Artifacts/Logs/background-loop-wrap.png`). Edge overlap avoids a hard image cut; overlapping scenery has a soft mist-like blend in the joining strips.
 - NOT RUN: standalone build; extended human gameplay session.
+
+
+# 2026-12-12 — Independent forest-area art preview
+
+Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.
+
+
+# 2026-12-12 — Preview-only area touring tools
+
+Explicit preview entry injects development-only PreviewTour: free camera, actual three-room list, roomBounds overview, waypoint jumps, 1u grid, separate room simulation and imported water clock. Full viewport only during browsing; returning restores source input/camera/ticking. Real PlayMode 10/10 PASS (7 previous +3 touring), including injected Input System keyboard/mouse events; three composited Game screenshots. Original3080 Assets/Packages baseline hashes unchanged. No whole-room2/3 solution, release/Web/device or extended physical mouse claim. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview/Tour. No push/publication.

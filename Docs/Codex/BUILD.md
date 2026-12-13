@@ -1,3 +1,7 @@
+## 2026-12-13 宅邸與遠端主線整合
+
+Unity Pipeline WebGL F7E875AC34CF9364 建置成功，0 errors、6 warnings。含 Debug_Ability4，輸出至 Artifacts/Web，未發布。先前的 Manor ZIP 仍為整合前版本。
+
 ## 2026-12-13 第四區宅邸
 
 Unity 6000.6.0f1 透過 Unity Pipeline 執行 OneMoreTime.EditorTools.CaveRoomBuilder.RebuildManor，再執行 OneMoreTime.EditorTools.WebBuilder.Build（WebGL）。版本 33D363AE3A976AF1，0 errors、5 warnings。Artifacts/Web 可用本機 HTTP 伺服器試玩。Artifacts/itch-release/Goat-Tower-Again-Manor-20261213.zip 通過 CRC 與逐檔 SHA-256 比對，詳見 Artifacts/QA/Manor/package.json。未發布。

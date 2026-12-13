@@ -11,7 +11,7 @@ public static class CameraEquipment {
  public static CameraModules For(Component owner){
   if(owner==null)return CameraModules.None;
   CameraModules result=CameraModules.None;
-  var lab=owner.GetComponent<AbilityLab>();if(lab!=null){result=CameraModules.Shutter;if(lab.tier>=2)result|=CameraModules.Replay;if(lab.tier>=3)result|=CameraModules.AdvancedReplay;if(lab.tier>=5)result|=CameraModules.PastLens;return result;}
+  var lab=owner.GetComponent<AbilityLab>();if(lab!=null){result=CameraModules.Shutter;if(lab.tier>=2)result|=CameraModules.Replay;if(lab.tier>=3)result|=CameraModules.AdvancedReplay;if(lab.photoflash!=null&&lab.photoflash.Unlocked)result|=CameraModules.Flashlight;if(lab.tier>=5)result|=CameraModules.PastLens;return result;}
   var cave=owner.GetComponentInParent<CaveRoom>();
   if(cave!=null){result=CameraModules.Shutter|CameraModules.Replay;if(cave.replay!=null&&cave.replay.ReplayUpgradeUnlocked)result|=CameraModules.AdvancedReplay;if(cave.exploration!=null&&cave.exploration.Unlocked)result|=CameraModules.Flashlight;return result;}
   var legacy=owner.GetComponent<RunManager>();

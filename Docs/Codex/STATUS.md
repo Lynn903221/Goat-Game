@@ -1,7 +1,23 @@
+## 2026-12-13 宅邸與遠端主線整合
+
+已整合遠端 33387dc 與宅邸 4e61b21。技能練習 4、5 共用洞窟閃光，暫停選單依實際裝備顯示閃光教學。宅邸保留附身與畫作觸發。保留 Main_Room04、Main_Room07 作為舊場景，兩者未納入主線或啟用的建置場景。森林美術仍由獨立預覽入口啟動。
+
 ## 2026-12-13 第四區宅邸
 
 洞窟 9.2 接往宅邸 10.1。Area04_Room01 至 Area04_Room03 包含 10.1–10.3、11.1–11.2 與 12.1。可從五區選關第二頁進入。三場景共用原有錄放與暫停控制，新增附身平台、吊燈配重、守門人與閃光畫謎。解謎提示與操作見 FIVE_AREAS.md。第五區維持未開放。
 
+# 2026-12-11 — Updated upstream content in Debug
+
+- Integrated upstream/main `67d5b3a` into local main; pre-integration backup: `codex/backup-before-dec11-debug-update` (`234a8a1`). Resolved divergent imported-history conflicts using the newer integrated upstream versions.
+- Debug main-room list now exposes 12 rooms: three Forest, three Waterfall, three Cavern (`Campaign/Area03_Room01–03`) and three Mansion (`Campaign/Area04_Room01–03`). Area 5 remains unavailable.
+- Dedicated `Debug_Ability4.unity` uses the established CaveExploration Photoflash and CaveFog implementation (6-second fog reveal, 1.2-second cooldown). Ability 5 includes Photoflash as well as all earlier abilities. Default flash binding: I / V depending on control preset.
+- Rebuilt the five cumulative ability scenes and refreshed `Debug_AssetSpace.unity`: 572 visual exhibits, 1,450 asset inventory entries. New cavern/mansion artwork is included. Gallery walking/flying control remains Tab.
+- WebBuilder now includes Debug_Ability4 in future builds; no Web build or remote push performed in this task.
+- PASS: Unity 6000.6.0f1 batch compilation and DebugStructureBuilder.Build completed with exit 0. Evidence: `/tmp/goat-debug-refresh.log` (Structured debug created; visual exhibits: 572; asset inventory: 1450).
+- Initial scene generation failed because batch Unity started with an untitled scene; builder now opens MainMenu in batch mode before additive generation, then rerun succeeded.
+- NOT RUN: interactive gameplay, full automated suites, Web build. Existing PDF manuals were not regenerated and still describe the older availability state.
+
+---
 ## 2026-12-13 暫停選單與技能教學
 
 Esc 開啟共用 PauseScreen。左側保留遊戲操作與音量、改鍵設定，右側用裝備圖、三個步驟和提示介紹定格、錄影、倒放、閃光及濾鏡。CameraEquipment.For 判定可用狀態，預覽不授予技能。教學讀取 KeyBindings，舊關卡沿用單記憶操作。
@@ -942,3 +958,13 @@ Replaced the rejected opening poses: horizontal goat silhouette, no upright tors
 
 ### 2026-11-17 — Gameplay-looping forest background
 Added ForestWaterfallLoop.png and OneMoreTime/Looping Forest shader. The background prefab now repeats in both axes with adjustable parallax, repeat size and edge overlap, and no climb bounds. Original scenic image retained. Debug preview Up/Down scrolling is unlimited. PASS: 3/3 WorldOneArtTests in real Unity Play mode; actual camera render checked with both wrap boundaries in view. Usage: WORLD_ONE_ART.md; exact built-in imagegen prompt: BACKGROUND_LOOP_PROMPT.md.
+
+
+# 2026-12-12 — Independent forest-area art preview
+
+Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New entry Assets/Area01ArtPreview/Area01_ArtPreview.unity, F8/screen button switches same camera. Original scenes/assets/packages hashes unchanged; only additive entry in Build Settings.39 approved source textures; no overlay collision. Real PlayMode7/7 PASS,13paired views, original Room1 route, current Room2 route to checkpoint, Room3 shuttle/timer checks; old Room2 fixture same upstream failure in both art modes. No full Room2 final gap/Room3 tower/full campaign/Web/device claim. No push/publication. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview.
+
+
+# 2026-12-12 — Preview-only area touring tools
+
+Explicit preview entry injects development-only PreviewTour: free camera, actual three-room list, roomBounds overview, waypoint jumps, 1u grid, separate room simulation and imported water clock. Full viewport only during browsing; returning restores source input/camera/ticking. Real PlayMode 10/10 PASS (7 previous +3 touring), including injected Input System keyboard/mouse events; three composited Game screenshots. Original3080 Assets/Packages baseline hashes unchanged. No whole-room2/3 solution, release/Web/device or extended physical mouse claim. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview/Tour. No push/publication.

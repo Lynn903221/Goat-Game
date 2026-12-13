@@ -40,13 +40,32 @@ public class CameraEquipmentTests {
   Assert.AreEqual(CameraModules.Replay|CameraModules.AdvancedReplay,CameraEquipment.For(replay));
  }
 
+ [UnityTest] public IEnumerator FlashLabClearsMistWithoutCampaignRoom(){
+  MainGameProgress.BeginDebug();
+  yield return Load("Debug_Ability4");
+  var lab=Object.FindFirstObjectByType<AbilityLab>();
+  var flash=lab.photoflash;
+  Assert.IsNull(flash.room);
+  Assert.IsTrue(CameraEquipment.For(lab).HasFlag(CameraModules.Flashlight));
+  Assert.IsFalse(CameraEquipment.For(lab).HasFlag(CameraModules.PastLens));
+  lab.replay.SetPaused(true);
+  Assert.IsFalse(flash.Flash());
+  lab.replay.SetPaused(false);
+  Assert.IsTrue(flash.Flash());
+  Assert.IsTrue(flash.fog[0].Cleared);
+  Assert.IsFalse(flash.Flash());
+  flash.Tick(7);
+  Assert.IsFalse(flash.fog[0].Cleared);
+ }
+
  [UnityTest] public IEnumerator FilterAndFlashModulesFollowTheirOwnRoomAvailability(){
   MainGameProgress.BeginDebug();
   yield return Load("Debug_Ability5");
   var lab=Object.FindFirstObjectByType<AbilityLab>();lab.enabled=false;lab.replay.AutoTick=false;
   Assert.IsTrue((CameraEquipment.For(lab)&CameraModules.PastLens)!=0);
   Assert.IsTrue((CameraEquipment.For(lab)&CameraModules.Replay)!=0);
-  Assert.IsFalse((CameraEquipment.For(lab)&CameraModules.Flashlight)!=0,"Filter practice does not invent an uncollected photoflash");
+  Assert.IsTrue(lab.photoflash.Unlocked);
+  Assert.IsTrue(CameraEquipment.For(lab).HasFlag(CameraModules.Flashlight));
   yield return Load("Debug_ChapterTwoFlashlight");
   var flashlight=Object.FindFirstObjectByType<ChapterTwoFlashlightPlaytest>();flashlight.AutoTick=false;
   Assert.AreEqual(CameraModules.Flashlight,CameraEquipment.For(flashlight));
