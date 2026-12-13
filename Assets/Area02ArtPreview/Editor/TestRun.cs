@@ -1,0 +1,5 @@
+using UnityEditor;using UnityEditor.TestTools.TestRunner.Api;using UnityEngine;using System.IO;
+namespace Area02ArtPreview.EditorTools{public static class TestRun{
+ public static void Run(){var api=ScriptableObject.CreateInstance<TestRunnerApi>();api.RegisterCallbacks(new Callbacks());api.Execute(new ExecutionSettings(new Filter{testMode=TestMode.PlayMode,testNames=new[]{"Area02ArtPreview.Tests.Area02Tests","Area02ArtPreview.Tests.WaterRevisionTests","OneMoreTime.Tests.RoomEightMovingCheckpointTests","OneMoreTime.Tests.RoomSixMechanismTests"}}));}
+ class Callbacks:ICallbacks{public void RunStarted(ITestAdaptor t){}public void TestStarted(ITestAdaptor t){}public void TestFinished(ITestResultAdaptor r){}public void RunFinished(ITestResultAdaptor r){Directory.CreateDirectory("Artifacts/Area02ArtPreview");TestRunnerApi.SaveResultToFile(r,"Artifacts/Area02ArtPreview/PlayMode-results.xml");File.WriteAllText("Artifacts/Area02ArtPreview/tests-summary.txt",r.TestStatus+" pass="+r.PassCount+" fail="+r.FailCount);}}
+}}

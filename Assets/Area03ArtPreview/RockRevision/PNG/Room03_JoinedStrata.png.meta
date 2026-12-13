@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 01d7cef68f14f44dabce601dbd23fb3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -809872340457548707
+    second: Room03_JoinedStrata_0
+  - first:
+      213: -6018166798223998748
+    second: Room03_JoinedStrata_1
+  - first:
+      213: -8412833059620908009
+    second: Room03_JoinedStrata_2
+  - first:
+      213: 1229126008383020520
+    second: Room03_JoinedStrata_3
+  - first:
+      213: 8927694927132140111
+    second: Room03_JoinedStrata_4
+  - first:
+      213: 794398955688610282
+    second: Room03_JoinedStrata_5
+  - first:
+      213: -363276212142504461
+    second: Room03_JoinedStrata_6
+  - first:
+      213: -5081201562507496411
+    second: Room03_JoinedStrata_7
+  - first:
+      213: -9205303587031040565
+    second: Room03_JoinedStrata_8
+  - first:
+      213: -7302182217233905363
+    second: Room03_JoinedStrata_9
+  - first:
+      213: 6119271142514820824
+    second: Room03_JoinedStrata_10
+  - first:
+      213: -7593648241437443180
+    second: Room03_JoinedStrata_11
+  - first:
+      213: 6211360648413990898
+    second: Room03_JoinedStrata_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 6
+  spritePivot: {x: 0, y: 0}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_0
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 1087
+        width: 74
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d541d91b561c2c4f0800000000000000
+      internalID: -809872340457548707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_1
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 1087
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e00fc0ce2d2b7ca0800000000000000
+      internalID: -6018166798223998748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_2
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 383
+        width: 834
+        height: 1026
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71412a6c7ec9f3b80800000000000000
+      internalID: -8412833059620908009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_3
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 823
+        width: 162
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed1dd9a79bbe0110800000000000000
+      internalID: 1229126008383020520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_4
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 735
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42a4ca3c3b85eb70800000000000000
+      internalID: 8927694927132140111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_5
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 383
+        width: 514
+        height: 610
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9c2cb24a5460b00800000000000000
+      internalID: 794398955688610282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 767
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f585e3b53265faf0800000000000000
+      internalID: -363276212142504461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_7
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 383
+        width: 194
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524b49aa912fb79b0800000000000000
+      internalID: -5081201562507496411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_8
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 735
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdb26dc821304080800000000000000
+      internalID: -9205303587031040565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_9
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 383
+        width: 290
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29499846ff69aa90800000000000000
+      internalID: -7302182217233905363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_10
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 383
+        width: 866
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d605edcea40ce450800000000000000
+      internalID: 6119271142514820824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_11
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 383
+        width: 130
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bf9d34821fd9690800000000000000
+      internalID: -7593648241437443180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Room03_JoinedStrata_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3808
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff4e8cb99f233650800000000000000
+      internalID: 6211360648413990898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Room03_JoinedStrata_0: -809872340457548707
+      Room03_JoinedStrata_1: -6018166798223998748
+      Room03_JoinedStrata_10: 6119271142514820824
+      Room03_JoinedStrata_11: -7593648241437443180
+      Room03_JoinedStrata_12: 6211360648413990898
+      Room03_JoinedStrata_2: -8412833059620908009
+      Room03_JoinedStrata_3: 1229126008383020520
+      Room03_JoinedStrata_4: 8927694927132140111
+      Room03_JoinedStrata_5: 794398955688610282
+      Room03_JoinedStrata_6: -363276212142504461
+      Room03_JoinedStrata_7: -5081201562507496411
+      Room03_JoinedStrata_8: -9205303587031040565
+      Room03_JoinedStrata_9: -7302182217233905363
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
