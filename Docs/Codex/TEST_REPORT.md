@@ -1186,3 +1186,27 @@ Base67d5b3a; branch art/area01-foothill-preview; Main_Room01/02/03 only. New ent
 # 2026-12-12 — Preview-only area touring tools
 
 Explicit preview entry injects development-only PreviewTour: free camera, actual three-room list, roomBounds overview, waypoint jumps, 1u grid, separate room simulation and imported water clock. Full viewport only during browsing; returning restores source input/camera/ticking. Real PlayMode 10/10 PASS (7 previous +3 touring), including injected Input System keyboard/mouse events; three composited Game screenshots. Original3080 Assets/Packages baseline hashes unchanged. No whole-room2/3 solution, release/Web/device or extended physical mouse claim. See AREA01_ART_PREVIEW.md and Artifacts/Area01ArtPreview/Tour. No push/publication.
+
+
+# 2026-12-13 Area02 waterfall actual-room art preview
+
+Base33387dc, branch art/area02-preview; explicit Area02_ArtPreview loads actual Main_Room05/06/08 with additive editable overlays.2757 visual renderers,zero newphysics;196 approvedPNG references. PlayMode22/22 PASS incl controls/clockrestore,1000step original/new trajectory,selected real jumps/crate route and mechanisms; no full three-room completion claim.34 frame-gated GPU paired screenshots; source3512files unchanged except additiveBuildSettings,Area01 123files unchanged. Manual edit rebuild refusal tested. FormalMainMenu scenes remain original visuals. No push/publication. See AREA02_ART_PREVIEW.md and Artifacts/Area02ArtPreview.
+
+
+# 2026-12-13 Area03 cave actual-room art preview
+
+Base33387dc, existingart/area02-preview; additiveAssets/Area03ArtPreview for Campaign/Area03_Room01-03 (six sections).42approvedPNG references,348visual renderers,358source paths,zero newphysics/missingrefs; original-state read-only bindings with unique sibling paths. PlayMode8/8 PASS including all three full authored routes and transitions,Sunstone reverse delivery,state restore,input/visual control,fog-inspection isolation.42pairedGPU shots plus2fog inspection/restoration.4087 pretask Assets/Packages/ProjectSettings unchanged except addedBuildSettings entry;Area02 245files/Area01 123files unchanged.Original and PrefabMode rebuild refusals tested. FormalMainMenu staysoriginal art; preview loads real rooms.No push/publication.SeeAREA03_ART_PREVIEW.md.
+
+
+2026-12-13 第二區河流修訂：最終24項PlayMode通過(0失敗)，三房12張native GPU同鏡位水體修訂前後圖，重複Patch三Prefab bytes相同，4245來源基線核對非Area02資產未變。詳AREA02_WATER_REVISION.md與Artifacts/Area02WaterRevision。未跑全遊戲長時間手動通關。
+
+
+2026-12-13 第三區岩層修訂：最終9項PlayMode通過；三房原8項路線／機關／回溯測試加1項岩層路線遮擋檢查。30張native GPU前後對照，既有Overlay元件／引用／TRS一致，4980檔基線核對僅Area03更動。完整證據見Artifacts/Area03RockRevision與AREA03_ROCK_REVISION.md；未作長時間人工多路線試玩。
+
+
+2026-12-13第三區粗岩材：Unity最終12項PlayMode通過，0失敗；包括既有三房路線／倒播／狀態恢復／巡覽、岩層路線可見性、6變體XY接縫與固定分布、所有原岩層／洞頂alpha精確相同、新舊頂緣與背景Renderer bounds相同。30張native GPU同鏡位材質前後比較。5015檔來源核對只更動Area03，第一區9個手調Generated檔hash未變；ZIP CRC／SHA驗證。未長時間人工探索所有支線。詳AREA03_COARSE_ROCK_MATERIAL.md。
+
+
+2026-12-14 最小視覺修訂：第三區三房背景重用現有SixRooms/Gallery.png，以深藍青藍低對比遠柱替代密紋背景，既有粗岩地層／機關未改。第二區Main_Room05/06/08補18段瀑布背襯岩壁（每段一個無碰撞SpriteRenderer，sorting -28），重用素材主案SandRockWall整圖，32PPU／Point；水流／水花在前，河面遮住底端，無新增站立面。瀑布動畫、Sprite、renderer參數、變換與比例已逐項核對不變。
+真實Unity檢查第三區代表鏡位、第二區三房（短／長／交錯瀑布）；新圖層引用與排序抽查通過，無新Collider。只做視覺檢查，未重跑整遊戲或通關測試。未重新生成圖片，未重建全房、未封包、未push／發布。原Prefab在Artifacts/VisualAdjustment_20261214/Before逐檔保留。Unity保持Main_Room06巡覽／模擬暫停，水動畫播放。
+畫面：Area03_Background.png、Area02_Room05_RockBacking.png、Area02_Room06_RockBacking.png、Area02_Room08_RockBacking.png；都在Artifacts/VisualAdjustment_20261214/。

@@ -1,0 +1,24 @@
+{
+    "rows": [
+        {
+            "path": "Assets/Area03ArtPreview/Generated/Room01_Overlay.prefab",
+            "hash": "69FCE1A2393481D3E0A0F8AAA71206D3A7E3ED1CF9232DBA9D87D8DCF33E613D"
+        },
+        {
+            "path": "Assets/Area03ArtPreview/Generated/Room02_Overlay.prefab",
+            "hash": "D0905B52A5A7D0951A56E2E383A22C5B6E1B5A8DBE4F141E7B8DB340B80022E7"
+        },
+        {
+            "path": "Assets/Area03ArtPreview/Generated/Room03_Overlay.prefab",
+            "hash": "C04F04495CED1574E22F72D8AE7043CE787B75AF40BABCBA7CC0EBD1D5677452"
+        },
+        {
+            "path": "Assets/Area03ArtPreview/Generated/PreviewLibrary.asset",
+            "hash": "4ED62C45002F295EA07946F3AD7C54819967AB8ABA24AE2F1274086D3374292F"
+        },
+        {
+            "path": "Assets/Area03ArtPreview/Area03_ArtPreview.unity",
+            "hash": "ECB0876F705C56FC1B70783C768B7FDA55E9E9ECAA96AAA72AA41919673DF0AA"
+        }
+    ]
+}

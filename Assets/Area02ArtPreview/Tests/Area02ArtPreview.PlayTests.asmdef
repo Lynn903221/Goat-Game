@@ -1,0 +1,1 @@
+{"name": "Area02ArtPreview.PlayTests", "references": ["Area02ArtPreview.Runtime", "OneMoreTime.Runtime", "OneMoreTime.PlayTests", "GoatFiveLevels.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework"], "optionalUnityReferences": ["TestAssemblies"]}

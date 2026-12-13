@@ -1,0 +1,12 @@
+{
+  "raw_source": "CoarseCaveAtlas.png generated using approved first/second-area and old-cave references",
+  "PPU": 32,
+  "mass_world_size": [
+    2,
+    2
+  ],
+  "canonical": "nearest 16-cluster pattern expanded into64 physicalpx; 5 flat colors; common2px XY seam strips",
+  "roof": "existing Basalt2 alpha byte-identical, RGB simplified; transform/PPU preserved",
+  "caps": "2u X1u canvas, thin .375u visible; full1u; common rim",
+  "variants": 6
+}
