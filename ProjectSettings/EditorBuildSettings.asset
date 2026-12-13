@@ -110,5 +110,8 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/_OneMoreTime/Scenes/Cave/Cave_Select.unity
     guid: f157741f959ca485e9eb33e4df1c7f14
+  - enabled: 1
+    path: Assets/Area01ArtPreview/Area01_ArtPreview.unity
+    guid: 4347953dfcc704c5f804af93a7d1ac6b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

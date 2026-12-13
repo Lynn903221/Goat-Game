@@ -1,3 +1,5 @@
+> 本地第一區美術預覽分支：開 `Assets/Area01ArtPreview/Area01_ArtPreview.unity`，預設開啟巡覽，F6切回玩家、Home整房總覽、WASD／中鍵移動、滾輪縮放、G格線、F8切換原版／新美術；[範圍與實測](Docs/Codex/AREA01_ART_PREVIEW.md)。原正式場景保留。
+
 > 2026-12-11：目前為五區旅程整合版，前四區十二房，第五區未開放。啟動 MainMenu.unity；[五區規格與備份](Docs/Codex/FIVE_AREAS.md)。Web 已重建，交付包與測試範圍見 [BUILD.md](Docs/Codex/BUILD.md)；尚未更新 itch.io。
 
 # GTA · Goat Tower Again
