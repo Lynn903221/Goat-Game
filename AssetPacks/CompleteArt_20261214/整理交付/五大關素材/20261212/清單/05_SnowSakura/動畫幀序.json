@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "clip": "Assets/GoatFiveLevels/05_SnowSakura/互動元素/Animations/SourceSequences/BirdFlyAwayLoop_SakuraBirdPreview_flight.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingUp_224e76c8da65.png:BirdWingUp_224e76c8da65",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingOut_da3f3f33d004.png:BirdWingOut_da3f3f33d004",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingDown_9ca53cd2e50f.png:BirdWingDown_9ca53cd2e50f",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingOut_da3f3f33d004.png:BirdWingOut_da3f3f33d004",
+        "Assets/GoatFiveLevels/05_SnowSakura/互動元素/PNG/BirdWingUp_224e76c8da65.png:BirdWingUp_224e76c8da65"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    }
+  ]
+}

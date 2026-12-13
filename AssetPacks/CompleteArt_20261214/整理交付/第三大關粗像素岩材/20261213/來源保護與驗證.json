@@ -1,0 +1,20 @@
+{
+  "baseline_files": 5015,
+  "changed_existing": [
+    "Assets/Area03ArtPreview/Generated/Room01_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/Room02_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/Room03_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/PreviewLibrary.asset",
+    "Assets/Area03ArtPreview/Editor/generated-guard.json",
+    "Assets/Area03ArtPreview/Editor/TestRun.cs",
+    "Assets/Area03ArtPreview/Editor/RockStrataRevision.cs",
+    "Assets/Area03ArtPreview/Editor/PreviewBuilder.cs",
+    "Assets/Area03ArtPreview/RockRevision/PNG/Room01_JoinedStrata.png",
+    "Assets/Area03ArtPreview/RockRevision/PNG/Room02_JoinedStrata.png",
+    "Assets/Area03ArtPreview/RockRevision/PNG/Room03_JoinedStrata.png"
+  ],
+  "original_game_and_area02_assets": "SHA256 identical",
+  "first_area_current_manual_overlays": "9 generated files SHA256 identical",
+  "geometry": "all3 strata alpha byte-identical; roof alpha byte-identical; existing top-cap/background renderer bounds matched in Unity",
+  "Unity_tests": "12 passed; zero failures"
+}

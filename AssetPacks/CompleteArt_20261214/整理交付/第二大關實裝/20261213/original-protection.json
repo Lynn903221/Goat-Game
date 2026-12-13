@@ -1,0 +1,11 @@
+{
+  "baseCommit": "33387dc",
+  "branch": "art/area02-preview",
+  "checkedOriginalFiles": 3512,
+  "changedOriginalFiles": [
+    "ProjectSettings/EditorBuildSettings.asset"
+  ],
+  "expectedChange": "Only additive preview entry in ProjectSettings/EditorBuildSettings.asset",
+  "firstAreaFilesProtected": 123,
+  "firstAreaChanged": []
+}

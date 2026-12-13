@@ -1,0 +1,1 @@
+PASS 34 frame-gated same-camera GPU game screenshots; original/new; actual rooms05/06/08

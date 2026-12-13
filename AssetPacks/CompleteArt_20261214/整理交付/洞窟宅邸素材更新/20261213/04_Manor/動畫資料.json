@@ -1,0 +1,1350 @@
+{
+  "entries": [
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/GhostHorizontal_ManorLordFormVisual_move.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove1_3cbe091b17fc.png:GhostHorizontalMove1_3cbe091b17fc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove2_c270068da221.png:GhostHorizontalMove2_c270068da221",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove3_6fc62514dadf.png:GhostHorizontalMove3_6fc62514dadf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove4_d8da320a7ce3.png:GhostHorizontalMove4_d8da320a7ce3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove5_3ded689e33f1.png:GhostHorizontalMove5_3ded689e33f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove6_5f842ab87a43.png:GhostHorizontalMove6_5f842ab87a43",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove7_f5e57ae1beb3.png:GhostHorizontalMove7_f5e57ae1beb3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalMove_1fcea465ad68.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalMove_216e4c7176c9.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove1_3cbe091b17fc.png:GhostHorizontalMove1_3cbe091b17fc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove2_c270068da221.png:GhostHorizontalMove2_c270068da221",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove3_6fc62514dadf.png:GhostHorizontalMove3_6fc62514dadf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove4_d8da320a7ce3.png:GhostHorizontalMove4_d8da320a7ce3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove5_3ded689e33f1.png:GhostHorizontalMove5_3ded689e33f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove6_5f842ab87a43.png:GhostHorizontalMove6_5f842ab87a43",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove7_f5e57ae1beb3.png:GhostHorizontalMove7_f5e57ae1beb3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalMove_1fcea465ad68.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/GoatPortraitNobleWatching_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 1.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesLeft_014c43d1e0aa.png:GoatPortraitNobleEyesLeft_014c43d1e0aa",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesLeft_014c43d1e0aa.png:GoatPortraitNobleEyesLeft_014c43d1e0aa",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesLeft_014c43d1e0aa.png:GoatPortraitNobleEyesLeft_014c43d1e0aa",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesRight_bb5aa2556be4.png:GoatPortraitNobleEyesRight_bb5aa2556be4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesRight_bb5aa2556be4.png:GoatPortraitNobleEyesRight_bb5aa2556be4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesRight_bb5aa2556be4.png:GoatPortraitNobleEyesRight_bb5aa2556be4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GoatPortraitNobleEyesCenter_3a5c7b0f1c56.png:GoatPortraitNobleEyesCenter_3a5c7b0f1c56"
+      ],
+      "times": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/GhostHorizontal_ManorLordFormVisual_idle.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle1_8e2656de773b.png:GhostHorizontalIdle1_8e2656de773b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle2_47aea28c52f2.png:GhostHorizontalIdle2_47aea28c52f2",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle3_39d7a1190000.png:GhostHorizontalIdle3_39d7a1190000",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalIdle_096a6751b700.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Idle_9656a1fc7967.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle1_ecdbdfdf2003.png:Idle1_ecdbdfdf2003",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle2_3aebc5e5b04a.png:Idle2_3aebc5e5b04a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle3_b79e7e90dc02.png:Idle3_b79e7e90dc02",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle4_d0c9d3191aa6.png:Idle4_d0c9d3191aa6",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle5_e4d330aabba9.png:Idle5_e4d330aabba9",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Idle_5b890b7ba154.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Idle_5b890b7ba154.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle1_ecdbdfdf2003.png:Idle1_ecdbdfdf2003",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle2_3aebc5e5b04a.png:Idle2_3aebc5e5b04a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle3_b79e7e90dc02.png:Idle3_b79e7e90dc02",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle4_d0c9d3191aa6.png:Idle4_d0c9d3191aa6",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle5_e4d330aabba9.png:Idle5_e4d330aabba9",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/CandleTableLit_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 1.600000023841858,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame1_9394a0206a61.png:CandleFlame1_9394a0206a61",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955"
+      ],
+      "times": [
+        0.0,
+        0.625,
+        1.25
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/CandleFlameLoop_WorldOneSequence_frames.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightMove_9a295a62ecc6.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove1_17784ccbf3df.png:LivingUprightMove1_17784ccbf3df",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove2_d7ba13b26fdb.png:LivingUprightMove2_d7ba13b26fdb",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove3_1a3108947113.png:LivingUprightMove3_1a3108947113",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove4_7ceb9cf454ba.png:LivingUprightMove4_7ceb9cf454ba",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove5_b8911b129adf.png:LivingUprightMove5_b8911b129adf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove6_ff125456f4e7.png:LivingUprightMove6_ff125456f4e7",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove7_c81205b67313.png:LivingUprightMove7_c81205b67313",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/StormWindow_ManorStormWindowVisual_rainFrames.anim",
+      "binding": "",
+      "fps": 8.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain00_c912bd712ddd.png:Rain00_c912bd712ddd",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain01_98d35c9dea82.png:Rain01_98d35c9dea82",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain02_576b0849d915.png:Rain02_576b0849d915",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain03_fecc8a1f7ece.png:Rain03_fecc8a1f7ece",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain04_4047d2ecd2cc.png:Rain04_4047d2ecd2cc",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain05_3a5d6636dc90.png:Rain05_3a5d6636dc90",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain06_ee36b1e85e5e.png:Rain06_ee36b1e85e5e",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain07_309766e24591.png:Rain07_309766e24591",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain08_03e546481dbe.png:Rain08_03e546481dbe",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain09_ad98673609d7.png:Rain09_ad98673609d7",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain10_1927cf133453.png:Rain10_1927cf133453",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain11_b0f699cb1e6c.png:Rain11_b0f699cb1e6c",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain12_42d17ffe3d66.png:Rain12_42d17ffe3d66",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain13_11b18190e79d.png:Rain13_11b18190e79d",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain14_cc291dfef174.png:Rain14_cc291dfef174",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain15_e9ff6a1b5ad3.png:Rain15_e9ff6a1b5ad3",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain00_c912bd712ddd.png:Rain00_c912bd712ddd"
+      ],
+      "times": [
+        0.0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1.0,
+        1.125,
+        1.25,
+        1.375,
+        1.5,
+        1.625,
+        1.75,
+        1.875,
+        2.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/背景素材/Animations/Rain_ae6d4afbaffa.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/背景素材/Animations/SourceSequences/HearthFlameLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame0_d3026e4923dc.png:HearthFlame0_d3026e4923dc",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame1_25be89d4febb.png:HearthFlame1_25be89d4febb",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame0_d3026e4923dc.png:HearthFlame0_d3026e4923dc"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/背景素材/Animations/SourceSequences/FireplaceEmbersPreview_WorldOneSequence_frames.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/GhostUpright_ManorLordFormVisual_idle.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle1_c428b08fe2ef.png:GhostUprightIdle1_c428b08fe2ef",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle2_9a08187f7890.png:GhostUprightIdle2_9a08187f7890",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle3_364d2f922a90.png:GhostUprightIdle3_364d2f922a90",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightIdle_6ce424eda803.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightIdle_6ce424eda803.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle1_c428b08fe2ef.png:GhostUprightIdle1_c428b08fe2ef",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle2_9a08187f7890.png:GhostUprightIdle2_9a08187f7890",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle3_364d2f922a90.png:GhostUprightIdle3_364d2f922a90",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightMove_a76d2a19e076.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove1_17784ccbf3df.png:LivingUprightMove1_17784ccbf3df",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove2_d7ba13b26fdb.png:LivingUprightMove2_d7ba13b26fdb",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove3_1a3108947113.png:LivingUprightMove3_1a3108947113",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove4_7ceb9cf454ba.png:LivingUprightMove4_7ceb9cf454ba",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove5_b8911b129adf.png:LivingUprightMove5_b8911b129adf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove6_ff125456f4e7.png:LivingUprightMove6_ff125456f4e7",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove7_c81205b67313.png:LivingUprightMove7_c81205b67313",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightMove_9a295a62ecc6.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightMove_2ff733e63fe3.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove1_0f62a35b3cbc.png:GhostUprightMove1_0f62a35b3cbc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove2_caa1aa26ceee.png:GhostUprightMove2_caa1aa26ceee",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove3_91f464970602.png:GhostUprightMove3_91f464970602",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove4_d69ec94f1684.png:GhostUprightMove4_d69ec94f1684",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove5_fa7d62d9486a.png:GhostUprightMove5_fa7d62d9486a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove6_76d8b3bbba45.png:GhostUprightMove6_76d8b3bbba45",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove7_58625393efe5.png:GhostUprightMove7_58625393efe5",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightMove_1e537288934a.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/ChestStatePreview_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 0.550000011920929,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/ChestPose0_0fdb40b6c3b6.png:ChestPose0_0fdb40b6c3b6",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/ChestPose1_ef18eb8036b6.png:ChestPose1_ef18eb8036b6",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/ChestPose2_7aa424160298.png:ChestPose2_7aa424160298",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/ChestPose0_0fdb40b6c3b6.png:ChestPose0_0fdb40b6c3b6"
+      ],
+      "times": [
+        0.0,
+        1.8181817531585693,
+        3.6363635063171387,
+        5.454545497894287
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/LivingUpright_ManorLordFormVisual_move.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove1_17784ccbf3df.png:LivingUprightMove1_17784ccbf3df",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove2_d7ba13b26fdb.png:LivingUprightMove2_d7ba13b26fdb",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove3_1a3108947113.png:LivingUprightMove3_1a3108947113",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove4_7ceb9cf454ba.png:LivingUprightMove4_7ceb9cf454ba",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove5_b8911b129adf.png:LivingUprightMove5_b8911b129adf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove6_ff125456f4e7.png:LivingUprightMove6_ff125456f4e7",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove7_c81205b67313.png:LivingUprightMove7_c81205b67313",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightMove0_b228cdc5a65c.png:LivingUprightMove0_b228cdc5a65c"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightMove_9a295a62ecc6.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightIdle_013c6062120e.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle1_376a10eb2abd.png:LivingUprightIdle1_376a10eb2abd",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle2_859d2b6573cf.png:LivingUprightIdle2_859d2b6573cf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle3_75eee3ec67f4.png:LivingUprightIdle3_75eee3ec67f4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/背景素材/Animations/Rain_ae6d4afbaffa.anim",
+      "binding": "",
+      "fps": 8.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain00_c912bd712ddd.png:Rain00_c912bd712ddd",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain01_98d35c9dea82.png:Rain01_98d35c9dea82",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain02_576b0849d915.png:Rain02_576b0849d915",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain03_fecc8a1f7ece.png:Rain03_fecc8a1f7ece",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain04_4047d2ecd2cc.png:Rain04_4047d2ecd2cc",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain05_3a5d6636dc90.png:Rain05_3a5d6636dc90",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain06_ee36b1e85e5e.png:Rain06_ee36b1e85e5e",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain07_309766e24591.png:Rain07_309766e24591",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain08_03e546481dbe.png:Rain08_03e546481dbe",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain09_ad98673609d7.png:Rain09_ad98673609d7",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain10_1927cf133453.png:Rain10_1927cf133453",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain11_b0f699cb1e6c.png:Rain11_b0f699cb1e6c",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain12_42d17ffe3d66.png:Rain12_42d17ffe3d66",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain13_11b18190e79d.png:Rain13_11b18190e79d",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain14_cc291dfef174.png:Rain14_cc291dfef174",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain15_e9ff6a1b5ad3.png:Rain15_e9ff6a1b5ad3",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/Rain00_c912bd712ddd.png:Rain00_c912bd712ddd"
+      ],
+      "times": [
+        0.0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1.0,
+        1.125,
+        1.25,
+        1.375,
+        1.5,
+        1.625,
+        1.75,
+        1.875,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalIdle_096a6751b700.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle1_8e2656de773b.png:GhostHorizontalIdle1_8e2656de773b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle2_47aea28c52f2.png:GhostHorizontalIdle2_47aea28c52f2",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle3_39d7a1190000.png:GhostHorizontalIdle3_39d7a1190000",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightIdle_8b13a51d0f6f.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle1_376a10eb2abd.png:LivingUprightIdle1_376a10eb2abd",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle2_859d2b6573cf.png:LivingUprightIdle2_859d2b6573cf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle3_75eee3ec67f4.png:LivingUprightIdle3_75eee3ec67f4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightIdle_013c6062120e.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/LivingUpright_ManorLordFormVisual_idle.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle1_376a10eb2abd.png:LivingUprightIdle1_376a10eb2abd",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle2_859d2b6573cf.png:LivingUprightIdle2_859d2b6573cf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle3_75eee3ec67f4.png:LivingUprightIdle3_75eee3ec67f4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/LivingUprightIdle0_c188f38898f1.png:LivingUprightIdle0_c188f38898f1"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/LivingUprightIdle_013c6062120e.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Run_db2d445d18a4.anim",
+      "binding": "",
+      "fps": 12.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run1_a611644346c4.png:Run1_a611644346c4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run2_56aa33d5646b.png:Run2_56aa33d5646b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run3_c8bf8748eac3.png:Run3_c8bf8748eac3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run4_5b91458e3475.png:Run4_5b91458e3475",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run5_e2ea4adec2e1.png:Run5_e2ea4adec2e1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418"
+      ],
+      "times": [
+        0.0,
+        0.0833333358168602,
+        0.1666666716337204,
+        0.25,
+        0.3333333432674408,
+        0.4166666567325592,
+        0.5
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Run_834905a9ae2b.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightIdle_6ceedccc2dfb.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle1_c428b08fe2ef.png:GhostUprightIdle1_c428b08fe2ef",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle2_9a08187f7890.png:GhostUprightIdle2_9a08187f7890",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle3_364d2f922a90.png:GhostUprightIdle3_364d2f922a90",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightIdle0_b245e97d9cf0.png:GhostUprightIdle0_b245e97d9cf0"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightIdle_6ce424eda803.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalMove_1fcea465ad68.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove1_3cbe091b17fc.png:GhostHorizontalMove1_3cbe091b17fc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove2_c270068da221.png:GhostHorizontalMove2_c270068da221",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove3_6fc62514dadf.png:GhostHorizontalMove3_6fc62514dadf",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove4_d8da320a7ce3.png:GhostHorizontalMove4_d8da320a7ce3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove5_3ded689e33f1.png:GhostHorizontalMove5_3ded689e33f1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove6_5f842ab87a43.png:GhostHorizontalMove6_5f842ab87a43",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove7_f5e57ae1beb3.png:GhostHorizontalMove7_f5e57ae1beb3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalMove0_b4ecc7458a5e.png:GhostHorizontalMove0_b4ecc7458a5e"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/CandleFloorLit_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 1.600000023841858,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame1_9394a0206a61.png:CandleFlame1_9394a0206a61",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955"
+      ],
+      "times": [
+        0.0,
+        0.625,
+        1.25
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/CandleFlameLoop_WorldOneSequence_frames.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/CandleFlameLoop_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 1.600000023841858,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame1_9394a0206a61.png:CandleFlame1_9394a0206a61",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/CandleFlame0_4ef6b8565955.png:CandleFlame0_4ef6b8565955"
+      ],
+      "times": [
+        0.0,
+        0.625,
+        1.25
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightMove_1e537288934a.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove1_0f62a35b3cbc.png:GhostUprightMove1_0f62a35b3cbc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove2_caa1aa26ceee.png:GhostUprightMove2_caa1aa26ceee",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove3_91f464970602.png:GhostUprightMove3_91f464970602",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove4_d69ec94f1684.png:GhostUprightMove4_d69ec94f1684",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove5_fa7d62d9486a.png:GhostUprightMove5_fa7d62d9486a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove6_76d8b3bbba45.png:GhostUprightMove6_76d8b3bbba45",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove7_58625393efe5.png:GhostUprightMove7_58625393efe5",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Run_834905a9ae2b.anim",
+      "binding": "",
+      "fps": 12.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run1_a611644346c4.png:Run1_a611644346c4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run2_56aa33d5646b.png:Run2_56aa33d5646b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run3_c8bf8748eac3.png:Run3_c8bf8748eac3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run4_5b91458e3475.png:Run4_5b91458e3475",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run5_e2ea4adec2e1.png:Run5_e2ea4adec2e1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418"
+      ],
+      "times": [
+        0.0,
+        0.0833333358168602,
+        0.1666666716337204,
+        0.25,
+        0.3333333432674408,
+        0.4166666567325592,
+        0.5
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/GhostUpright_ManorLordFormVisual_move.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove1_0f62a35b3cbc.png:GhostUprightMove1_0f62a35b3cbc",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove2_caa1aa26ceee.png:GhostUprightMove2_caa1aa26ceee",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove3_91f464970602.png:GhostUprightMove3_91f464970602",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove4_d69ec94f1684.png:GhostUprightMove4_d69ec94f1684",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove5_fa7d62d9486a.png:GhostUprightMove5_fa7d62d9486a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove6_76d8b3bbba45.png:GhostUprightMove6_76d8b3bbba45",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove7_58625393efe5.png:GhostUprightMove7_58625393efe5",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostUprightMove0_e2c608955da0.png:GhostUprightMove0_e2c608955da0"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0,
+        1.1666666269302368,
+        1.3333333730697632
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostUprightMove_1e537288934a.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/LivingQuadrupedPlayer_LordQuadrupedVisual_idle.anim",
+      "binding": "",
+      "fps": 6.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle1_ecdbdfdf2003.png:Idle1_ecdbdfdf2003",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle2_3aebc5e5b04a.png:Idle2_3aebc5e5b04a",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle3_b79e7e90dc02.png:Idle3_b79e7e90dc02",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle4_d0c9d3191aa6.png:Idle4_d0c9d3191aa6",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle5_e4d330aabba9.png:Idle5_e4d330aabba9",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Idle0_3782b93f0e96.png:Idle0_3782b93f0e96"
+      ],
+      "times": [
+        0.0,
+        0.1666666716337204,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.8333333134651184,
+        1.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Idle_5b890b7ba154.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/背景素材/Animations/SourceSequences/FireplaceEmbersPreview_WorldOneSequence_frames.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame0_d3026e4923dc.png:HearthFlame0_d3026e4923dc",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame1_25be89d4febb.png:HearthFlame1_25be89d4febb",
+        "Assets/GoatFiveLevels/04_Manor/背景素材/PNG/HearthFlame0_d3026e4923dc.png:HearthFlame0_d3026e4923dc"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": ""
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/SourceSequences/LivingQuadrupedPlayer_LordQuadrupedVisual_run.anim",
+      "binding": "",
+      "fps": 12.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run1_a611644346c4.png:Run1_a611644346c4",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run2_56aa33d5646b.png:Run2_56aa33d5646b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run3_c8bf8748eac3.png:Run3_c8bf8748eac3",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run4_5b91458e3475.png:Run4_5b91458e3475",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run5_e2ea4adec2e1.png:Run5_e2ea4adec2e1",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/Run0_70707ee13418.png:Run0_70707ee13418"
+      ],
+      "times": [
+        0.0,
+        0.0833333358168602,
+        0.1666666716337204,
+        0.25,
+        0.3333333432674408,
+        0.4166666567325592,
+        0.5
+      ],
+      "kind": "原Prefab陣列對照",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/Run_834905a9ae2b.anim"
+    },
+    {
+      "clip": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalIdle_e1c8d17f4511.anim",
+      "binding": "",
+      "fps": 2.0,
+      "loop": true,
+      "frames": [
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle1_8e2656de773b.png:GhostHorizontalIdle1_8e2656de773b",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle2_47aea28c52f2.png:GhostHorizontalIdle2_47aea28c52f2",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle3_39d7a1190000.png:GhostHorizontalIdle3_39d7a1190000",
+        "Assets/GoatFiveLevels/04_Manor/互動元素/PNG/GhostHorizontalIdle0_a8327e5d1b50.png:GhostHorizontalIdle0_a8327e5d1b50"
+      ],
+      "times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "kind": "標準視覺序列",
+      "sameFramesAs": "Assets/GoatFiveLevels/04_Manor/互動元素/Animations/GhostHorizontalIdle_096a6751b700.anim"
+    }
+  ],
+  "newClips": [
+    {
+      "path": "Assets/GoatCaveManorUpdate/04_Manor/動畫/ManorPlatePressActivate.anim",
+      "pack": "04_Manor",
+      "fps": 12.0,
+      "duration": 0.4833333492279053,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "ManorPlateNormal",
+          "property": "m_Sprite",
+          "type": "Sprite sequence",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/04_Manor/互動元素/宅邸壓板/PNG/ManorPlateNormal.png"
+            },
+            {
+              "time": 0.10000000149011612,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/04_Manor/互動元素/宅邸壓板/PNG/ManorPlatePressed.png"
+            },
+            {
+              "time": 0.20000000298023224,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/04_Manor/互動元素/宅邸壓板/PNG/ManorPlateActive.png"
+            },
+            {
+              "time": 0.4000000059604645,
+              "value": 0.0,
+              "sprite": "Assets/GoatCaveManorUpdate/04_Manor/互動元素/宅邸壓板/PNG/ManorPlateActive.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/04_Manor/動畫/Portrait1Reveal.anim",
+      "pack": "04_Manor",
+      "fps": 12.0,
+      "duration": 0.25,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "SmallPortrait1DigitLayer",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait1DigitLayer",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait1DigitLayer",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait1DigitLayer",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/04_Manor/動畫/Portrait2Reveal.anim",
+      "pack": "04_Manor",
+      "fps": 12.0,
+      "duration": 0.25,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "SmallPortrait2DigitLayer",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait2DigitLayer",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait2DigitLayer",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait2DigitLayer",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/04_Manor/動畫/Portrait3Reveal.anim",
+      "pack": "04_Manor",
+      "fps": 12.0,
+      "duration": 0.25,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "SmallPortrait3DigitLayer",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait3DigitLayer",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait3DigitLayer",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "SmallPortrait3DigitLayer",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "Assets/GoatCaveManorUpdate/04_Manor/動畫/SakuraStarsReveal.anim",
+      "pack": "04_Manor",
+      "fps": 12.0,
+      "duration": 0.25,
+      "loop": false,
+      "bindings": [
+        {
+          "target": "Star1",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star2",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star3",
+          "property": "m_Color.a",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star1",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star1",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star1",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star2",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star2",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star2",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star3",
+          "property": "m_Color.r",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star3",
+          "property": "m_Color.g",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        },
+        {
+          "target": "Star3",
+          "property": "m_Color.b",
+          "type": "continuous scalar curve",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "sprite": ""
+            },
+            {
+              "time": 0.25,
+              "value": 1.0,
+              "sprite": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

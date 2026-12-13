@@ -1,0 +1,9 @@
+Original result:   land on frozen copy at (17.69, 1.63) from (17.69, 0.00)
+  Expected: True
+  But was:  False
+
+Preview result:   land on frozen copy at (17.69, 1.63) from (17.69, 0.00)
+  Expected: True
+  But was:  False
+
+Identical outcome; this comparison is not a claim of full-room completion.

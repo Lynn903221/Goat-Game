@@ -1,0 +1,21 @@
+{
+  "base": "67d5b3a",
+  "branch": "art/area01-foothill-preview",
+  "protectedAssetPackageFiles": 3080,
+  "changed": [],
+  "rooms": [
+    "Main_Room01",
+    "Main_Room02",
+    "Main_Room03"
+  ],
+  "sourceTextureCount": 39,
+  "playTests": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "localCommit": "be76f0945b4f63e09941e7b181951b76b82841e1",
+  "workingTreeClean": true
+}

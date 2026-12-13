@@ -1,0 +1,16 @@
+{
+  "baseline_files": 4980,
+  "changed_existing": [
+    "Assets/Area03ArtPreview/Generated/Room01_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/Room02_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/Room03_Overlay.prefab",
+    "Assets/Area03ArtPreview/Generated/PreviewLibrary.asset",
+    "Assets/Area03ArtPreview/Editor/generated-guard.json",
+    "Assets/Area03ArtPreview/Editor/TestRun.cs",
+    "Assets/Area03ArtPreview/Editor/PreviewBuilder.cs"
+  ],
+  "all_Area02_assets": "SHA256 identical",
+  "original_game_scenes_scripts_collisions_packages_settings": "SHA256 identical",
+  "Area01": "separate project untouched",
+  "previous_third_delivery": "60 SHA256 entries unchanged"
+}

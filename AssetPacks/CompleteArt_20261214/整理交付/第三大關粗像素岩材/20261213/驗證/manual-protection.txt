@@ -1,0 +1,1 @@
+No initial manual delta; material-only patch, generator guard updated

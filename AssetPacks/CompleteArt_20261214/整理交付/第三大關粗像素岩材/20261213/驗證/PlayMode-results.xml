@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="12" result="Passed" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:49:04Z" duration="11.2004797">
+  <test-suite type="TestSuite" id="1432" name="Goat Game" fullname="Goat Game" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:49:04Z" duration="11.200480" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1482" name="Area03ArtPreview.PlayTests.dll" fullname="/Users/Lynn/Documents/ChatGPT/遊戲/Goat-Game-level2-preview/Library/ScriptAssemblies/Area03ArtPreview.PlayTests.dll" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:49:04Z" duration="11.193706" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="64433" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1483" name="Area03ArtPreview" fullname="Area03ArtPreview" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:49:04Z" duration="11.192168" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1484" name="Tests" fullname="Area03ArtPreview.Tests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:49:04Z" duration="11.190987" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1462" name="Area03Tests" fullname="Area03ArtPreview.Tests.Area03Tests" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:48:57Z" duration="4.494052" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1470" name="FogInspectionDoesNotClearFogOrUnlockThePuzzle" fullname="Area03ArtPreview.Tests.Area03Tests.FogInspectionDoesNotClearFogOrUnlockThePuzzle" methodname="FogInspectionDoesNotClearFogOrUnlockThePuzzle" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="1668066508" result="Passed" start-time="2026-12-13 15:48:52Z" end-time="2026-12-13 15:48:53Z" duration="0.632070" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1469" name="InputIsolationVisualPauseAndRestoration" fullname="Area03ArtPreview.Tests.Area03Tests.InputIsolationVisualPauseAndRestoration" methodname="InputIsolationVisualPauseAndRestoration" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="1109658851" result="Passed" start-time="2026-12-13 15:48:53Z" end-time="2026-12-13 15:48:54Z" duration="0.758304" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1466" name="SixSectionsFullAuthoredRouteEightWithNewArt" fullname="Area03ArtPreview.Tests.Area03Tests.SixSectionsFullAuthoredRouteEightWithNewArt" methodname="SixSectionsFullAuthoredRouteEightWithNewArt" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="731835922" result="Passed" start-time="2026-12-13 15:48:54Z" end-time="2026-12-13 15:48:54Z" duration="0.435522" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Cave route 2 simulated 41.96s, collected 2/2
+]]></output>
+            </test-case>
+            <test-case id="1467" name="SixSectionsFullAuthoredRouteNineWithNewArt" fullname="Area03ArtPreview.Tests.Area03Tests.SixSectionsFullAuthoredRouteNineWithNewArt" methodname="SixSectionsFullAuthoredRouteNineWithNewArt" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="651421732" result="Passed" start-time="2026-12-13 15:48:54Z" end-time="2026-12-13 15:48:55Z" duration="0.439049" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Cave route 3 simulated 54.64s, collected 4/4
+]]></output>
+            </test-case>
+            <test-case id="1465" name="SixSectionsFullAuthoredRouteSevenWithNewArt" fullname="Area03ArtPreview.Tests.Area03Tests.SixSectionsFullAuthoredRouteSevenWithNewArt" methodname="SixSectionsFullAuthoredRouteSevenWithNewArt" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="963416973" result="Passed" start-time="2026-12-13 15:48:55Z" end-time="2026-12-13 15:48:55Z" duration="0.410820" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Cave route 1 simulated 30.28s, collected 4/4
+]]></output>
+            </test-case>
+            <test-case id="1464" name="StateBindingsFollowRestoreWithoutChangingHistoryOrSolids" fullname="Area03ArtPreview.Tests.Area03Tests.StateBindingsFollowRestoreWithoutChangingHistoryOrSolids" methodname="StateBindingsFollowRestoreWithoutChangingHistoryOrSolids" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="1326649474" result="Passed" start-time="2026-12-13 15:48:55Z" end-time="2026-12-13 15:48:56Z" duration="0.497520" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1468" name="SunstoneReverseDeliveryWithNewArt" fullname="Area03ArtPreview.Tests.Area03Tests.SunstoneReverseDeliveryWithNewArt" methodname="SunstoneReverseDeliveryWithNewArt" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="2009132074" result="Passed" start-time="2026-12-13 15:48:56Z" end-time="2026-12-13 15:48:56Z" duration="0.187734" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1463" name="ThreeActualRoomsSixSectionWaypointsAndUniqueBindings" fullname="Area03ArtPreview.Tests.Area03Tests.ThreeActualRoomsSixSectionWaypointsAndUniqueBindings" methodname="ThreeActualRoomsSixSectionWaypointsAndUniqueBindings" classname="Area03ArtPreview.Tests.Area03Tests" runstate="Runnable" seed="735335644" result="Passed" start-time="2026-12-13 15:48:56Z" end-time="2026-12-13 15:48:57Z" duration="1.120722" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1471" name="CoarseRockTests" fullname="Area03ArtPreview.Tests.CoarseRockTests" classname="Area03ArtPreview.Tests.CoarseRockTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 15:48:57Z" end-time="2026-12-13 15:49:03Z" duration="6.510675" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1473" name="AllThreeStrataAlphaAndRoofSilhouettesMatchPreviousVersionExactly" fullname="Area03ArtPreview.Tests.CoarseRockTests.AllThreeStrataAlphaAndRoofSilhouettesMatchPreviousVersionExactly" methodname="AllThreeStrataAlphaAndRoofSilhouettesMatchPreviousVersionExactly" classname="Area03ArtPreview.Tests.CoarseRockTests" runstate="Runnable" seed="131687598" result="Passed" start-time="2026-12-13 15:48:57Z" end-time="2026-12-13 15:49:03Z" duration="6.448616" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1474" name="ReplacementSpritesKeepEveryExistingTerrainRendererBounds" fullname="Area03ArtPreview.Tests.CoarseRockTests.ReplacementSpritesKeepEveryExistingTerrainRendererBounds" methodname="ReplacementSpritesKeepEveryExistingTerrainRendererBounds" classname="Area03ArtPreview.Tests.CoarseRockTests" runstate="Runnable" seed="807579079" result="Passed" start-time="2026-12-13 15:49:03Z" end-time="2026-12-13 15:49:03Z" duration="0.008611" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1472" name="SixVariantsShareXYEdgesAndStableDistributionHasNoAdjacentRepeats" fullname="Area03ArtPreview.Tests.CoarseRockTests.SixVariantsShareXYEdgesAndStableDistributionHasNoAdjacentRepeats" methodname="SixVariantsShareXYEdgesAndStableDistributionHasNoAdjacentRepeats" classname="Area03ArtPreview.Tests.CoarseRockTests" runstate="Runnable" seed="897703728" result="Passed" start-time="2026-12-13 15:49:03Z" end-time="2026-12-13 15:49:03Z" duration="0.047807" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1480" name="RockStrataTests" fullname="Area03ArtPreview.Tests.RockStrataTests" classname="Area03ArtPreview.Tests.RockStrataTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-13 15:49:03Z" end-time="2026-12-13 15:49:04Z" duration="0.184146" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1481" name="ActualRouteAndEveryShelfHeadSpaceRemainClearInThreeJoinedStrata" fullname="Area03ArtPreview.Tests.RockStrataTests.ActualRouteAndEveryShelfHeadSpaceRemainClearInThreeJoinedStrata" methodname="ActualRouteAndEveryShelfHeadSpaceRemainClearInThreeJoinedStrata" classname="Area03ArtPreview.Tests.RockStrataTests" runstate="Runnable" seed="1537464854" result="Passed" start-time="2026-12-13 15:49:03Z" end-time="2026-12-13 15:49:04Z" duration="0.150636" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/Lynn/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

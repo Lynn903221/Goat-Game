@@ -1,0 +1,3478 @@
+{
+  "entries": [
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sources/Rocks.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 527121,
+      "sha256": "457c728aa01ab86a8eb274b4460b6f82f5633cc522c2db8caea65ee2bf7809e8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sources/Crystals.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 924072,
+      "sha256": "9f85c56c59b6a896315eb1060c8a0a365a7872d2c891c1c722195f63e48501bf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sources/Living.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1155743,
+      "sha256": "6e9f9ef42965b81bb9f7fe3c318245d749c0c9ed0fff5a52785d5bb0960708f3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sources/Bats.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1231999,
+      "sha256": "04a90bbbf74df0396328fce4fb40aba2668b4caa5de5cec8090f4d841f2f8c85"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sources/Breakables.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 992874,
+      "sha256": "c135787cab0e85f2b8eebade200cbe277bbdb60324abe661dd549cafcc954d68"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatFlightOut.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7506,
+      "sha256": "f5206a2a7e57694f64b157282a189d9acf6f86df05c0908e1b5cbfc086ef4c0f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CeilingTile.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 2361,
+      "sha256": "d025fe6cee55b086bc946b995a93bfee7516dacbd02e11f013e70c8c122f06d9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalactiteShortBroad.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3078,
+      "sha256": "442959bd4a007ff53238b5ae320ab28b24f178a668d101099178bdee9d186375"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/FallingStalactiteWhole.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3147,
+      "sha256": "fdac6121e4d61fa210154f9129aa595ffb6280ec7527f703d7bb23bdd6b4b233"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatAwake.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4140,
+      "sha256": "c7da553121347f94be0f1a707b69533ddc3515e432947f1f2a70c70bd052979a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CavePlatformCrackedSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4896,
+      "sha256": "0756c6d549611c3427dcbf604f408b78d0724e7594d2264103882e9025d3e02b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/ColumnFull.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6765,
+      "sha256": "22bf342e82bee5f982fd0f114ff191081b2ffe48f2e8df839c503dbcbd43bf1b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/MushroomNormal.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7002,
+      "sha256": "a5bb1e9f1cf1e86f3903092a4c6617d4f84e55387aa5e0ff88402e9ba4ff70f6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatHanging.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3012,
+      "sha256": "4e189cc582554dca890a76b362cab61594a838d86f1318d9689208265d48578a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/WallSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7192,
+      "sha256": "53e83297f225af04739ff3099a4273370c3c74968c0a1ceae015a135d5a1803c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalactiteLongThin.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3347,
+      "sha256": "1ab0307c5623bdd46afe93334adddf01fc457687b6a3776b7cef7e3b6e04637b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatFlightUp.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7845,
+      "sha256": "a5c4f0163b1a1eb7cf354e3d9fe151e3a3cd8a9cb650c9e153a26de98228a92f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/MushroomBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7254,
+      "sha256": "03afe75b0e5cf4985e71a984444a0ccfa14f215cdd5a0be1c94b138c564377a4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BoulderCracked.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 5621,
+      "sha256": "73a5336834570d425bf0ecc2bdacc41a610d2a597b535f3f29c9559654232cd0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StandCrystalSingleWide.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 5472,
+      "sha256": "93e1f059fe40d3c8c3b302d54365b18a63c7f221fbddf572c8193f79e88e26de"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalactiteShortThin.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1797,
+      "sha256": "57d47615f01988e356d7f8248f36df52ae54bac1f1a69ed211e992f8b731a844"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/DecorCrystalVioletLarge.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7387,
+      "sha256": "dd8195af393cb08da006368f535fce1f374a9f3be04842c3e60147cfd255a559"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StandCrystalClusterWide.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7898,
+      "sha256": "a43d6423b2231fdf1e7fe63ed282a652d3b1a7ab39958656c434250951abcc89"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalactiteLongBroad.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6004,
+      "sha256": "b2559f0e9362fcc7cf72361b8417304ce19ea071cb84880c5cdfc429c55238cd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/ColumnShaft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 2160,
+      "sha256": "b1e6afc89a075e10a4c3ed17920db1a948f8eea98bbe97c1ec149bad29a341db"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/WallTile.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 2162,
+      "sha256": "af660c6c0ce60cb35c15273e31543b2b6b9de1b130fba3e57075210f45f54881"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/MushroomCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 5723,
+      "sha256": "a607fa96ae928c1fcf40b2fb85ed70183a9b4be76a0699d09a0f8d2d20d8e142"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StandCrystalSingle.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4076,
+      "sha256": "04374b5f201cd62869e07b4d64fcdcfddc4f83e7612cb1486b0e8f649c53d249"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/MushroomRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7773,
+      "sha256": "33870ef481c0bff0eaeb2b39b6c25a5f0474e8cd16daec144432bb421af5e7a0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatFlightHalf.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7727,
+      "sha256": "61c612b096f54d4025a7d7cc0252f5228bcab3f45c5de6cbf62fcd0fa01e28b7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/DecorCrystalTealVariant.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3350,
+      "sha256": "1341abf4f5ddcdbcbaa34ea982cd60672f79157a6e997c8505511dff2c8c1418"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CeilingSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7770,
+      "sha256": "2f47ef9c6ab636acb68f836161bc33e5d684bd6abdb9d7cc98abf0119a08824c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BoulderWhole.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 5047,
+      "sha256": "4525173ecc07acda37cc78c260e2a034ac4adf5799a9c8b5f51dc311a976cc17"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CavePlatformShards.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "易碎地板原版，正式三階段採Revision",
+      "bytes": 5746,
+      "sha256": "cb33173e117e8eddf1e3910cacaa114ff1d8497f03ca87962b7a5525b80391fe"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalagmiteTallBroad.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7426,
+      "sha256": "ab5a831281e2d2bf583884968921a48a723a869da26f0abf4ca5cbb1f75af74d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalagmiteShortBroad.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3595,
+      "sha256": "f67c11e6c71b32bf323128615b493d4c62d71723f8628ea0c6969d1928dd7f7a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalagmiteTallThin.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4097,
+      "sha256": "3741f6c4cc5dff8ec241fb514223cc248cfd4bef292ac31210a70ca1fb16818d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CavePlatformWhole.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "易碎地板原版，正式三階段採Revision",
+      "bytes": 4749,
+      "sha256": "f0c3c07a97e98eaf9cac1f688f480d1b23118306b42710eb610a7d0caf1a4c2e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/ColumnShaftSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3923,
+      "sha256": "0177daca27e1ee5c25303094d70ef7685f622d292aae5bc44874f5d697a9520a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BoulderShards.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 5753,
+      "sha256": "050b03130b3560fa6eedc9fd6ecd86cfa02a79c414d0aaf249d88997d79ac324"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/FallingStalactiteShards.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4404,
+      "sha256": "46764ec91220ed72ab5c55e1284b1507ead37975c17bfe897bce104364506e37"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/DecorCrystalBlueLarge.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 8013,
+      "sha256": "da0af4b3b4c87997ad39c8234ef4ee64a825262d360bd8f7e5ed35bf67789756"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/BatFlightDown.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7814,
+      "sha256": "855b10d4121e79886d52ab14f5220925c14008a19a3d7ceeacc4917d07fd8b35"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/ColumnBrokenBase.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6073,
+      "sha256": "ea441e94edd6a1186486d8e0cbe84a69b9c211ff719e9fae6249ebd70e75567c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/ColumnBrokenTop.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6219,
+      "sha256": "00f5fc1c830b1926936df7d97bbf554b696b1fe527fba9ed4d6bcf6c745bfcf8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/FallingStalactiteCracked.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3453,
+      "sha256": "6b79fab0e3c0a8538f9c3a95e1feeb09d9719477a6d2f0af9a5040d8b9547e72"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/GroundSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7192,
+      "sha256": "8f3fa69cf2e5c890ab03f66c967529a76f336d1612147f4ca530fd151c4b4284"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StandCrystalCluster.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7071,
+      "sha256": "aaf5c7d1e439578d129686730b63a851c52ab9b4d4f16d130a511ea15fbd3820"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/GroundTile.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 2232,
+      "sha256": "9ce0cf1b01bd91b1005ac3ada764cb6642630b2434491502993747abbbc4bf00"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/StalagmiteShortThin.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2021,
+      "sha256": "8da27d2cb1266a656c3127149565b1262c38d2b1c10d0b53c1ceb22ba915c204"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/DecorCrystalTealSmall.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 3476,
+      "sha256": "a36cc578015d68d37b3b3571a40a62e0bbcf27147d7ea5e08ade1435accd4e62"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CavePlatformWholeSource.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 4729,
+      "sha256": "0aaa68e2d7da16032bf78726b8136d68a93d94c8ea7d19639b2e1b895bad2191"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Sprites/CavePlatformCracked.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "易碎地板原版，正式三階段採Revision",
+      "bytes": 4804,
+      "sha256": "814dbc36fbfaab86da68cce9fdea350523fa52d1e9d5c90225614ea593154449"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sources/Mushrooms.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1358546,
+      "sha256": "e94dbf8942ba24f877e4b89d2e0b9a4bf0d7e7d0f241e3eff7a63646294538e7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sources/MossStates.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 538224,
+      "sha256": "62d9127fa8db6aedd88513be057329f70c1c3d3751745da810d2a7f2cf827a0d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sources/WaterMaterials.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1209258,
+      "sha256": "53eb7d98176f6608beb21586f7a5a936d8b04762d0beaeacb8046386578629e7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sources/StoneVariants.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 464357,
+      "sha256": "c7a5a6e95fd1a8cbdcb9c28d249c6ee40525246f482fc4997afd1d7bebabdd2b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C5Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "019f4ae5c2a3fed4d96b90f81d1b201ad26ad7584d411c4193be3aed674adcf2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSWSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 218,
+      "sha256": "fd3f9f24522516bd5e0f60b9442dadab13706b896442f639f7ec37f278faf35c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorFragment1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 258,
+      "sha256": "6d31391dfa81a8daf74a5bc95dca917f60de398cebaaffa7fc58420f849b15ab"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C12Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "9b393c4bc91aa0bd707c13f421dadc9ae0dd6548d5f13eece0575b7bc10310d3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B12_C2Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "af3263bca280ff00601a19aa3835b6b1a9451d268bd444741a592d76fec511fd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C11Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 227,
+      "sha256": "e1665e31bccddfae2f563d2fa1615282d45e28fb87f590e899dd5f12a06d5360"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C3Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "46f36c0a3f668ed7aa0cb22923f4fbbf36145aa97a558f3313dddafb82127213"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C9Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 349,
+      "sha256": "bce55f50e609f916ca29de0edd475ae13d3afe4a3b05417aa8b4c0f0ca1da6d3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C3Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "b509c24336b5eb67718a3d56fd640af6e5ad35d2acfa373824c41b3e6cdd461b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C11Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "526b671c31a770ee7d2bc830c49a614c0b374f2ecbe47199e99c52219e21604d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WaterReflectionStreak.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 133,
+      "sha256": "bd0b0d78c9d6025fb3917a35690a467e6f097c209346f58ff194551aaaa63533"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B12_C2Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 232,
+      "sha256": "db038af82d7839aafb689b5f67e0a8eda68ce49c376d26de4c81f705fe00b913"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FallWarning.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 630,
+      "sha256": "2b4effe2c89b9d5c8233f2d3fa826a6739ba4ee4e0147251130480cea89a6a3a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WetGlint.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 185,
+      "sha256": "0027e7730431d8248dad063793a51f8a6a69e99e8f03aae043e48d690df38488"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C12Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "78db8c2624870904efe6b742756f8096d9b5638b298dc1ffd001d0525b69881c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorFragment0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 312,
+      "sha256": "a3fc12834e62f25221e48d9e1c4f6c5e1d6ccc4fec1a2a957decb0dddd6bf00a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSWSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "96a3ae6177b8881daf8efbf91b8edf1de082eab2ca40f9b06b400e223ab20c98"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C5Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "b41a453942ba20e3c33665009112b789059d0207aabbc7be31819b7ac6dd4752"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MossPressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 190,
+      "sha256": "3da81ad1b413508976efa7f4b46c01b4c18778f19b91625476a59e60b4559e46"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C3Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 341,
+      "sha256": "6c773e0c2bfb6c001a625a511e9467d15d55a6e43b78bcd442a1d8a88014025a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/SlideTraceRight.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 187,
+      "sha256": "a67aad8c4644dc432348ebd2dbe75b15528be8acb5d87166392bfcbce2629f86"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushVerticalRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1391,
+      "sha256": "e25947f7e3f5dadc5fc8bffa1cfd6e224407f619572492651fc7fe476881de2f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C5Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "457732890edf0091806955cfc2d5b321cdab23a7290487c01eb1f6b2a8a13f02"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C13Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 354,
+      "sha256": "19c5752bd0919d6a639ce9d3f3ab5c1653a3fbfa4a728938b891e18970617a59"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorFragment2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 205,
+      "sha256": "c5eda780dd03ee09285965df94230b7a92bf267d4588dff7030123e77a964cb3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C12Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 337,
+      "sha256": "df3d71ac56d45ca66c2891bb24567cb13b0f642702bac8dac28a31d7fdcaa187"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSWSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "a34d8636d1b622f0cc9702eb25597bcc6f61139b7527f9b29e1b701132df9ab8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C12Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 209,
+      "sha256": "11af43ff8c38832b59ed8739a7e4dc9a3b13bc0f16de8d30b906eaf34a689592"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalactiteTiny.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 259,
+      "sha256": "d2cc8c2c06e2d5d091ce1b007cc262550384889e3bfc565b0e795d6ff474e2c3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B12_C2Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 233,
+      "sha256": "26e173149b9eb42d4daec92b599fa06558729c7e3e067d72ac917070de275149"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C11Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "3d9eeaab28019367e75fc7dabec2e7a21a2e8d43b41454cf63fa684dcb140e5c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C3Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "b0035d5fde6152c8ccdf216d2071716d86d32a2d4a17bf2e3e72d4e1b11c1da6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalactiteTwin.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 542,
+      "sha256": "24e5709c01853b92956ee35864dba55d3b843b304fd5c078105e7d276695e774"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalagmiteLarge.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 728,
+      "sha256": "e3a0201074cb690d0b419413d66c0a02b97d4c1ed179958dd83494f33df5677d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C3Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "4227a58b0e3ebaac43ec5f1749d97f4f3c34415178c1234a6c7501618ec832ab"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C11Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "9e87b4ee1a3217dac0a641651aacf99579e887404ddb27cea44b3eacaf655598"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B12_C2Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "522a962aabae1e748834fe89209aea91081a24e660db4f48b138c1bb930829e3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C12Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "203eddd7260e31e77d0c4ba8415c6780c8e981a52a389df2151fab4252be5d0f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushNormal.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1273,
+      "sha256": "fb5f1fbcb4ca1ffd4145430bdf71f557c1d96d88a31941309df21ab0c60d1dbc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSWSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "7005b1b0618eff348976c8b4262bcfa048acc471d4bdf505ef8e802656c5329b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorFragment3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 352,
+      "sha256": "a774fbb95d8e7a05d38c344177153fbd2391807eea5bd34cb5900efb1819942f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C5Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "ff9074d63ee6246ec737e19476d43f049410eb4b4ff545dccf6e1b89219caa33"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeLeftBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1780,
+      "sha256": "02b7b0cd4e7192a6adb1c7820a91a8319a6fa2e1bdb7bf54bc5d2c450e55ce84"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C14Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "9c18d53bd65f1fafa3afb50b03fbd053dae3377def5bc9931905b5c526cf826c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C9Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "43b1c3ac42a8f6e9eb5a57e3de07232b92434e413c55399c189358adc91acbc0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNESurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "9f9ee003bdd5757e477fb43ab8e4591e20f291b7506a9ef66cb310f15d2dd4ce"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNESurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 208,
+      "sha256": "ca810772c616a9204daba82a8e61b5addcc98096ea0afd1f7ace42893bcde8fc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C9Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "665d6c98b6d0c329c9501edf68be1fceecb697348578f454d834a18f36a5cb68"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C14Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 228,
+      "sha256": "eb93f3e8e08841e370f35e94235b534fb17e2feb9b550854eea14109113159d3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C1Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 341,
+      "sha256": "223be7e804fc5b0ee066dc426aa4f3d28471232c413e12c79974571f38dc9d38"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorFragment4.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 296,
+      "sha256": "bb6c25a34b5fc5c990637e5fd785a5f9be03d1be189c93e005789b9330b9da67"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C14Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 228,
+      "sha256": "9ed46eee233f03f6b62b17e6f7a1088fc4adb2b9189691206803d0dbc8cc7fea"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C9Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "a8cfc8e03109d78ad6bceac1cac23d5f216ad342e087e035923c8a8c4ff7701b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/ImpactChunks.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 614,
+      "sha256": "1b7c04a1390e994fd2ff7e14e9da486602164e999c9e6bbd8ef468892b56a068"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNESurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "77bb3c1a62b9cefec915438c81665d12d0e1f6bdeb5f8cf15b3fa12128396d22"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeRightCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1032,
+      "sha256": "407fbd222c37a178a644fa7fd4e58e84e82c991ea3d69b15213d9ebcf7134ef4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToSouthShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 350,
+      "sha256": "1a8d50aece36b29a9984ac070bf31d7e0ec3caf13fd1b4123bd0cae82d3a7ca2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C12Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 349,
+      "sha256": "3ce05b2b43dac82ebd10824f842498206e10dc54b7480728e3733aca998ca5cb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNESurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "1fd38b0944d6421012014a937ffb0a99cfe32427416935b0c2ef0123fb36a449"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C9Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 214,
+      "sha256": "62865113069b31d8846cd53013445bd2c2f467419ba78a6c7dfc7ca07f4c9d16"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C14Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "e68f24c7ebe7656a8b93ce0d277ab62862ada21366c725f71c6791f9ae56d375"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSWShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 333,
+      "sha256": "067debef1ddbc5d74826f4d605ca6a6b183bd0ab615f9f7d2ac258487e4fdca4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B12_C2Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 364,
+      "sha256": "32c1e81819af4e4edfdc1ccdf82d7614421e263b759fad4f9ae1c7f6867f3b62"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/SlideTraceLeft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 250,
+      "sha256": "b1b372e7a24384e3c64751aa81f9ca4de81c62012568e69965a2f8a49574dbaa"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNEShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 347,
+      "sha256": "7715263c186f5bf271cf201884a626d1d2256d1a6de5875376bcf7d47ac8b381"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToSouthSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "371797b4b1a353cbefb83361f372d3d27c41bd6fa7382470e51450c6e19f143e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeEastSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "c4802b1c1d23220138c3eb61ad0185808dd1c31a68776e5b245b4b99f3457c6c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_CenterSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 209,
+      "sha256": "cb36df540fd0a71a95d10eed57941d702c805ab9ab489c475585098c3544c50e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSWSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "d5129f2d1422726ea49d5e35e3cbf0811a401375eb902f3e64175f42f49113dd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToNorthSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 230,
+      "sha256": "ed41521666398013a130556eab553ca0496f1b3098a9ae42e23f764a7422cd3d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C9Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "2566c4a65a8461f5bdba57ea6b2dccd9b04d8aea424553fc343d7932d5d90d1f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToWestSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "e2dc9283b9980bc8013fa03a8bbb69741a4ea769c564e8c85bdf2e0da5b4415f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C3Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "13d216e07ab41e2da01c333f30c7d8d2083859facd22d9d59a3195c9cc403952"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C3Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "aa5dcf0b80dddfe4a18813199298d526387afab0b61b9d9f3764181bf230a06f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToWestSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 227,
+      "sha256": "d7b3a8d92d45f56191f435322a0e4123677b8e8b70da99477072e3bb15dac226"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C9Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "b3f0131288bf1a1a6cc6a395fff7534603b545ce4351deae39e8d9714fe99eb5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToNorthSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 228,
+      "sha256": "65e3dc9015b8d2cde059f1aa27453f16105a7dd9427d86363ee2fcbfd954f5dc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSWSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "61195c9a861be1a4735ae4b36bc0a27c026ff8c6e47737e07da390848968f908"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_CenterSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 208,
+      "sha256": "d78740f86061b95f270ed4d697b9228a176570a51424990d75cefbd778e07125"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeEastSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "2a212813260864645f1d133ad281823710d68ca1f965d9787a3f5e360f530c53"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalagmiteNeedle.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 464,
+      "sha256": "a70ae0048d3603a20d59f620812a2e8b22755ee4c8287767c387204629d208b3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToSouthSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 235,
+      "sha256": "7c99d7e82c09bf658c832d81bf8897eb260c1855dfc6ac631f6b48b31d970308"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToSouthSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 227,
+      "sha256": "5633920f0837c3e11c77f0cf47df854adf6816c712e3d55b1ea1589cf34738a9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeEastSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "ea4afe13eb75c9efe8496c1d08c08f5556e9dca2ea6dfa7e34c4cb7b371e056f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_CenterSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 207,
+      "sha256": "12c694085a2517eeee9f91c3b3e5170a2029f8a9094f6038dcd3e931fe45112e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSWSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "2e9fb906dacca2fc779389544a2734b8e9af136eb5b9d6f9ac72acf53a733775"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToNorthSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "bc6b599f2f9229a846326ae0f658f632b0efb2a3c195a95908d723999cdcfd3f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C9Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "b2e5d0e935ad5338bf5d1725d95dc2c38172a56e736ea85d41343cbc3ee98cbf"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToWestSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "44b333c894bdb7617e15bf6e94f6ecfe46d2a83ae50abca3bcc726dda1f27c44"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C3Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "de0f3f6cda09cc0e40a9998b122e7b3f7ae243cc5a5d0b836194171f25741d9f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorIntact.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 778,
+      "sha256": "7a9b04e320056a1a9136ec62a743a4edda17ebc994a04e56e8a81bf0d412f408"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C3Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "62a123e9c4ffe0e5195bbe31c8bc933db2f8fe7d9fb48eda7c985175ca006017"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToWestSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "5a1472fe496a5b3e12c5f3d25132a1c0895187b7b81605254f7b14c19583796a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeLeftRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1686,
+      "sha256": "d0339bb685875ebaf649cebbf04290ce87557a3c1b17583ca84b8834f1984c09"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C9Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "617d623f5f4eed4255f3477be8484b968446e4963edb558fed9f142a44f04190"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToNorthSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 234,
+      "sha256": "13ec8cb6cf5d69206abac3de35645cd61d663ec4dbe4d3cf0c58294ee790a74d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSWSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "c067c8ee1af1f92fc08afc5b21856205f9860de74324b159ee1e4d68d58c3e1a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_CenterSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "39784808deb2bcb2d1ea623ae4305160da7a63e35b86bff6113e9928f172cfab"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeEastSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "ae70514ee25feb280a9b5db20a23f4c51e0414ecfa4770da505865e2dc5be7da"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToSouthSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "ccffb813206dd15eede814f0dadaaf1efd7df75cbf4202964d02fba3e7716dd2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B9_C4Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 339,
+      "sha256": "d228d96676edd84df49d8d7d4cba11902df9958f96ecb33489d28f4130a8a73c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C6Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "692828aa977031a41da760db721ca2a30ad31753bdb4658f7995e57e36c10a63"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_IsolatedSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 244,
+      "sha256": "a30d904a677b7b09a64bf362bfca8cb1e2de70777bb99425f13ef8d611800650"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C6Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "1989213036706930a2b9f8ca9a4bfb9d5e477b9cea1f4019541ae381ba54c0c0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C12Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "8b1b4ec58349ab036948be93691b5cf8876e4fa2272592c6ef91aa00d3fbad56"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNESurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "a4a085b74877f73f59ae682011af3b885d9b79b84cbbbb627134ee2d70bcc5c7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C1Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 334,
+      "sha256": "9bd33465cab7bddd6596c9ed5b16e2dc2925795aa427e6e70e4562827ae34ac3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelVerticalShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 329,
+      "sha256": "c964d134b151acd1cb604febdce737c06697d10086203b530f0f721cbc8bdb6f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNESurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "94b08553ab83dbf1915fe5b86793ea0614c192c85fe87804469c797d4230fb3f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C12Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "c7179f7535097dc918a023870f5ec9a8bb7327453876b842c7b05f81d8d08af3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WaterShoreMaterial.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 352,
+      "sha256": "41095e67853380733f39bec908abfef379279277537eacb4ac4bea1051236cba"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C6Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 340,
+      "sha256": "bced164b8cab0a4cde2c1352e7aee5b78eb44766b97dc9ca39db1596f9a9397f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C6Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "759fd1816c5ffd7116ccce88c1acf1c8d482107735bd74511d1c81b7914a33c7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_IsolatedSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 233,
+      "sha256": "48d6150360f8b7e9975d07a1b4e52fd5c484af98836080f6216e60651eb16540"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C6Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "96a7095ef9258da99364c71c65a988d2551d400386418ae7e7ac4d1d4a9aa546"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MossSlideRight.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 230,
+      "sha256": "60d19eea8f4efd7a177f4aec6a1b3c0ae73ebedc0df156b6c4888211c1bf5e1e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorCrackOverlay.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 333,
+      "sha256": "b368687f2a6a4d99d1178095362d0367d3444d9c031383a04917499cceec12f6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSEShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 325,
+      "sha256": "d5b901649e6b94519aafc303fc463a30f600881cb9d1d2ff7b44be71529a617b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C5Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 340,
+      "sha256": "2eb32d8f555bca39080077a4b0b4f8fbd0d635ca7a408254daeb748adba51bde"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_IsolatedSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 237,
+      "sha256": "7bda03e3961bcb72068d2dcd9972c13f90c823606e3409293ed5c6f26937ccb5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C6Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "54bce3f4b40225616344ee4f62a780f58744e6d0709f05c6529a7a21a9c7fa27"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C6Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "28b2895f3f9fb64148f9879d0539a2a2105bbe608841567e73614acfaf538090"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C14Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 349,
+      "sha256": "02fab986a73367ed63dc65651de5dd08fad9fba7f4473cea496c97aebf4abdcc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C15Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 361,
+      "sha256": "563b416975ff7e1a25e3ee5a49a05dfb808cc368686b9b3bbd932a198f0e744a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNWShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 333,
+      "sha256": "1fdf95d1efd31a295fef9f20e4edf9f44046d80e7c8f26093c5b0e32936ec71c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C12Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "3ba88c367e10294021cc10e38f381d845006dc33c8d8810c16bd325a60de8279"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNESurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "401f65cc4eacae377ad006b20e24743e9a8c9f36dcb95473b58d6f109b6e2da5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/ImpactDust.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 307,
+      "sha256": "f7240ac8dd6e7e3ab27ba83f8b50a51dd02a872bc9cf4fe6de6cbefd5466d73d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNESurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "60a6b0d6c667bb4cbe55a6c0a17432ccde94c56a9efaea5d6d518eede8f6f038"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C12Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "df9568c3eb3fa95c75314bc6cb78a0c8cee7341ac1f5cb9578f0897b041730da"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeSouthShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 327,
+      "sha256": "8a98bec98553ebad8f0a8a0a10d01adb961624ce0c649e8c984499ed0a391ffc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WetDroplets.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 178,
+      "sha256": "c0d0246c975e8d6b4bad6eb25e4f582a2c8e7355c28b025c6bf9ae336fe6ed84"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B3_C8Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 362,
+      "sha256": "4456ec2069d94a53de21e105aa6d76e6e551598b7e35b58f29f8a018c1964373"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalactiteNeedle.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 384,
+      "sha256": "33b531a63e64a8d6136dded18e60d09b05b4d51f0fa92773d67a56ca1803a031"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MossSlideLeft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 222,
+      "sha256": "6e4eca63dd767a75f90355d92b4d4409bf5e3323688e1e92e6018633b9d4d9c5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C6Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "87586e8c712729b073be2ed08cfaf7f54ebdb77f5c61a42232cbc9a13f7006ea"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C6Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "0ae80cb9fc625cf22aa5d299762d4f5718f8d0e3babe77882ab09b08233ad4d1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_IsolatedSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 244,
+      "sha256": "eb8abe8784095ff7a8f730d0b1d230aa56510ba13fa9e0fc267b71718ffe1f8d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_CenterShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 318,
+      "sha256": "e19345cef5d3a359a09573f9a4a76c546d0e0c78a763319e84e2b12de27ad3dc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeRightBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1373,
+      "sha256": "8e13728c036df50a8ed5bd7fcd646d8d95dde954a79c49502aa88935cd76a880"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B9_C4Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "972704d27a3429346a2e8329ad4a86c493f97eca8f4b64ae87a7ca91fbbf2ca2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C4Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "88123747593b3d4f195d48e9c461be45d138fbc68e3fb166d6d7dd060a0bd758"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToEastSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 234,
+      "sha256": "c2a5c9ac52a791b84eb4fcf9264594b8b925c6cd2290446fa8a5dbcb9c45aa81"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallRightBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1488,
+      "sha256": "d0643c3582019cd9b48de0fede93884d2da63a0e0618c6a6c5ea41ab29e4695b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeWestSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "7052ebb87a8e04969eaf979b9b520bf20b4075e83e6d533abb46cfe62c0629e6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FallSpeedStreaks.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 172,
+      "sha256": "10fac9c04e55ba209286bc9a1d57a2384d3fbcc4025753d0731b9dcfdc9f4767"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WetShoreGlint.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 159,
+      "sha256": "dececadb384d906996b229f77b41042ddac24d05dc6ec0776b522abacc8a94af"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushVerticalBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1473,
+      "sha256": "52d590105759cb7a19c9bab5c5188a46d2a08903d6f40f2a3dfa4bb14e455c54"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSESurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "ffc4b9032bd775f5d05efd512f4382a2b6caff00ea643b0d18ed9c9314764066"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/SettledChunks.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 428,
+      "sha256": "e71ada4d5db8a38048ea1d3219b91cbcc590882f2936b29d7d57c4ba1b86549d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C15Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "417ef9c7ac24cde96e536b7457e0ab489b615719db23f420e604c093e5e2f33d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C15Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 229,
+      "sha256": "9f559199a73acd3894d23d05945d2215f6ac512e8816439d372c04260df44d7f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSESurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 218,
+      "sha256": "1d34812a7b14b8c65487a7b17ae11aaf5b773e75f854361758d74c7e177bbce0"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorBroken.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 986,
+      "sha256": "73473a7dc7f27af99e5f01d49fb10b2970a01ad199dd38d939ef4c04c1c76538"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeWestSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "8390b075b09dd21fd54c7db2a87a0eb0a2890e9e3f80f8a918bb215547754122"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNEShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 331,
+      "sha256": "e174bbf55c7e1efd5d0a9d129a59c795f1564f2d72d9126488eecf23c7ba59c4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalagmiteCluster.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 558,
+      "sha256": "52b2e1bb36b490c1d96539261f6c5d68fa01669d0386976bcbe84c971486ee17"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToEastSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "b0e9219e53afda25505d36b2fead5ba4ce3de5abb010bedbd486233e00263014"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C4Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "11b60413ef2947cfda2f82b1423880d0e9fc8fec294f23a960749f9a867bcbf5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B9_C4Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 214,
+      "sha256": "fccc137c360a307ec9dccf49806695dd0063e2d2abf5fd545335a5a50c6c003b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSWShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 353,
+      "sha256": "427dbadbd7ecda0a172d6cf6900740fd48c3ddb50826121cf68f3a6cfaa0d7a1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C4Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "2041d7d5d235a3117f0f9168fb4c87c39abeb04c242c342cfdb8800f75e4dca7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B9_C4Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 218,
+      "sha256": "112eb09cc436a1313e283b7a570e74f049c82f856b41e8400add3d3a31b2aca1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToEastSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "9d927b70063462ae20f3d5705b4c2af38ad07594c2552199a423869910fb5893"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeWestSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "199466936962eb9a182e946ff4256a35ad5b1485a555b85a5121e89def787b61"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalactiteLarge.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 727,
+      "sha256": "527122addaf2b2d10c2286512ea665eeed8b5c36925286b10c5d7e1a94811201"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSESurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "97273c8f9012722c4e779d57cc580d6a48bb0e6bd7372c169a3e1a3f75ef4097"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C15Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 227,
+      "sha256": "ce18b5e12e08a1dfaf5dc37acdf6a383802c0df151c6e103d10d332c4bdb3843"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C15Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 232,
+      "sha256": "c3a74476f1e7a1c3d8719e24aa06688f31ba3a098223455ca8a19b1240cdeab9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FallHanging.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 619,
+      "sha256": "4fdaf04a0180fbc2305d8fb4fcf35f9fced91a59272c3d97bd1e05838af9cc32"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSESurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "48e5c7e335148e686bf9b10492b93b2642c7b191b3cb24f93ede89f5d5ef0ff6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C2Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 341,
+      "sha256": "f5b237ae6fd3332333bbcfab727e2c2bedb9720d79e9436fdae25bc560d7e354"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeWestSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "12f0861620bcb42a1329eb607a99891829ce72c15219647120651d5dccfc388c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C3Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 350,
+      "sha256": "6066362fb70f68fdd0cfcc7dd5c65db8bfcadfbe54e4d8ee01cb8ea91b310bdd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToEastSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 234,
+      "sha256": "aac2d8fdd2d0abfe09c9200d7ebec805d741ed2ca5a0028ddf5da7782b67309b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B9_C4Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "93d6f16f4819149b4e308e5129d4a7a43a57bf8b0f711891b315b31a95ba9051"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C4Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 208,
+      "sha256": "45690f8745cf3eb33811dae9438b77bfd3e98786860912162562fd31eb6a2d1e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C10Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 347,
+      "sha256": "91e6c9736345db1fc8749a1eef2c7aa699a349e2cee2d42af98d4499ca7f7e89"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C11Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 357,
+      "sha256": "77d08a8fea270bbea53d5c704401cacd45caddd3158a52fa7784b871b124398f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C10Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "0e9422dfc84abded4664628c306a2f30198698e656ac90ebeb9120be8aeb0cd4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C2Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "d1c0d91e0e597d490f7d8c269addcdac41ebaa72928b064d91fcccc570de42fd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallLeftRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2019,
+      "sha256": "524d3e714640fc9c739b68bf9cb15d37ecba0f49eff1eaf0bce6c49d20c050f1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FallAirFragments.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 753,
+      "sha256": "27b19bba856504d4633f18ebf444c528aa74ca104226fd2e6f79a5d40e0e335b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_IsolatedShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 377,
+      "sha256": "feb7f9dc0c9d5446d87ea2a201bd0fc8526b7b92a7ece550d5d52102f138c08b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNWSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "061a125e23642d807dc519cfa930d348a080d649282728cfdfba3a44a9e562be"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C8Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "67af7861988edf2126c96367e58dc231c230d07a8c67d310eaad7983c3a25ff3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B6_C1Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "205830f275c2bca7fbff5d81151d8a101c34298d5a928d86b54d677d5973f44e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelVerticalSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 214,
+      "sha256": "f820718474a7f5fcec977cd79eca8588d5643516b69b3a18ae44420a1f058cee"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C4Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "aaf7b5df4e1d7d513ea05f1580fb63be04b079cb119ea8cee41900f96650a39f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeNorthSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 205,
+      "sha256": "1fcf7e57c7b02bc5447e0730f3fb8bf6a4eaa53f27aafd42532c5a66e7e5c453"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallLeftCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1783,
+      "sha256": "7792560d39e5d76ff2a427f43e503e77ab501b942266b0541243718afd27cf8e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeSouthSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 218,
+      "sha256": "68a70953dfb7fab607d2f793ac69a8780c390047f8b53c20dd506c95c5eee80d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeSouthSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "3ba78c342a24e8cd990e5f6a75322a5386a837dace92654c1c880c643049664d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeNorthSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "5c0216ad660d9c0ceb2cbb85dc35b72da2b7a4bf27de01eec13d282e7e62c849"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C4Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "856b583d006a80758399644365b6f64fd728f9b939f1df98b571d56042c3b0f3"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelVerticalSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "34acc65e5e566dc4bae9e207153e4758b33a785614edc063719b8d6d0ccbcc1e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B6_C1Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "1045e3cbc97ebe4f7634c0383a7a9d892eaf35c474e4abfe092708d297b6bbe6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C8Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "e1a5a48a2b90ffe11f7db67070eed7fbdfac5f5191054ac94559dd861d8da10b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNWSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "328cfcc1669edbcdf0d038916b9c6e96441354b694a21fcd1c74e47ca65cd877"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C2Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "31f0d5509c1f9eda7c8e7d074f251468a33cebf7868019355f9fc98c24616ac1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C10Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "47f82d6261db3b3579c256b7d96c17369b07c1133ee167c9b664c026d0c6da94"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallLeftBright.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2097,
+      "sha256": "671a77e0e9915f231f46d0de2b43b4ac293f5ea14a15ebe81a5b8a77be6320d5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C10Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "6720178b77992b81a6a39d9975cddf54fa1dac7c236d3823fe9d98babd712acd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C2Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "5744df4b2096f898f85bb21f82ea1970bc77858fdb728e0053b0378b7fd6de5a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNWSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "d51c5362ee188bc180e7bee6d699c2c20c159d0ade824871597fb73c43a7fd64"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelVerticalSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "5b6514fe4344b94d08efb0d40b0e7d944ee1f4939058ebdd2efbad6fbd388720"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C8Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 218,
+      "sha256": "211226a8ec26dafe0394e8744be0bfceba45e7e9d8565a0fdc3d79ea6744eff2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B6_C1Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 230,
+      "sha256": "7a9c4b801cd9bbf0c488511672f98537d56fb588313873430f25295f6c60ae5b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeNorthSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "484d2d67456ea9435beed4644ef722f494deea2729f0de74c3e11d2006b8b2d6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C4Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "df38e69ebc1d8f81ecb1c9beb981e39036790d168304007546d203ceb30a5295"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeSouthSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 209,
+      "sha256": "c1f58a369b15a7ecd58e172feda8afe0729a24e69f3cbe9972adb2163f72ebd2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C2Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 334,
+      "sha256": "d2a02dbb234d9218a04642c907a91d07d24ec652e675369983629a3377ac3ad9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeSouthSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "78ce957d3ac2d69b44cd3a1853c6d035ac8cdf4a2279b3b0f519d5f5227fc449"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C4Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 224,
+      "sha256": "c17cc82989f0135d6be340c18b749a90123032f83b9cba66e4a0efe8190d1e23"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeNorthSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 208,
+      "sha256": "f8e8870fd306c75f900d0281ff86820eb7099bc1d2afd811d0b7839742fa04a8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B6_C1Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "fa848186c7e9f59ea99bdedd5cfa9ee76f3db2ad839f10055f241873b20050df"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C8Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 209,
+      "sha256": "52a921d9dcd4e4a1be40e25dd2389a9936850db6e015c31905b95e49f7343786"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelVerticalSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "510e904fca82cf13a704c67a7d2e61dd3d6b5e4dea5dc9cca559cc62816e8e2e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToNorthShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 357,
+      "sha256": "ea98c421e3c68e49079c9254f5bbf1b68d385d5bfb2521bff01fca7e35df0c64"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNWSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "64cff7896cb1bd3201e2c2db0404a5ac5bab7eb3488c876a699f3901d83e4e9e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C8Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 346,
+      "sha256": "4889af5d349d5c938934fa424a7070ad6a7326d2f94d6e6f46e99f579f68e414"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FallDescending.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 619,
+      "sha256": "4fdaf04a0180fbc2305d8fb4fcf35f9fced91a59272c3d97bd1e05838af9cc32"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C2Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "7ba2dbbebbeb2df4a21a071303b1473434a3f0da8c043372fdf774eaaeae5cfd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeLeftCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1451,
+      "sha256": "0410f641a879fe401df9912143bbab1474f53be339c13c274458f98613e43127"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushVerticalCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1121,
+      "sha256": "58ecc421d4ab6e9a2451eddcb5a816212312b15c04c6b5bf194f18409bad82b7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C10Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "785f96cf70452e0ab84eecb726c9c7bfe20e810d583c55b3763998c16655d26b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C8Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 340,
+      "sha256": "97c80b9e597f7c2c9e8689fc672d03cfdc4df922693298ac457fb49c50ee50fc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerNWShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 334,
+      "sha256": "c34ea5bddb6be6eb68d73f6327c3db16c65fa5fe6f8f3aecf85eb0e947e951e1"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C9Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 350,
+      "sha256": "396182162be1f83ee3e27e7e5ce6e44718aff121dbc82e5b4cb788eceea1932b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C13Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "433d0aa3f041886194c14436d6e9243fb860847025e6d47b54908a34073ba433"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C7Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 348,
+      "sha256": "c235b38038cc96257339e16f5b016bc954bea2133733dd770d73e01c3f70bb84"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/FloorWarning.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 990,
+      "sha256": "ff5d161e83841d422f988414a3c3102b79633b1e6c9db30baa4ca2a73a9661f7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C1Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "3c690761fbb71ba39d41a25d63eeda80950c07747945d11fb126b7c6a74c96ac"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B3_C8Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 228,
+      "sha256": "92873515a8aa2da48f34f2faf27909b5407b64ff9c64a8fe1c9631816e63a89e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C6Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 335,
+      "sha256": "9fa868577847626b3212bfb46e7976c6fd04b92caa982b3dfbab0c0b22a9b001"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterSEShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 336,
+      "sha256": "2af39d1721468973642095982cd1b651782d344dba8434a6e7c8139c14defc96"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSESurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "2d4fcd0eb8b6b8a1f565807c82a167d52cd8b50dfd314d9b781a866a0bc61196"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C7Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "dfff4d781d2bf2c9b9518612c4998bb2b92a9e93394066b41cb959a810824f79"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C7Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "0acb369156035c98a82cc60d6fe985a8cf45c60b8a27c28f752932d7f5e080de"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B1_C4Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 337,
+      "sha256": "40282eee0b02bfefbd11abcb548ba9931c7d045e2f33a61f646e788fba144752"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeWestShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 326,
+      "sha256": "ac9b100cc50d06776f5309034cb6d5efaf90e4fa2798f447afd89c74b58c0813"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSESurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "c7d11db99a3c4005f83506c416a38f5ac6c99848a24f6e3270d87dcad05cfde6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeEastShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 323,
+      "sha256": "d3e2cf6b4a292a7b04238beb2ff88c186954b78b42a51f0d00de956d0fe9c051"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B3_C8Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "0b57b55a505c5dfa266795f82bb29095e05a4db218111289100225f9dcf19f14"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C1Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "2853d5aebc4b43e7a63c4d0b6736c7e21f2e5b338a182964a53ef97f359c7f32"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C13Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 214,
+      "sha256": "d574683561160395ac293cbcf4cd0a0489cc6203bab54788b1118fda832e7088"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C13Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "769e83629d5b29fa4e955b2996a3b4bb1714886240c9b97cfa60f15b6f5dc04e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C1Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "f5319c09ba5e7ad4e6078ee0f49793f6cc72f4feac419a35f06c8ec4f9be7a04"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B3_C8Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 227,
+      "sha256": "b4683275a5588f3c8fed5bbd43bf782dc16ab70a1a1ba2644c43a58e2f4bcf3c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSESurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 220,
+      "sha256": "ca6f9c1edd57a844da965745e4b0cf594cc25dd0619106fe10327589bea0a000"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C7Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "2ef1e727966ab6c5567d6983c066a028880ac5689c0580eb13d957bb1111315d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C7Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "546743f0188e6e7648def630d08038b1b515f464c25592e9ca5017ccdeac4b11"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelHorizontalShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 338,
+      "sha256": "f90e8f70150c04cc9bddd85bd3dad8cf30a16401bf85ff2b107f33220b8d73df"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C4Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 333,
+      "sha256": "3150963cec9f7acc5e22f2a0e9f86dbc5c741ba86a73330ad4f27085812649f6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_InnerSESurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "dd6b24d6dca69bb3d30cee2777a9717b3ed8f562fa725b894f683302f265fa08"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B3_C8Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "a459c866804715e22601bac5b4a49e2ca890b20ebaea06239a54fc985407a321"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B4_C1Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "0f3ecac60da95ce26f3a29c59465e4426ee7718c5820a8be995f78d71aca125d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B0_C13Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "2b14f012fa7cbca3aa646662d4f994451485615eea0af5bd3407349200cff153"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallRightCompressed.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1170,
+      "sha256": "fd5a24995cbcaa8c7ad695bc7ac3412bdf27b8ebb0ddb68ddf1254461c59f57a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNWSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "04d0476cdc15ddd825f76cfecddbe10351eb3a7e938dea9a3b7857974c171e88"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/WaterMaterial.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 216,
+      "sha256": "39784808deb2bcb2d1ea623ae4305160da7a63e35b86bff6113e9928f172cfab"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C2Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 217,
+      "sha256": "59fa8d819922612575cacf8eb8760ffc124729a040ccb9f2dee8125d2560a5dc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C1Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 213,
+      "sha256": "f3eb87718a9d84304d382af653579b1d31512c48e222fa396c52a67598ab49ca"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelHorizontalSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 211,
+      "sha256": "dd4c21528c73672e803da9b4158e40678880eb5d7ef1285907f8f459b61c7770"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C8Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 223,
+      "sha256": "09fecc30f38b7ba37e084e4faa5084545e07c5bcd6b34e4c72267ec793a3eb74"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C8Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 214,
+      "sha256": "168a0e02f5071cda0aba93c088d49575b35134032af8291af962133725e65d8f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelHorizontalSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "fc80319200d749c9f604a6403f76b3acd52af5ec1cc2a09a1ff299f3538e7c27"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/StalagmiteTiny.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 246,
+      "sha256": "5ac4eb817d8cd86479f4548b7c9a31557bf0aa617f0928d427be249277eacf05"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C1Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 222,
+      "sha256": "2aa1f632fe52ae6d0641fd6a16b406a2983ecc489ec5ff16960dd610ce27f07b"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B6_C1Shore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 345,
+      "sha256": "48025b3f7d0bb7e0181926fce1d69e03e6dfca9433bf39ec8302f300048278bb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C2Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 221,
+      "sha256": "72114f3d7b1485578d566199c364ec6ee426fe9968a80bf5d5963cf8b6c21060"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushLargeRightRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1256,
+      "sha256": "6552874b1d966d965c4efda32cd9b1a423590c452d0cf9a0fe8b48457d52cfe6"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNWSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "635c3b48e63b1e72cd974e2457928a107dd7129da512295257d851d632d7b5fa"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNWSurface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 210,
+      "sha256": "99e2fc6270b595c316eb6a78d91d0bc79e250d32adb580e2967caeed2d022dac"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C2Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 225,
+      "sha256": "8478fb3d4d34a274dbf74e0c813b4abd4088cf186f1e10821acf8bf3da649326"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C1Surface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "d0a7ef4c15466294e62dd7ac47ffaf5a9b24538179a98ca8c638ae8d46f36ad2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EdgeNorthShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 329,
+      "sha256": "894aa31a365daf7b6b6012d8a3340a234da471018fc28de8f4e6ace2a233c0b4"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MossNormal.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 238,
+      "sha256": "b6a143d5eea9a0c075d97c327129fda3dd1448f39bd27ef9b50c135fc8327e60"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelHorizontalSurface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "8d9fb223f2fbd2849c08cab414e8860060a54c394c7ad47d55dcd243ea55b99c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/MushSmallRightRebound.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1372,
+      "sha256": "682bb02dc444955516b3205cdf1faa57d55c21e7cc385ea0797a4bd92b592874"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C8Surface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 215,
+      "sha256": "219db735b3ea6a1c03a571f57785eac653b13d189730b18342642885bccc95de"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToWestShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 357,
+      "sha256": "bb8400c0a8c218f1f08330a76f3fcd34d2690b41667e3fd68ead8b00383c500d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C8Surface2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 216,
+      "sha256": "d508686740379cc06b63140805486fa75e878ae16f3b9131ff7bf08dfdbcd0d8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_ChannelHorizontalSurface3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 204,
+      "sha256": "90bb7f10bfe88d6b02ac594792c0e8e13620594de4b9401e6e56fd81410adf49"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B2_C1Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 219,
+      "sha256": "9572e22c979f3709b272f7b70f78cbee9acbf60c2e0d2fac6130e68b843424fd"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_B8_C2Surface1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 212,
+      "sha256": "e3f146296380dc171bcb228209c93199c85a660fe6fbbe26b535a614faf8dfcc"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_OuterNWSurface0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 226,
+      "sha256": "56254bbdef879dff49d4f7129ac484ebcac4f216f189a6b27846e87bdb12c144"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Revision/Sprites/Water_EndToEastShore.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 359,
+      "sha256": "0ea5742d5d0691ec56d6aba4149666fea935b958dd6b493183a4cbb1fe18515c"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sources/Puddles.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 561219,
+      "sha256": "ff4add3a3774a28b18b41b60448d56dc0f8dcf84f52d13c7f4f0843e459ad6b9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sources/Entrances.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1362974,
+      "sha256": "52b7b07a38c55fd4e3b3c0f49b65478235deb9344add60a7cc385413a3f37a7d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sources/Arches.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 632465,
+      "sha256": "600262ea0fa095547068ddb50fd83aea17a971fc9d5a7cedd132c7ec56ea6122"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sources/Moss.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 1319338,
+      "sha256": "a1449674f29c654e4d066ed2068c18eae95cabf153cfcee606d08fa30bd6646d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sources/Drips.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "來源原圖／未直接作為正式單幀",
+      "bytes": 516702,
+      "sha256": "ad5a7f23394171fb5c3dc55d7e3aa80d701d6e4fdb6abd1c6a650cb7d71adfe8"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleSmall3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1820,
+      "sha256": "bcbe624f4e23b938e63560de92949f16cbcbbd81914f3dafaa2c6f25310ca626"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleSmall2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2161,
+      "sha256": "2134bb8ef658397d2ca617ac1cb278e02f4360cbdbe0cabff36293a2d747c43d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleSmall0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1839,
+      "sha256": "398759b54ed051e42cb1d156a3c2e269b88f506006da31f300c35c8e27f39a5f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossGroundTuft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 604,
+      "sha256": "a438677726031518e6b1c417c630befbada1c468a414da234581003a0a1a990a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MouthJambRight.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 8640,
+      "sha256": "da14124fce23fb31dbd9b4075f51c0e621720ca08091692411bf913e767a76aa"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleSmall1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1944,
+      "sha256": "4d64b0cd57a113d62b9900d56976c82d2856f1e9225118dc434efef3b5ef090d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/NaturalArchRight.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 9353,
+      "sha256": "3208fbd8b059737033d24c555de8a51f86e41879b7cb9c06a9f528cbfd2175f9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/NaturalArchLeft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 8882,
+      "sha256": "f0dad69e470f2b8ccd338f3602f8a08680ee8272bbc90693a2613a664b7f5df7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossGroundBand.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 1212,
+      "sha256": "aa236cde357d023bde745a995cac8cfad2b7bd86766d6dc729330f91e9b41792"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/NaturalArchCrown.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 10673,
+      "sha256": "732936a12380465654c21cd806cb7f7dc6f2b4d94b65665696608e9f4360afc9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossWallBand.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2911,
+      "sha256": "6caff1b799e43d24532c3a7b3c42b735db18bd34523c593221af560d266b5a61"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MouthJambLeft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 9360,
+      "sha256": "03943da223595e09617b220cffe72766c8771e1453a4f615375481ebd761f9c9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/DropFalling.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 304,
+      "sha256": "fef60f177bb0d7562f10891b4f34933d2d2937fd6053fed99a115881b10197e7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/NaturalArchFull.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 17673,
+      "sha256": "94bc388dd1698a02443afc071b4d717360974fc4655e8d1ec5f103d641700491"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossCeilingTuft.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 965,
+      "sha256": "941bfec7ba899612f9466ae8715cbc86bfa58a9cbf7e4ec5175f43aaa0c4ba52"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Ripple0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 283,
+      "sha256": "c53ee67651610006d8b554da832ab7065d1213183e8fa2546f1d5ea7ec6a077d"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Ripple1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 553,
+      "sha256": "2919b66e8eb85b197cd43a1aa18e79a88f63145d9f5a64bc3c8b06bfff20154e"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossCeilingBand.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2319,
+      "sha256": "ed1652f4f2ad332bb2789d9f17a8f1ce137e55a7758a84c5d4845115450b157f"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Ripple3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 376,
+      "sha256": "268aff4682cbeac6d908834867bdf3f00c8f5b798e3256c272b1a935bab6b0d7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Ripple2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 657,
+      "sha256": "09aaf74b482b188c70346651be1eb06e534bfce54e87ae355ae225dcc3cb0afb"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Splash0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 360,
+      "sha256": "5cf4165face6ddd6a4c8e51ae596cb158c6f2be1ca7bbd42ed963a75c8707236"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Splash1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 452,
+      "sha256": "cbb55458e2ee980df13eb240640bc02a4de074f30be44a8df0f2587473399e01"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Splash3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 258,
+      "sha256": "5d65cc73cb03c99d6fe91aa5ef1f67a4a9c46a78d130a73cc4222735b53b2a3a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/CaveMouthFrame.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 12447,
+      "sha256": "2683e11e4a85c072da5eb1a45a7734832297fd893f55e77d4c828c56c1d6bd3a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/Splash2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 392,
+      "sha256": "055711009e03b86248bd7c1fda76701e3c762524d7aa055880c8ae07d690f966"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MossWallPatch.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 2049,
+      "sha256": "2e34595cb7bbdfb9a9ce2c5378cc489264e5f7c63cb0539219a00b0ed615bfe9"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/DropForm2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 371,
+      "sha256": "f6cc9092bac0b8102e6458fd6689ef00264b9fcda28ff682bfab27ffb70a7093"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/DropForm1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 250,
+      "sha256": "b72a3ae0666eba54c3aa1eacd03f2610f995530c6d1237ed99a917d9a7275fe5"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/MouthLintel.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 7659,
+      "sha256": "f7b1d377a2f5cdbf24383bc68e75e9760b5f0d632f12ff2d502587c876b88726"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/DropForm0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 151,
+      "sha256": "7a00e5304f38856114332bec7354462df927d3048ff7c85314a7e59e45446322"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleStrip0.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 635,
+      "sha256": "b509228b1e76b576b71b720459fc9578877b675a396f5e05d0cb411cae890aef"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleStrip1.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 689,
+      "sha256": "38c0e052bf3f7a12282db567a0754048d91b2608be2e96ca2aaeb9ac02555ac2"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/CaveInteriorMask.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 6597,
+      "sha256": "31eed14b50208c012e37f3e7f886faa5a7a9c214d1162f1115fe3f8e4bb6b67a"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleStrip3.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 661,
+      "sha256": "83e259570f5b2fccfc6b7e76511b7629c9d7aa70d0be4de1a353fadda12ed6da"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/CaveDoorFrame.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "本輪整理正式素材",
+      "bytes": 14750,
+      "sha256": "f874ce5d95b7a2d4cc606f3f76c2bdfada50f7f3a946c8bf9abf7b6f2c1e22a7"
+    },
+    {
+      "source": "Assets/_OneMoreTime/Art/Cave/Expansion/Sprites/PuddleStrip2.png",
+      "packs": [
+        "03_Cave"
+      ],
+      "status": "重用已驗證1u／大型模組；無重複輸出",
+      "bytes": 708,
+      "sha256": "09d95ee511fc2afa27f67f3f942f6b500569b153a9fa1d286e42bf91c3df1a65"
+    }
+  ]
+}

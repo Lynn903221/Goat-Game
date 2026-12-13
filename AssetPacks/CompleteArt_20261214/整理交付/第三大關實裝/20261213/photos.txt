@@ -1,0 +1,1 @@
+PASS 42 frame-gated same-camera GPU game screenshots; original/new; actual Campaign Area03_Room01/02/03; six sections

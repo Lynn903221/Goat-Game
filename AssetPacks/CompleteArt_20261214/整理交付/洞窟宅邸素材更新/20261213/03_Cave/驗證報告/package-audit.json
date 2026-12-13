@@ -1,0 +1,28 @@
+{
+  "03_Cave": {
+    "status": "PASS",
+    "nativeAssetPaths": 997,
+    "png": 412,
+    "prefabs": 440,
+    "clips": 124,
+    "scenes": 2,
+    "officialPackageDependencies": [
+      "com.unity.render-pipelines.universal@17.6.0 (SpriteMask-Default)"
+    ],
+    "unresolvedGUIDs": 0,
+    "sharedGUIDConflicts": 0,
+    "sha256": "b0e9c5c487e1b491beed285737af5064113c2d5fb8d29a9375f4f1a0149d3f2c"
+  },
+  "04_Manor": {
+    "status": "PASS",
+    "nativeAssetPaths": 488,
+    "png": 198,
+    "prefabs": 231,
+    "clips": 38,
+    "scenes": 2,
+    "officialPackageDependencies": [],
+    "unresolvedGUIDs": 0,
+    "sharedGUIDConflicts": 0,
+    "sha256": "8cfaf1825a58424f7554f650354c12580b12b49ea392e8456bee2c7160dcd3c3"
+  }
+}

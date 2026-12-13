@@ -1,0 +1,131 @@
+{
+  "note": "同像素不同用途／格片位置視為別名，不算獨立新造型；Unity保留穩定圖塊名稱與GUID，未另覆寫既有引用。原圖與來源歷史不計最新版。",
+  "uniquePNGPixelHashes": 887,
+  "aliases": [
+    {
+      "path": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/PNG/PetalScatterOverlaySnowOverlay_36badf349bf7.png",
+      "samePixelsAs": "Assets/GoatFiveLevels/05_SnowSakura/循環背景素材/PNG/PetalScatterOverlaySnow_3c44c14c409f.png",
+      "kind": "保留20261212正式素材"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M0.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M0.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M1.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M1.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M2.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M2.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M3.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M3.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M4.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M4.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M5.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M5.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M6.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M6.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M7.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M7.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M8.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M8.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M9.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M9.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M10.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M10.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M11.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M11.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M12.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M12.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M13.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M13.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M14.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M14.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_M15.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_M15.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_Inner0.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_Inner0.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_Inner1.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_Inner1.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_Inner2.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_Inner2.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/循環背景素材/IceFloorClear/PNG/IceFloorClear_Inner3.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/循環背景素材/IceBlockClear/PNG/IceBlockClear_Inner3.png",
+      "kind": "20261213新增正式分件"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeBranches_x07_y13.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeBranches_x05_y07.png",
+      "kind": "同六層樹圖的1u衍生切格／替代組裝"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeBranches_x19_y13.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeTrunk_x07_y04.png",
+      "kind": "同六層樹圖的1u衍生切格／替代組裝"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeBranches_x18_y15.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeTrunk_x07_y04.png",
+      "kind": "同六層樹圖的1u衍生切格／替代組裝"
+    },
+    {
+      "path": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeRearCrown_x27_y00.png",
+      "samePixelsAs": "Assets/GoatFifthUpdate/背景素材/結尾超大櫻花樹/1u分件/EndingTreeRearCrown_x21_y00.png",
+      "kind": "同六層樹圖的1u衍生切格／替代組裝"
+    }
+  ]
+}

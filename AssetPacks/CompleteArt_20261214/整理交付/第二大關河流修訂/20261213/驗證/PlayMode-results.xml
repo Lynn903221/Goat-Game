@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="24" result="Passed" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:05Z" duration="9.873086">
+  <test-suite type="TestSuite" id="1421" name="Goat Game" fullname="Goat Game" runstate="Runnable" testcasecount="349" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:05Z" duration="9.873086" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1448" name="Area02ArtPreview.PlayTests.dll" fullname="/Users/Lynn/Documents/ChatGPT/遊戲/Goat-Game-level2-preview/Library/ScriptAssemblies/Area02ArtPreview.PlayTests.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:05Z" duration="9.839143" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="64433" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1449" name="Area02ArtPreview" fullname="Area02ArtPreview" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:05Z" duration="9.838381" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1450" name="Tests" fullname="Area02ArtPreview.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:05Z" duration="9.837773" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1437" name="Area02Tests" fullname="Area02ArtPreview.Tests.Area02Tests" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:22:04Z" duration="9.294285" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1443" name="ActualRoom05AcquisitionAndJumpsWithOverlay" fullname="Area02ArtPreview.Tests.Area02Tests.ActualRoom05AcquisitionAndJumpsWithOverlay" methodname="ActualRoom05AcquisitionAndJumpsWithOverlay" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="246140202" result="Passed" start-time="2026-12-13 13:21:55Z" end-time="2026-12-13 13:21:56Z" duration="0.337246" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+]]></output>
+            </test-case>
+            <test-case id="1442" name="ActualRoom06CrateWhirlpoolWithOverlay" fullname="Area02ArtPreview.Tests.Area02Tests.ActualRoom06CrateWhirlpoolWithOverlay" methodname="ActualRoom06CrateWhirlpoolWithOverlay" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="2108588641" result="Passed" start-time="2026-12-13 13:21:56Z" end-time="2026-12-13 13:21:56Z" duration="0.197930" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1444" name="ActualRoom08OpeningPhysicalJumpsWithOverlay" fullname="Area02ArtPreview.Tests.Area02Tests.ActualRoom08OpeningPhysicalJumpsWithOverlay" methodname="ActualRoom08OpeningPhysicalJumpsWithOverlay" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="2022629497" result="Passed" start-time="2026-12-13 13:21:56Z" end-time="2026-12-13 13:21:56Z" duration="0.215869" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1440" name="InputSystemCameraKeysDoNotReachRecordingOrPlayer" fullname="Area02ArtPreview.Tests.Area02Tests.InputSystemCameraKeysDoNotReachRecordingOrPlayer" methodname="InputSystemCameraKeysDoNotReachRecordingOrPlayer" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="765487195" result="Passed" start-time="2026-12-13 13:21:56Z" end-time="2026-12-13 13:21:56Z" duration="0.260555" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+]]></output>
+            </test-case>
+            <test-case id="1441" name="OriginalAndNewRoom06HaveIdenticalPhysicalInputTrajectory" fullname="Area02ArtPreview.Tests.Area02Tests.OriginalAndNewRoom06HaveIdenticalPhysicalInputTrajectory" methodname="OriginalAndNewRoom06HaveIdenticalPhysicalInputTrajectory" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="1815913289" result="Passed" start-time="2026-12-13 13:21:56Z" end-time="2026-12-13 13:21:57Z" duration="0.330891" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1438" name="ThreeRoomsNoCollisionOrProgressChangesAndAllTourControls" fullname="Area02ArtPreview.Tests.Area02Tests.ThreeRoomsNoCollisionOrProgressChangesAndAllTourControls" methodname="ThreeRoomsNoCollisionOrProgressChangesAndAllTourControls" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="325528748" result="Passed" start-time="2026-12-13 13:21:57Z" end-time="2026-12-13 13:21:58Z" duration="1.367659" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+]]></output>
+            </test-case>
+            <test-case id="1439" name="WaterClockAndCameraRestorationAcrossAllControllers" fullname="Area02ArtPreview.Tests.Area02Tests.WaterClockAndCameraRestorationAcrossAllControllers" methodname="WaterClockAndCameraRestorationAcrossAllControllers" classname="Area02ArtPreview.Tests.Area02Tests" runstate="Runnable" seed="388926762" result="Passed" start-time="2026-12-13 13:21:58Z" end-time="2026-12-13 13:22:04Z" duration="6.575008" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1445" name="WaterRevisionTests" fullname="Area02ArtPreview.Tests.WaterRevisionTests" classname="Area02ArtPreview.Tests.WaterRevisionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-13 13:22:04Z" end-time="2026-12-13 13:22:05Z" duration="0.542331" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1447" name="AllRoomsHaveDeepContinuousVolumesAndConnectedFalls" fullname="Area02ArtPreview.Tests.WaterRevisionTests.AllRoomsHaveDeepContinuousVolumesAndConnectedFalls" methodname="AllRoomsHaveDeepContinuousVolumesAndConnectedFalls" classname="Area02ArtPreview.Tests.WaterRevisionTests" runstate="Runnable" seed="2038140128" result="Passed" start-time="2026-12-13 13:22:04Z" end-time="2026-12-13 13:22:05Z" duration="0.452062" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+SendMessage cannot be called during Awake, CheckConsistency, or OnValidate (BridgeMiddle: OnSpriteTilingPropertyChange)
+]]></output>
+            </test-case>
+            <test-case id="1446" name="EightDistinctBodyVariantsShareExactXYSeams" fullname="Area02ArtPreview.Tests.WaterRevisionTests.EightDistinctBodyVariantsShareExactXYSeams" methodname="EightDistinctBodyVariantsShareExactXYSeams" classname="Area02ArtPreview.Tests.WaterRevisionTests" runstate="Runnable" seed="1332609930" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.081392" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1836" name="OneMoreTime.PlayTests.dll" fullname="/Users/Lynn/Documents/ChatGPT/遊戲/Goat-Game-level2-preview/Library/ScriptAssemblies/OneMoreTime.PlayTests.dll" runstate="Runnable" testcasecount="322" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.027532" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="64433" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1837" name="OneMoreTime" fullname="OneMoreTime" runstate="Runnable" testcasecount="322" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.019268" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1838" name="Tests" fullname="OneMoreTime.Tests" runstate="Runnable" testcasecount="322" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.016622" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1715" name="RoomEightMovingCheckpointTests" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.008897" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties>
+              <property name="Category" value="ChapterOneRegression" />
+            </properties>
+            <test-case id="1718" name="ExistingMotorCarriesTheGoatExactlyOnceAndJumpDoesNotInheritDeckVelocity" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.ExistingMotorCarriesTheGoatExactlyOnceAndJumpDoesNotInheritDeckVelocity" methodname="ExistingMotorCarriesTheGoatExactlyOnceAndJumpDoesNotInheritDeckVelocity" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="109349122" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.004857" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1721" name="FinishingAnOrdinaryRecordingDoesNotResetTheMovingStatue" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.FinishingAnOrdinaryRecordingDoesNotResetTheMovingStatue" methodname="FinishingAnOrdinaryRecordingDoesNotResetTheMovingStatue" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="1636018236" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000570" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1720" name="MovingStatueResetDoesNotReplaceAnotherSelectedCheckpoint" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.MovingStatueResetDoesNotReplaceAnotherSelectedCheckpoint" methodname="MovingStatueResetDoesNotReplaceAnotherSelectedCheckpoint" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="794973454" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000524" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1716" name="OnePressRunsForTenSecondsAndParksPermanentlyAtTheEndpoint" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.OnePressRunsForTenSecondsAndParksPermanentlyAtTheEndpoint" methodname="OnePressRunsForTenSecondsAndParksPermanentlyAtTheEndpoint" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="949882073" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000814" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1717" name="RewindRestoresTheTriggerAndJourneyWhileWaitingHasNoResidualCarry" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.RewindRestoresTheTriggerAndJourneyWhileWaitingHasNoResidualCarry" methodname="RewindRestoresTheTriggerAndJourneyWhileWaitingHasNoResidualCarry" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="479906065" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000394" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1719" name="SelectedStatueFollowsDeckAndDeathReturnsGoatAndStatueToAuthoredHome" fullname="OneMoreTime.Tests.RoomEightMovingCheckpointTests.SelectedStatueFollowsDeckAndDeathReturnsGoatAndStatueToAuthoredHome" methodname="SelectedStatueFollowsDeckAndDeathReturnsGoatAndStatueToAuthoredHome" classname="OneMoreTime.Tests.RoomEightMovingCheckpointTests" runstate="Runnable" seed="703486186" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000351" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1779" name="RoomSixMechanismTests" fullname="OneMoreTime.Tests.RoomSixMechanismTests" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.006351" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties>
+              <property name="Category" value="ChapterOneRegression" />
+            </properties>
+            <test-case id="1782" name="ExistingShuttlesStillPingPongAndDeactivateOnRelease" fullname="OneMoreTime.Tests.RoomSixMechanismTests.ExistingShuttlesStillPingPongAndDeactivateOnRelease" methodname="ExistingShuttlesStillPingPongAndDeactivateOnRelease" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="1199397636" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000389" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1780" name="HeldPlatformStopsAtEndpointAndReturnsSolidWhenReleased" fullname="OneMoreTime.Tests.RoomSixMechanismTests.HeldPlatformStopsAtEndpointAndReturnsSolidWhenReleased" methodname="HeldPlatformStopsAtEndpointAndReturnsSolidWhenReleased" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="1155905681" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000264" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1785" name="LogCooldownRejectsRapidPressesWithoutQueuingAHeldSpawn" fullname="OneMoreTime.Tests.RoomSixMechanismTests.LogCooldownRejectsRapidPressesWithoutQueuingAHeldSpawn" methodname="LogCooldownRejectsRapidPressesWithoutQueuingAHeldSpawn" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="779682912" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000419" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1783" name="PlateProducesOneLogPerPressAndReleasedLogsContinueAtTwoUnitsPerSecond" fullname="OneMoreTime.Tests.RoomSixMechanismTests.PlateProducesOneLogPerPressAndReleasedLogsContinueAtTwoUnitsPerSecond" methodname="PlateProducesOneLogPerPressAndReleasedLogsContinueAtTwoUnitsPerSecond" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="858408783" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000438" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1781" name="PlatformReturnRewindResumesAndCanReverseAgainMidJourney" fullname="OneMoreTime.Tests.RoomSixMechanismTests.PlatformReturnRewindResumesAndCanReverseAgainMidJourney" methodname="PlatformReturnRewindResumesAndCanReverseAgainMidJourney" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="729043531" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000210" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1788" name="RestoredLogCooldownPreservesTimeAndRequiresAFreshPress" fullname="OneMoreTime.Tests.RoomSixMechanismTests.RestoredLogCooldownPreservesTimeAndRequiresAFreshPress" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.002346" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1786" name="RestoredLogCooldownPreservesTimeAndRequiresAFreshPress(False)" fullname="OneMoreTime.Tests.RoomSixMechanismTests.RestoredLogCooldownPreservesTimeAndRequiresAFreshPress(False)" methodname="RestoredLogCooldownPreservesTimeAndRequiresAFreshPress" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="627133651" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000477" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1787" name="RestoredLogCooldownPreservesTimeAndRequiresAFreshPress(True)" fullname="OneMoreTime.Tests.RoomSixMechanismTests.RestoredLogCooldownPreservesTimeAndRequiresAFreshPress(True)" methodname="RestoredLogCooldownPreservesTimeAndRequiresAFreshPress" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="1924212921" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000235" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1784" name="RewindAndPlaybackRestoreThePlateEdgeWithoutDuplicateLogs" fullname="OneMoreTime.Tests.RoomSixMechanismTests.RewindAndPlaybackRestoreThePlateEdgeWithoutDuplicateLogs" methodname="RewindAndPlaybackRestoreThePlateEdgeWithoutDuplicateLogs" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="1818675386" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000251" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1789" name="UngatedSourcesKeepTheirIntervalAndRewindCountdown" fullname="OneMoreTime.Tests.RoomSixMechanismTests.UngatedSourcesKeepTheirIntervalAndRewindCountdown" methodname="UngatedSourcesKeepTheirIntervalAndRewindCountdown" classname="OneMoreTime.Tests.RoomSixMechanismTests" runstate="Runnable" seed="424420524" result="Passed" start-time="2026-12-13 13:22:05Z" end-time="2026-12-13 13:22:05Z" duration="0.000153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/Lynn/Library/Application Support/DefaultCompany/Goat Game/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

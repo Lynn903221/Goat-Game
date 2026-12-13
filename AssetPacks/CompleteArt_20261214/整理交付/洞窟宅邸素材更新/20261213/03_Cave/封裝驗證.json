@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "formalReviewPNG": 411,
+  "pngSHA256Verified": 411,
+  "zipEntries": 853,
+  "CRC": "PASS",
+  "extraTechnicalPNG": [
+    "Assets/GoatCaveManorUpdate/Shared/Mask.png"
+  ]
+}

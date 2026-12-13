@@ -1,0 +1,1 @@
+Material-only patch; unchanged strata alpha/pivot/size; six 2u mass variants, no adjacent identical variant; fixed overlays=27; no new colliders

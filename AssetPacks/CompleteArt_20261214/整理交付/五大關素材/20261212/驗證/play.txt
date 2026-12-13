@@ -1,0 +1,6 @@
+PASS 01_RiverFoothill: actual Play7s frames=10016 loops=21 all authored phases observed; refs/materials supported; ordinary Rigidbody2D probe settled on deck
+PASS 02_Waterfall: actual Play7s frames=11184 loops=34 all authored phases observed; refs/materials supported; ordinary Rigidbody2D probe settled on deck
+PASS 03_Cave: actual Play7s frames=11518 loops=12 all authored phases observed; refs/materials supported
+PASS 04_Manor: actual Play7s frames=10765 loops=7 all authored phases observed; refs/materials supported
+PASS 05_SnowSakura: actual Play7s frames=11947 loops=0 all authored phases observed; refs/materials supported
+PASS SharedOptional: actual Play7s frames=13331 loops=2 all authored phases observed; refs/materials supported
