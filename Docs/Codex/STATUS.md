@@ -1222,3 +1222,7 @@ Base33387dc, existingart/area02-preview; additiveAssets/Area03ArtPreview for Cam
 2026-12-14 最小視覺修訂：第三區三房背景重用現有SixRooms/Gallery.png，以深藍青藍低對比遠柱替代密紋背景，既有粗岩地層／機關未改。第二區Main_Room05/06/08補18段瀑布背襯岩壁（每段一個無碰撞SpriteRenderer，sorting -28），重用素材主案SandRockWall整圖，32PPU／Point；水流／水花在前，河面遮住底端，無新增站立面。瀑布動畫、Sprite、renderer參數、變換與比例已逐項核對不變。
 真實Unity檢查第三區代表鏡位、第二區三房（短／長／交錯瀑布）；新圖層引用與排序抽查通過，無新Collider。只做視覺檢查，未重跑整遊戲或通關測試。未重新生成圖片，未重建全房、未封包、未push／發布。原Prefab在Artifacts/VisualAdjustment_20261214/Before逐檔保留。Unity保持Main_Room06巡覽／模擬暫停，水動畫播放。
 畫面：Area03_Background.png、Area02_Room05_RockBacking.png、Area02_Room06_RockBacking.png、Area02_Room08_RockBacking.png；都在Artifacts/VisualAdjustment_20261214/。
+
+## 2026-12-14 · 五區正式美術整合
+
+基準 ddbf78d，分支 art/campaign-integration。從 Assets/_OneMoreTime/Scenes/MainMenu.unity 開始。五區各自沿用 PreviewSession.Loaded，按 GameStructure 的場景路徑和區號選擇，正式房間從 Resources/CampaignArt/Area01 至 Area05 取得原 PreviewLibrary。每次只載入目標區的引用。正式遊戲不呼叫預覽 Begin、Attach 或建立 PreviewTour。獨立預覽繼續使用指定 Library 與工具，山頂及結局沿用原場景。沒有重建任何 Overlay。保留原進度模型，未新增磁碟存檔。

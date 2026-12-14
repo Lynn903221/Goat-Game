@@ -54,6 +54,6 @@ namespace Area04ArtPreview{[DefaultExecutionOrder(1100)]public sealed class Prev
   }
  }
  public void SetArt(bool value){PreviewSession.NewArt=value;if(!ready)return;Overlay.SetActive(value);for(int i=0;i<hidden.Length;i++)if(hidden[i]!=null)hidden[i].enabled=value?false:originalEnabled[i];for(int i=0;i<labels.Length;i++){var label=labels[i];if(value&&room.manor.clues.Contains(label.anchor.gameObject)){label.text="";label.size=0;}room.manor.inscriptions[i]=label;}}
- void LateUpdate(){if(!ready)return;SyncMist();var k=Keyboard.current;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew)foreach(var r in hidden)if(r!=null)r.enabled=false;}
+ void LateUpdate(){if(!ready)return;SyncMist();var k=PreviewSession.Library?Keyboard.current:null;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew)foreach(var r in hidden)if(r!=null)r.enabled=false;}
  void OnDestroy(){if(veilSprite)Destroy(veilSprite);if(room!=null&&labels!=null)for(int i=0;i<labels.Length;i++)room.manor.inscriptions[i]=labels[i];}
 }}

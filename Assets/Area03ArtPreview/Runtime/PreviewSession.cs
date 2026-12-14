@@ -10,5 +10,23 @@ public static class PreviewSession{
  MainGameProgress.StartOver();GameStructure.StartArea(3);}
  public static void End(){Library=null;tourRequested=false;NewArt=true;}
  public static void Attach(PreviewLibrary data){Library=data;tourRequested=false;if(data.rooms.Any(r=>r.sceneName==SceneManager.GetActiveScene().name))Loaded(SceneManager.GetActiveScene(),LoadSceneMode.Single);}
- static void Loaded(Scene scene,LoadSceneMode mode){if(Library==null)return;var style=Library.rooms.FirstOrDefault(r=>r.sceneName==scene.name);if(style==null){End();return;}var room=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<CaveRoom>(true)).FirstOrDefault();if(room==null||room.GetComponent<PreviewRoomStyle>()!=null)return;room.gameObject.AddComponent<PreviewRoomStyle>().Apply(style,Library);if(tourRequested)room.gameObject.AddComponent<PreviewTour>().Configure(room,Library);}
-}}
+ // A single scene callback owns both paths. Never start a journey from here.
+ static void Loaded(Scene scene,LoadSceneMode mode){
+  int slot=GameStructure.Slot(scene.name);
+  if(slot<0 || slot/3!=3-1 || scene.path!=GameStructure.ScenePath(scene.name)){
+   if(mode==LoadSceneMode.Single)End();
+   return;
+  }
+  bool preview=Library!=null;
+  var data=preview?Library:CampaignArt.Load<PreviewLibrary>(3);
+  if(!data)return;
+  var style=data.rooms.FirstOrDefault(r=>r.sceneName==scene.name);
+  if(style==null || !style.overlay){Debug.LogError("Missing art for "+scene.path);return;}
+  var room=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<CaveRoom>(true)).FirstOrDefault();
+  if(!room || room.GetComponent<PreviewRoomStyle>())return;
+  if(!preview)NewArt=true;
+  room.gameObject.AddComponent<PreviewRoomStyle>().Apply(style,data);
+  if(preview && tourRequested)room.gameObject.AddComponent<PreviewTour>().Configure(room,data);
+ }
+}
+}
