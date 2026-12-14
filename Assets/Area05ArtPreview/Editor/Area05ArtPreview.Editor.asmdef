@@ -1,0 +1,1 @@
+{"name": "Area05ArtPreview.Editor", "references": ["OneMoreTime.Runtime", "Area05ArtPreview.Runtime", "GoatFiveLevels.Runtime", "UnityEditor.TestRunner", "UnityEngine.TestRunner"], "includePlatforms": ["Editor"]}

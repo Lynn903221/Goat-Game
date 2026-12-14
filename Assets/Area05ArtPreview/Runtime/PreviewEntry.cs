@@ -1,0 +1,1 @@
+using UnityEngine;namespace Area05ArtPreview{public sealed class PreviewEntry:MonoBehaviour{public PreviewLibrary library;void Start(){PreviewSession.Begin(library);}}}
