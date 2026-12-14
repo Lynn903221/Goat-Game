@@ -13,6 +13,7 @@ namespace Area03ArtPreview{
  if(kind==Kind.Crumble&&crumble!=null){state=crumble.Collapsed?2:crumble.Remaining>=0?1:0;tint=crumble.Collapsed?new Color(1,1,1,.32f):Color.white;}
  if(kind==Kind.Hazard&&hazard!=null){state=hazard.Spent?2:hazard.Warning>=0?1:0;visible&=!hazard.Spent;}
  if(kind==Kind.Plate&&plate!=null)state=plate.Pressed?2:0;
+ if(kind==Kind.Gem&&room.areaRoom==1&&source==room.journey.gem.transform&&room.journey.carriedGem.activeInHierarchy)visible=false;
  if(kind==Kind.Gem&&frames!=null&&frames.Length==4)state=(room.journey.Charged?2:0)+Mathf.FloorToInt(visualClock*1.5f)%2;
  if(kind==Kind.JourneyPlate)state=room.journey.Pressed?2:0;if(kind==Kind.Socket)state=room.journey.Returned?1:0;if(kind==Kind.SocketGem)visible&=room.journey.Returned;
  if(kind==Kind.Gate&&solid!=null)visible&=solid.enabled;
