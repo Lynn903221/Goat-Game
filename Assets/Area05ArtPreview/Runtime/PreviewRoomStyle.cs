@@ -7,6 +7,7 @@ namespace Area05ArtPreview{
 public sealed class PreviewRoomStyle:MonoBehaviour{
  public GameObject Overlay{get;private set;}
  public bool ShowingNew=>PreviewSession.NewArt;
+ FirstCrossing crossing;
  Strata strata;SurfaceMix surfaces;
  ChapterOneRoom flow;
  Transform snow,past,range;
@@ -17,10 +18,17 @@ public sealed class PreviewRoomStyle:MonoBehaviour{
  public void Apply(RoomStyle style,PreviewLibrary library){
   flow=GetComponent<ChapterOneRoom>();flake=library.flake;petal=library.petal;
   originals=style.hiddenRoots.Select(p=>ArtPath.Resolve(transform,p).GetComponent<SpriteRenderer>()).ToArray();
-  wasHidden=originals.Select(x=>x.forceRenderingOff).ToArray();
+
   strata=new Strata(transform);
   Overlay=Instantiate(style.overlay,transform,false);
   snow=Overlay.transform.Find("Snow");past=Overlay.transform.Find("Sakura");
+  if(style.sceneName=="Area05_Room01"){
+   var art=GetComponentsInChildren<SpriteRenderer>(true);
+   var span=art.Single(r=>r.name=="Suspension bridge fragment"&&r.transform.parent.name.StartsWith("Past bridge"));
+   originals=originals.Concat(art.Where(r=>r==span||r.name=="Broken hanging plank"||r.name=="Broken rope post")).Distinct().ToArray();
+   crossing=new FirstCrossing(span,snow,past);
+  }
+  wasHidden=originals.Select(x=>x.forceRenderingOff).ToArray();
   range=Overlay.transform.Find("Distant peaks");peaks=range.GetComponentsInChildren<SpriteRenderer>();
   outlets=Overlay.GetComponentsInChildren<OutletVisual>(true);skins=Overlay.GetComponentsInChildren<FifthSkin>(true);
   foreach(var s in skins)s.Bind(transform);
@@ -33,6 +41,7 @@ public sealed class PreviewRoomStyle:MonoBehaviour{
   if(value)Sync();
  }
  void Sync(){
+  crossing?.Sync();
   bool old=flow.Past;
   if(snow.gameObject.activeSelf==old)snow.gameObject.SetActive(!old);
   if(past.gameObject.activeSelf!=old)past.gameObject.SetActive(old);
@@ -65,5 +74,5 @@ public sealed class PreviewRoomStyle:MonoBehaviour{
   if(Keyboard.current!=null&&Keyboard.current.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);
   if(ShowingNew)Sync();
  }
- void OnDestroy(){surfaces?.Dispose();strata?.Dispose();if(originals!=null)for(int i=0;i<originals.Length;i++)if(originals[i])originals[i].forceRenderingOff=wasHidden[i];}
+ void OnDestroy(){crossing?.Dispose();surfaces?.Dispose();strata?.Dispose();if(originals!=null)for(int i=0;i<originals.Length;i++)if(originals[i])originals[i].forceRenderingOff=wasHidden[i];}
 }}
