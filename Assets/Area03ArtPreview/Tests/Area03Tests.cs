@@ -4,6 +4,34 @@ namespace Area03ArtPreview.Tests{public class Area03Tests{
  PreviewLibrary Data=>AssetDatabase.LoadAssetAtPath<PreviewLibrary>("Assets/Area03ArtPreview/Generated/PreviewLibrary.asset");PreviewTour Tour=>Object.FindFirstObjectByType<PreviewTour>();
  IEnumerator Boot(){PreviewSession.End();EditorSceneManager.LoadSceneInPlayMode("Assets/Area03ArtPreview/Area03_ArtPreview.unity",new LoadSceneParameters(LoadSceneMode.Single));yield return null;yield return null;}
  string Collision(CaveRoom r)=>string.Join("|",r.GetComponentsInChildren<Collider2D>(true).Select(c=>c.name+":"+c.enabled+":"+c.bounds.ToString("F4")));
+ [UnityTest]public IEnumerator WideSpikesKeepRootsAndHazardLimits(){
+  yield return Boot();
+  int inspected=0;
+  for(int n=0;n<3;n++){
+   if(n>0){Tour.SelectRoom(n);yield return null;yield return null;}
+   var room=Tour.GetComponent<CaveRoom>();
+   var skins=room.GetComponent<PreviewRoomStyle>().Overlay.GetComponentsInChildren<CaveSkin>();
+   foreach(var h in room.hazards.Where(v=>v.name=="Static spikes"&&!v.falling)){
+    var box=h.volume.bounds;bool side=box.size.y>1;
+    var row=skins.Where(s=>s.source==h.transform&&s.kind==CaveSkin.Kind.Hazard)
+      .SelectMany(s=>s.targets).Where(r=>r.gameObject.activeInHierarchy&&r.enabled)
+      .OrderBy(r=>side?r.bounds.min.y:r.bounds.min.x).ToArray();
+    float cursor=side?box.min.y:box.min.x;
+    Assert.IsNotEmpty(row);
+    foreach(var r in row){
+     var b=r.bounds;
+     Assert.IsTrue(r.sprite.name.StartsWith("CaveStone"));
+     Assert.AreEqual(cursor,side?b.min.y:b.min.x,.002f);
+     Assert.AreEqual(.035f,side?b.max.x-box.max.x:box.min.y-b.min.y,.002f);
+     float reach=side?(box.max.x-b.min.x)/box.size.x:(b.max.y-box.min.y)/box.size.y;
+     Assert.That(reach,Is.InRange(.78f,1.002f));
+     cursor=side?b.max.y:b.max.x;
+    }
+    Assert.AreEqual(side?box.max.y:box.max.x,cursor,.002f);inspected++;
+   }
+  }
+  Assert.AreEqual(10,inspected);
+ }
  [UnityTest]public IEnumerator ThreeActualRoomsSixSectionWaypointsAndUniqueBindings(){yield return Boot();for(int n=0;n<3;n++){if(n>0){Tour.SelectRoom(n);yield return null;yield return null;}var t=Tour;var r=t.GetComponent<CaveRoom>();Assert.AreEqual("Area03_Room0"+(n+1),r.gameObject.scene.name);Assert.IsTrue(t.Browsing);Assert.IsTrue(r.Paused);Assert.IsFalse(r.enabled);Assert.IsFalse(r.AutoTick);var art=r.GetComponent<PreviewRoomStyle>();Assert.AreEqual(0,art.Overlay.GetComponentsInChildren<Collider2D>(true).Length);var skins=art.Overlay.GetComponentsInChildren<CaveSkin>();Assert.IsTrue(skins.All(s=>s.source!=null));var ms=skins.Where(s=>s.kind==CaveSkin.Kind.Mushroom).ToArray();Assert.AreEqual(r.mushrooms.Length,ms.Length);Assert.AreEqual(ms.Length,ms.Select(s=>s.source).Distinct().Count());string sig=Collision(r);var pos=r.player.Position;int deaths=r.Deaths;art.SetArt(false);yield return null;art.SetArt(true);yield return new WaitForSecondsRealtime(.2f);Assert.AreEqual(sig,Collision(r));Assert.AreEqual(pos,r.player.Position);Assert.AreEqual(deaths,r.Deaths);Assert.IsTrue(t.Points.Any(p=>p.label.Contains("第二段")));t.Overview();yield return null;Assert.That((Vector2)t.View.transform.position,Is.EqualTo(r.bounds.center));Assert.GreaterOrEqual(t.View.orthographicSize,r.bounds.height/2);t.MoveCameraTo(Vector2.one*999);Assert.That(t.View.transform.position.x,Is.EqualTo(r.bounds.xMax+5).Within(.01));t.JumpTo(0);t.SetGrid(true);Assert.Greater(t.GetComponentsInChildren<LineRenderer>().Length,0);t.ZoomBy(99999);Assert.AreEqual(1,t.View.orthographicSize);t.ResetZoom();t.ReturnToPlayer();yield return null;Assert.IsTrue(r.enabled);Assert.IsTrue(r.AutoTick);Assert.IsFalse(r.Paused);t.EnterBrowse();}}
  [UnityTest]public IEnumerator StateBindingsFollowRestoreWithoutChangingHistoryOrSolids(){yield return Boot();Tour.SelectRoom(1);yield return null;yield return null;var r=Tour.GetComponent<CaveRoom>();var skins=r.GetComponent<PreviewRoomStyle>().Overlay.GetComponentsInChildren<CaveSkin>();var crumble=r.crumbles[0];var skin=skins.First(s=>s.source==crumble.transform&&s.kind==CaveSkin.Kind.Crumble);float originalTop=crumble.solid.bounds.max.y;var saved=crumble.CaptureRewind();var warning=saved;warning.remaining=.2f;crumble.RestoreRewind(warning);skin.Sample(0);Assert.AreEqual(skin.frames[1],skin.targets[0].sprite);Assert.AreEqual(warning,crumble.CaptureRewind());var broken=warning;broken.collapsed=true;crumble.RestoreRewind(broken);skin.Sample(0);Assert.AreEqual(skin.frames[2],skin.targets[0].sprite);Assert.IsFalse(crumble.solid.enabled);Assert.Less(skin.targets[0].bounds.max.y,originalTop);r.GetComponent<PreviewRoomStyle>().SetArt(false);Assert.IsFalse(crumble.graphic.enabled);r.GetComponent<PreviewRoomStyle>().SetArt(true);crumble.RestoreRewind(saved);skin.Sample(0);Assert.IsTrue(crumble.solid.enabled);Assert.AreEqual(skin.frames[0],skin.targets[0].sprite);
  var m=r.mushrooms[0];var sm=skins.First(s=>s.source==m.transform&&s.kind==CaveSkin.Kind.Mushroom);var ms=m.CaptureRewind();var pressed=ms;pressed.pulse=.25f;m.RestoreRewind(pressed);sm.Sample(0);Assert.AreEqual(sm.frames[1],sm.targets[0].sprite);Assert.AreEqual(pressed,m.CaptureRewind());m.RestoreRewind(ms);sm.Sample(0);Assert.AreEqual(sm.frames[0],sm.targets[0].sprite);
