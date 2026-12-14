@@ -2,7 +2,7 @@ using System.Linq;using UnityEngine;using UnityEngine.InputSystem;using OneMoreT
 namespace Area03ArtPreview{
 [DefaultExecutionOrder(1100)]public sealed class PreviewRoomStyle:MonoBehaviour{
  public GameObject Overlay{get;private set;}public bool ShowingNew=>PreviewSession.NewArt;Renderer[] hidden;bool[] enabledBefore;PreviewLibrary library;CaveRoom room;bool initialized;
- public void Apply(RoomStyle style,PreviewLibrary data){room=GetComponent<CaveRoom>();library=data;hidden=style.hiddenRoots.Select(p=>CaveArtPath.Resolve(room.transform,p)?.GetComponent<Renderer>()).Where(r=>r!=null).Distinct().ToArray();enabledBefore=hidden.Select(r=>r.enabled).ToArray();Overlay=Instantiate(style.overlay,transform);Overlay.name="Area03 editable art overlay / no physics";GroundSpikes();WellCrystal.Dress(room,Overlay);foreach(var b in Overlay.GetComponentsInChildren<CaveSkin>(true))b.Bind(room);initialized=true;SetArt(PreviewSession.NewArt);}
+ public void Apply(RoomStyle style,PreviewLibrary data){room=GetComponent<CaveRoom>();library=data;hidden=style.hiddenRoots.Select(p=>CaveArtPath.Resolve(room.transform,p)?.GetComponent<Renderer>()).Where(r=>r!=null).Distinct().ToArray();enabledBefore=hidden.Select(r=>r.enabled).ToArray();Overlay=Instantiate(style.overlay,transform);Overlay.name="Area03 editable art overlay / no physics";MushroomArt.Dress(room,Overlay);GroundSpikes();WellCrystal.Dress(room,Overlay);foreach(var b in Overlay.GetComponentsInChildren<CaveSkin>(true))b.Bind(room);initialized=true;SetArt(PreviewSession.NewArt);}
  void GroundSpikes(){
   var skins=Overlay.GetComponentsInChildren<CaveSkin>(true);
   var ledge=skins.SelectMany(s=>s.targets).First(r=>r.name=="RockPlatformMiddle");
