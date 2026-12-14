@@ -71,8 +71,8 @@ public sealed class PreviewRoomStyle:MonoBehaviour{
  }
  void LateUpdate(){
   if(!Overlay)return;
-  if(Keyboard.current!=null&&Keyboard.current.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);
-  if(ShowingNew)Sync();
+  if(PreviewSession.Library&&Keyboard.current!=null&&Keyboard.current.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);
+  if(ShowingNew){Sync();if(!PreviewSession.Library)Sample(Time.time);}
  }
  void OnDestroy(){crossing?.Dispose();surfaces?.Dispose();strata?.Dispose();if(originals!=null)for(int i=0;i<originals.Length;i++)if(originals[i])originals[i].forceRenderingOff=wasHidden[i];}
 }}

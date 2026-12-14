@@ -1444,3 +1444,10 @@ Base33387dc, existingart/area02-preview; additiveAssets/Area03ArtPreview for Cam
 2026-12-14 最小視覺修訂：第三區三房背景重用現有SixRooms/Gallery.png，以深藍青藍低對比遠柱替代密紋背景，既有粗岩地層／機關未改。第二區Main_Room05/06/08補18段瀑布背襯岩壁（每段一個無碰撞SpriteRenderer，sorting -28），重用素材主案SandRockWall整圖，32PPU／Point；水流／水花在前，河面遮住底端，無新增站立面。瀑布動畫、Sprite、renderer參數、變換與比例已逐項核對不變。
 真實Unity檢查第三區代表鏡位、第二區三房（短／長／交錯瀑布）；新圖層引用與排序抽查通過，無新Collider。只做視覺檢查，未重跑整遊戲或通關測試。未重新生成圖片，未重建全房、未封包、未push／發布。原Prefab在Artifacts/VisualAdjustment_20261214/Before逐檔保留。Unity保持Main_Room06巡覽／模擬暫停，水動畫播放。
 畫面：Area03_Background.png、Area02_Room05_RockBacking.png、Area02_Room06_RockBacking.png、Area02_Room08_RockBacking.png；都在Artifacts/VisualAdjustment_20261214/。
+
+## 2026-12-14 · CampaignArt
+
+- PASS／Unity Editor 6000.6.0f1。執行 unity command run_tests --mode playmode --filter CampaignArtTests --async_tests，再用 test_status 取得結果。15 房各一套正確區域的美術，巡覽工具數為零，圖層未增加 Collider2D，保留死亡計數與主線身份，測試洞窟暫停、繼續、重生及山頂退出。
+- PASS／由主選單呼叫 StartJourney、EnterLevel，經 GameStructure.Advance 逐房轉接，另以 StartArea 及 OpenRoom 測試選關。五個獨立預覽入口各有一個巡覽工具，透過 SetArt 切回原版再恢復。截圖與載入紀錄在本機 Artifacts/CampaignCheck/index.html、check.txt、preview.txt。截圖為 Editor，攝於補上正式流程飄雪與落花更新之前。
+- PASS／macOS IL2CPP 非開發版，SceneFlow.CampaignScenePaths 共 18 場景。BuildReport Succeeded，包含五個 Resources 引用、五份原美術庫與 15 個 Overlay。唯一記錄錯誤是 /api/exec 等待主執行緒超過 5000ms，建置完成後再次讀取報告確認。見本機 Artifacts/CampaignCheck/build.txt。
+- NOT RUN／未逐房實際解謎走到出口、未實按全部鍵位，未在獨立 Player 走完 15 房，未測 Web。當前主線沒有磁碟讀檔入口。

@@ -52,6 +52,6 @@ namespace Area03ArtPreview{
   }
  }
  public void SetArt(bool value){PreviewSession.NewArt=value;if(!initialized)return;Overlay.SetActive(value);for(int i=0;i<hidden.Length;i++)if(hidden[i]!=null){var c=hidden[i].GetComponent<CaveCrumble>();hidden[i].enabled=value?false:c!=null?!c.Collapsed:enabledBefore[i];}}
- void LateUpdate(){if(!initialized)return;var k=Keyboard.current;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew)foreach(var r in hidden)if(r!=null)r.enabled=false;}
+ void LateUpdate(){if(!initialized)return;var k=PreviewSession.Library?Keyboard.current:null;if(k!=null&&k.f8Key.wasPressedThisFrame)SetArt(!ShowingNew);if(ShowingNew)foreach(var r in hidden)if(r!=null)r.enabled=false;}
 }
 }
