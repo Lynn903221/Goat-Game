@@ -1,3 +1,9 @@
+## 2026-12-14 · 瀑布換關修正
+
+Unity 6000.6.0f1 在獨立副本執行 `unity run . -- -buildTarget WebGL -executeMethod OneMoreTime.EditorTools.WebBuilder.Build`。WebGL 版本 `3C7EAC391DE331E2`，0 errors、10 warnings，建置報告 134,243,992 bytes。已核對四個 Build 檔案的版本雜湊及首頁引用，瀏覽器驗證範圍見 TEST_REPORT.md。
+
+本機輸出位於 `Artifacts/Web`，可執行 `python3 -m http.server 18745 --bind 127.0.0.1 --directory Artifacts/Web` 試玩。產物依 .gitignore 留在本機，未發布 itch.io。
+
 ## 2026-12-13 宅邸與遠端主線整合
 
 Unity Pipeline WebGL F7E875AC34CF9364 建置成功，0 errors、6 warnings。含 Debug_Ability4，輸出至 Artifacts/Web，未發布。先前的 Manor ZIP 仍為整合前版本。

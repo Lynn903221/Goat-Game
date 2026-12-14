@@ -79,6 +79,7 @@ public class WhirlpoolCrateTests {
   foreach(var pooled in source.pool)pooled.gameObject.SetActive(false);
   var crate=source.pool[0];crate.Restore(new FloatingObject2D.State{active=true,position=new Vector2(42,source.water.surfaceY+.35f),velocity=new Vector2(2.5f,0)});
   replay.player.ResetAt(new Vector2(14.5f,4));Physics2D.SyncTransforms();replay.SetRetryAnchor();
+  RecordingView.Frame(replay,crate.transform.position);
   var sprites=crate.GetComponentsInChildren<SpriteRenderer>();var colors=sprites.Select(sr=>sr.color).ToArray();
   for(int i=0;i<13;i++)replay.Step(default,true);
   Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);

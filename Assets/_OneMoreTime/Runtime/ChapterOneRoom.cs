@@ -248,7 +248,9 @@ public sealed class ChapterOneRoom : RewindParticipant {
  void CompleteTransition(){
   if(chapterFinale&&MainGameProgress.IsMainJourney){GameStructure.StartArea(3);return;}
   CurrentPhase=Phase.Complete;Fade=1;
-  if(!chapterFinale&&!string.IsNullOrEmpty(nextRoomScene)&&Application.CanStreamedLevelBeLoaded(nextRoomScene))SceneManager.LoadScene(GameStructure.Next(nextRoomScene));
+  if(chapterFinale||string.IsNullOrEmpty(nextRoomScene))return;
+  var destination=GameStructure.Next(nextRoomScene);
+  if(Application.CanStreamedLevelBeLoaded(destination))SceneManager.LoadScene(destination);
  }
  void Pose(){room.visual.Pose(room.player.Position,room.player.Facing,room.player.VisualState,room.player.VisualFrame,replay.State==RewindPlaytest.Mode.Rewinding?RewindPlaytest.ReplayColor:Color.white);}
  void LateUpdate(){if(room!=null&&room.view!=null)FrameCamera();}

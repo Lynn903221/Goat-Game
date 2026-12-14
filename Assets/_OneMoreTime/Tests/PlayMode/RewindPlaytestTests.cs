@@ -6,6 +6,14 @@ using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEditor.SceneManagement;
 namespace OneMoreTime.Tests {
+// Manual simulation advances multiple ticks without Unity's LateUpdate camera pass.
+static class RecordingView {
+ public static void Frame(RewindPlaytest replay,Vector2 center,float halfHeight=8f){
+  var camera=replay.view;
+  camera.orthographicSize=halfHeight;
+  camera.transform.position=new Vector3(center.x,center.y,camera.transform.position.z);
+ }
+}
 [Category("ChapterOneRegression")]
 public class RewindPlaytestTests {
  RewindPlaytest room;
@@ -27,7 +35,7 @@ public class RewindPlaytestTests {
   Step(true);Step();Assert.IsFalse(room.PlaybackBackwards);Assert.That(room.PlaybackSeconds,Is.EqualTo(.02f).Within(.001f));Assert.AreSame(saved,room.Memory);
  }
  [UnityTest]public IEnumerator ReverseRestoresRecordingStartAndMovingObjects(){
-  yield return Load();room.player.ResetAt(new Vector2(6.9f,0));Step();Hold();var start=room.Memory;var original=room.player.Position;var crate=room.crates[0].transform.position;var platform=room.platforms[0].CaptureRewind();
+  yield return Load();room.player.ResetAt(new Vector2(6.9f,0));Step();RecordingView.Frame(room,room.bounds.center,room.bounds.width);Hold();Assert.IsTrue(room.IsRecorded(room.platforms[0]));var original=room.player.Position;var crate=room.crates[0].transform.position;var platform=room.platforms[0].CaptureRewind();
   for(int i=0;i<80;i++)Step(move:1);Assert.Greater(room.crates[0].transform.position.x,crate.x+.5f);float endX=room.player.Position.x;
   Step(true);Step();Assert.AreEqual(RewindPlaytest.Mode.Rewinding,room.State);Assert.AreEqual(RewindPlaytest.ReplayColor,room.visual.renderer2D.color);Assert.Greater(room.player.Position.x,original.x+.5f,"Visible rewind must take multiple ticks");
   for(int i=0;i<110&&room.State==RewindPlaytest.Mode.Rewinding;i++)Step();Assert.AreEqual(RewindPlaytest.Mode.Ready,room.State);

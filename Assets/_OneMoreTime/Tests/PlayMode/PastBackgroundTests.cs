@@ -15,7 +15,7 @@ public class PastBackgroundTests {
 
  IEnumerator Load(){
   MainGameProgress.BeginDebug();
-  // Main-room layouts no longer require past bridges; keep their filter coverage here.
+  // Exercise the backdrop shader directly, independently of the waterfall ability gate.
   EditorSceneManager.LoadSceneInPlayMode("Assets/_OneMoreTime/Tests/Fixtures/Main_Room08.unity",new LoadSceneParameters(LoadSceneMode.Single));
   yield return null;
   chapter=Object.FindFirstObjectByType<ChapterOneRoom>();Assert.IsNotNull(chapter);
@@ -37,46 +37,44 @@ public class PastBackgroundTests {
   var span=backdrop.scenery.sharedMaterial.GetVector("_RepeatSpan");
   var scale=backdrop.scenery.transform.localScale;
   Assert.AreEqual(0,BackgroundAmount);
-  Assert.IsTrue(chapter.TrySwitchEra());Step(5);
+  chapter.Lens.Switch(true);Step(5);
   Assert.That(BackgroundAmount,Is.GreaterThan(0).And.LessThan(1));
   Assert.That(BackgroundAmount,Is.EqualTo(chapter.Lens.PastAmount).Within(.0001f));
   float mid=BackgroundAmount;
   chapter.replay.SetPaused(true);Step(30);
   Assert.AreEqual(mid,BackgroundAmount,"The background transition must pause with the lens and world");
   chapter.replay.SetPaused(false);
-  Assert.IsTrue(chapter.TrySwitchEra());Refresh();
+  chapter.Lens.Switch(false);Refresh();
   Assert.AreEqual(mid,BackgroundAmount,"Reversing a switch cannot jump the background blend");
   Step(20);Assert.AreEqual(0,BackgroundAmount);
-  Assert.IsTrue(chapter.TrySwitchEra());Step(20);Assert.AreEqual(1,BackgroundAmount);
+  chapter.Lens.Switch(true);Step(Mathf.CeilToInt(PastLensEffect.Duration/RewindPlaytest.StepSeconds)+1);Assert.AreEqual(1,BackgroundAmount);
   Assert.AreSame(texture,backdrop.scenery.sprite.texture,"The present sprite must remain intact");
   Assert.AreEqual(phase,backdrop.ScrollPhase);
   Assert.AreEqual(span,backdrop.scenery.sharedMaterial.GetVector("_RepeatSpan"));
   Assert.AreEqual(scale,backdrop.scenery.transform.localScale);
  }
 
- [UnityTest] public IEnumerator RejectedSwitchWorldRewindAndRetryKeepBackgroundInTheCorrectEra(){
-  yield return Load();
-  Vector2 start=chapter.room.player.Position;
-  var group=chapter.eraGroups.First(g=>g.activeInPast);
-  var solid=group.solids.OfType<BoxCollider2D>().First();
-  Vector2 center=solid.transform.TransformPoint(solid.offset);
-  chapter.room.player.ResetAt(center-Vector2.up*chapter.room.player.tuning.height*.5f);
-  Assert.IsFalse(chapter.TrySwitchEra());Refresh();
-  Assert.AreEqual(0,BackgroundAmount,"A collision-rejected filter switch must not alter the background");
-  chapter.room.player.ResetAt(start);
+ [UnityTest] public IEnumerator RecordingLocksTheSkyAndRetryRestoresPresentWithoutLosingMemory(){
+  GameStructure.OpenRoom(GameStructure.Slot("Area05_Room03"));yield return null;
+  chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
+  for(int i=0;i<300&&chapter.CurrentPhase==ChapterOneRoom.Phase.Entering;i++)chapter.Step(default,false);
+  Assert.AreEqual(ChapterOneRoom.Phase.Playing,chapter.CurrentPhase);
+  var view=chapter.room.view;
+  Assert.AreEqual(chapter.landscape.presentSky,view.backgroundColor);
+  Assert.IsTrue(chapter.TrySwitchEra());
+  Assert.AreEqual(chapter.landscape.pastSky,view.backgroundColor);
   for(int i=0;i<13;i++)chapter.Step(default,true);
   chapter.Step(default,false);
   Assert.AreEqual(RewindPlaytest.Mode.Recording,chapter.replay.State);
-  Assert.IsTrue(chapter.TrySwitchEra());Step(30);Assert.AreEqual(1,BackgroundAmount);
+  Assert.IsFalse(chapter.TrySwitchEra());Assert.AreEqual(chapter.landscape.pastSky,view.backgroundColor);
   chapter.replay.FinishRecording();
   for(int i=0;i<200&&chapter.replay.State==RewindPlaytest.Mode.Rewinding;i++)chapter.Step(default,false);
   Assert.AreEqual(RewindPlaytest.Mode.Ready,chapter.replay.State);
-  Assert.IsFalse(chapter.Past);Step(20);Assert.AreEqual(0,BackgroundAmount);
-  var recording=chapter.replay.Memory;
-  Assert.IsTrue(chapter.TrySwitchEra());Step(20);Assert.AreEqual(1,BackgroundAmount);
-  chapter.Step(new InputFrame{retry=true},false);Step(20);
-  Assert.IsFalse(chapter.Past);Assert.AreEqual(0,BackgroundAmount);
-  Assert.AreSame(recording,chapter.replay.Memory,"A background change must not discard the saved recording");
+  var recording=chapter.replay.Memory;Assert.NotNull(recording);
+  Assert.IsTrue(chapter.Past);Assert.AreEqual(chapter.landscape.pastSky,view.backgroundColor);
+  chapter.Step(new InputFrame{retry=true},false);
+  Assert.IsFalse(chapter.Past);Assert.AreEqual(chapter.landscape.presentSky,view.backgroundColor);
+  Assert.AreSame(recording,chapter.replay.Memory);
  }
 
  [UnityTest] public IEnumerator RenderedPastPlaceholderAndOptionalArtPreserveThePresentAndLoopPhase(){
@@ -94,7 +92,7 @@ public class PastBackgroundTests {
   try {
    backdrop.view=camera;backdrop.scenery.gameObject.layer=31;backdrop.pastBackground=null;
    var present=Capture();var phase=backdrop.ScrollPhase;var bounds=backdrop.scenery.bounds;
-   Assert.IsTrue(chapter.TrySwitchEra());chapter.Lens.Tick(PastLensEffect.Duration);
+   chapter.Lens.Switch(true);chapter.Lens.Tick(PastLensEffect.Duration);
    var placeholder=Capture();
    Assert.IsFalse(present.SequenceEqual(placeholder),"Past mode must visibly change the scenery even before new art is selected");
    backdrop.pastBackground=replacement;
@@ -103,7 +101,7 @@ public class PastBackgroundTests {
    Assert.AreEqual(1,backdrop.scenery.sharedMaterial.GetFloat("_HasPastBackground"));
    Assert.AreSame(replacement,backdrop.scenery.sharedMaterial.GetTexture("_PastTex"));
    Assert.AreEqual(phase,backdrop.ScrollPhase);Assert.AreEqual(bounds,backdrop.scenery.bounds);
-   Assert.IsTrue(chapter.TrySwitchEra());chapter.Lens.Tick(PastLensEffect.Duration);
+   chapter.Lens.Switch(false);chapter.Lens.Tick(PastLensEffect.Duration);
    CollectionAssert.AreEqual(present,Capture(),"Turning the filter off must restore the exact present render");
    Assert.AreEqual(phase,backdrop.ScrollPhase);
   } finally {

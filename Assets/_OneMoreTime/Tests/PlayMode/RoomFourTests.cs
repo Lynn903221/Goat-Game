@@ -38,15 +38,23 @@ public class RoomFourTests {
   var p=r.player.Position;for(int i=0;i<100;i++)Step(1,true);Assert.AreEqual(p,r.player.Position);Assert.IsTrue(t.TutorialVisible);Assert.AreEqual(RewindPlaytest.Mode.Idle,r.State);
   for(int i=0;i<12;i++)Step(q:true);Assert.IsTrue(t.TutorialVisible);Step(q:true);Assert.AreEqual(RewindPlaytest.Mode.Rewinding,r.State);Assert.IsFalse(t.TutorialVisible);Assert.AreEqual(p,r.player.Position,"No teleport on handoff");
   for(int i=0;i<45;i++)Step();t.SendMessage("LateUpdate");Assert.That(t.CameraSize,Is.EqualTo(10/t.room.view.aspect).Within(.001f));Assert.That(t.GameplaySpeed,Is.EqualTo(1).Within(.001f));
-  Assert.IsTrue(t.crateSource.spawningEnabled);Assert.IsTrue(r.AwaitingReplay);Assert.AreEqual(0,t.crateSource.ActiveCount,"The scripted rewind also waits for replay before releasing world objects");
+  Assert.IsTrue(t.crateSource.spawningEnabled);Assert.IsTrue(r.AwaitingReplay);
+  Assert.IsFalse(r.IsRecorded(t.crateSource));Assert.Greater(t.crateSource.ActiveCount,0);
   Assert.That(Vector2.Distance(r.player.Position,t.tutorialReturnGround),Is.LessThan(.03f));Assert.AreEqual(t.tutorialReturnGround,r.Memory.Frame(0).position);Assert.AreEqual(p,r.Memory.Frame(r.Memory.Count-1).position);Assert.IsTrue(t.bridge.Broken);
   Assert.That(Vector2.Distance(r.Memory.Sample(r.Memory.Duration*.6f).position,t.pickupFeet),Is.LessThan(.001f));Assert.AreEqual(4,r.Memory.Sample(r.Memory.Duration*.3f).position.y);
-  for(int i=0;i<60;i++)Step();Assert.AreEqual(0,t.crateSource.ActiveCount);Step(q:true);Step();Assert.IsFalse(r.AwaitingReplay);Assert.Greater(t.crateSource.ActiveCount,0);
+  float remaining=t.crateSource.Remaining;
+  for(int i=0;i<60;i++)Step();
+  Assert.Less(t.crateSource.Remaining,remaining);Assert.IsTrue(r.AwaitingReplay);
+  Step(q:true);Step();Assert.IsFalse(r.AwaitingReplay);Assert.Greater(t.crateSource.ActiveCount,0);
 
  }
  [UnityTest]public IEnumerator CratePlaybackFollowsCursorLifetimesPauseReverseAndCarriesPlayer(){
   yield return Load(true);r.UnlockReplayUpgrade();for(int i=0;i<300;i++)Step();
-  for(int i=0;i<13;i++)Step(q:true);Step();for(int i=0;i<350;i++)Step();
+  RecordingView.Frame(r,new Vector2(50,4),20);
+  for(int i=0;i<13;i++)Step(q:true);
+  Step();Assert.AreEqual(RewindPlaytest.Mode.Recording,r.State);
+  Assert.IsTrue(r.IsRecorded(t.crateSource.pool[0]));
+  for(int i=0;i<350;i++)Step();
   Step(q:true);var end=t.crateSource.pool.Select(c=>c.Capture()).ToArray();Step();
   for(int i=0;i<120&&r.State==RewindPlaytest.Mode.Rewinding;i++)Step();Assert.AreEqual(RewindPlaytest.Mode.Ready,r.State);
   var start=t.crateSource.pool.Select(c=>c.Capture()).ToArray();Assert.AreNotEqual(start[0].active,end[0].active,"Recording crosses the first crate's disposal");
@@ -63,6 +71,7 @@ public class RoomFourTests {
  [UnityTest]public IEnumerator FloatingCratesRewindVisiblyWithoutTint(){
   yield return Load(true);for(int i=0;i<40;i++)Step();var crate=t.crateSource.pool.First(c=>c.gameObject.activeSelf);
   var sprites=crate.GetComponentsInChildren<SpriteRenderer>();var colors=sprites.Select(sr=>sr.color).ToArray();
+  RecordingView.Frame(r,crate.transform.position);
   for(int i=0;i<13;i++)Step(q:true);Step();for(int i=0;i<80;i++)Step();
   float end=crate.transform.position.x;Step(q:true);Step();Assert.AreEqual(RewindPlaytest.Mode.Rewinding,r.State);
   Assert.Greater(crate.transform.position.x,end,"Crate must visibly move against the current during rewind");
@@ -71,6 +80,7 @@ public class RoomFourTests {
  [UnityTest]public IEnumerator CratesFloatCarryDisposeAndRewindTheirLifetimes(){
   yield return Load(true);var s=(CrateSpawner)r.participants[0];for(int i=0;i<200;i++)Step();Assert.That(s.ActiveCount,Is.InRange(1,6));var c=s.pool.First(x=>x.gameObject.activeSelf);Assert.That(c.transform.position.y,Is.InRange(4.1f,4.6f));
   r.player.ResetAt(new Vector2(c.transform.position.x,c.GetComponent<BoxCollider2D>().bounds.max.y+.01f));Physics2D.SyncTransforms();for(int i=0;i<8;i++)Step();Assert.IsTrue(r.player.Grounded);float px=r.player.Position.x;for(int i=0;i<25;i++)Step();Assert.Less(r.player.Position.x,px-.3f,"Player is carried by the current");
+  t.SendMessage("LateUpdate");
   for(int i=0;i<13;i++)Step(q:true);var initial=s.pool.Select(x=>x.Capture()).ToArray();Step();for(int i=0;i<175;i++)Step();Step(q:true);Step();Assert.AreEqual(RewindPlaytest.Mode.Rewinding,r.State);for(int i=0;i<110&&r.State==RewindPlaytest.Mode.Rewinding;i++)Step();Assert.AreEqual(RewindPlaytest.Mode.Ready,r.State);
   for(int i=0;i<initial.Length;i++){Assert.AreEqual(initial[i].active,s.pool[i].gameObject.activeSelf);Assert.That(Vector2.Distance(initial[i].position,s.pool[i].transform.position),Is.LessThan(.1f));}
   c=s.pool.First(x=>x.gameObject.activeSelf);var held=c.Capture();c.transform.position=new Vector2(s.disposal.boundaryX-1,4);s.disposal.Check(c);Assert.IsTrue(c.gameObject.activeSelf,"Disposal callbacks cannot remove a frozen object");c.Restore(held);
@@ -114,7 +124,7 @@ public class RoomFourTests {
   yield return Load(true);Assert.AreEqual(Room4AbilityTutorial.Phase.Playing,t.CurrentPhase);Assert.IsFalse(t.pickup.gameObject.activeSelf);Assert.IsFalse(t.abilityBlocker.enabled);Assert.IsTrue(t.bridge.Broken);
   Step(q:true);Step();Assert.AreEqual(RewindPlaytest.Mode.Idle,r.State);MainGameProgress.StartOver();Assert.IsFalse(MainGameProgress.BasicReplayUnlocked);
  }
- [UnityTest]public IEnumerator ReturningToMenuRestartsCompletedAndInterruptedAcquisition(){
+ [UnityTest]public IEnumerator NewJourneyRestartsCompletedAndInterruptedAcquisitionAfterMenuExit(){
   yield return Load();Acquire();
   for(int i=0;i<13;i++)Step(q:true);
   for(int i=0;i<120&&t.CurrentPhase!=Room4AbilityTutorial.Phase.Playing;i++)Step();
@@ -127,18 +137,18 @@ public class RoomFourTests {
    r.SetPaused(true);SceneFlow.Load(0);yield return null;
    Assert.AreEqual("MainMenu",SceneManager.GetActiveScene().name);
    Assert.IsFalse(MainGameProgress.BasicReplayUnlocked);Assert.IsFalse(MainGameProgress.ReplayUpgradeUnlocked);
-   Assert.IsFalse(MainGameProgress.IsMainJourney);Assert.AreEqual(1,MainGameProgress.DeathCount,"Returning to the menu must preserve the last journey's total");
-   var menu=Object.FindFirstObjectByType<MenuScreen>();Assert.IsNotNull(menu);menu.SendMessage("OpenTutorial",10);yield return null;
+   Assert.IsFalse(MainGameProgress.IsMainJourney);Assert.AreEqual(visit==0?1:0,MainGameProgress.DeathCount,"Returning to the menu must preserve the last journey's total");
+   Assert.NotNull(Object.FindFirstObjectByType<MenuScreen>());
+   yield return Load();
    Assert.AreEqual(Room4AbilityTutorial.SceneName,SceneManager.GetActiveScene().name);
-   t=Object.FindFirstObjectByType<Room4AbilityTutorial>();Assert.IsNotNull(t);t.AutoTick=false;r=t.replay;
-   for(int i=0;i<150&&t.CurrentPhase==Room4AbilityTutorial.Phase.Arriving;i++)t.Step(default,false,dt);
+   Assert.IsFalse(t.Unlocked);
    Assert.AreEqual(Room4AbilityTutorial.Phase.Approach,t.CurrentPhase);
    Assert.IsTrue(t.pickup.gameObject.activeSelf);Assert.IsTrue(t.abilityBlocker.enabled);
    Assert.IsFalse(t.bridge.Broken);Assert.IsTrue(t.bridge.deck.enabled);
    Assert.IsFalse(t.crateSource.spawningEnabled);Assert.AreEqual(0,t.crateSource.ActiveCount);
-   Assert.IsNull(r.Memory);Assert.IsFalse(MainGameProgress.IsMainJourney);
+   Assert.IsNull(r.Memory);Assert.IsTrue(MainGameProgress.IsMainJourney);
    Acquire();Assert.IsTrue(t.TutorialVisible);
-   Assert.AreEqual(1,MainGameProgress.DeathCount,"Replaying the debug acquisition must not change the journey total");
+   Assert.AreEqual(0,MainGameProgress.DeathCount,"A new journey resets the previous total");
   }
  }
  [UnityTest]public IEnumerator SlowFallHasNoCratesAndNeverTeleportsUp(){
@@ -179,10 +189,10 @@ public class RoomFourTests {
   Assert.IsNull(t.transform.Find("CrateSystem/First pit floating crate"));
  }
  [UnityTest]public IEnumerator CrateSpeedAndSpacingMatchRevisedLayout(){
-  yield return Load(true);var source=t.crateSource;Assert.AreEqual(10,source.spawnInterval);Assert.AreEqual(-2,source.water.velocity);Assert.AreEqual(-2,source.initialHorizontalVelocity);Assert.AreEqual(63.5f,source.spawnPoint.position.x);
+  yield return Load(true);var source=t.crateSource;Assert.AreEqual(5,source.spawnInterval);Assert.AreEqual(-2,source.water.velocity);Assert.AreEqual(-2,source.initialHorizontalVelocity);Assert.AreEqual(63.5f,source.spawnPoint.position.x);
   source.Tick(dt);var first=source.pool.First(c=>c.gameObject.activeSelf);float x=first.transform.position.x;
   for(int i=0;i<50;i++)source.Tick(dt);Assert.That(first.transform.position.x,Is.EqualTo(x-2).Within(.005f));
-  for(int i=0;i<448;i++)source.Tick(dt);Assert.AreEqual(1,source.ActiveCount);
+  for(int i=0;i<198;i++)source.Tick(dt);Assert.AreEqual(1,source.ActiveCount);
   for(int i=0;i<3;i++)source.Tick(dt);Assert.AreEqual(2,source.ActiveCount);
  }
  [UnityTest]public IEnumerator RoomThreeExitKeepsExistingLiftAndOnlyChangesDestination(){

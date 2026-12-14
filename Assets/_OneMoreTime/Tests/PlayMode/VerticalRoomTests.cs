@@ -79,15 +79,16 @@ public class VerticalRoomTests {
   Assert.Greater(room.checkpoints[0].eyes[0].color.g,.9f);Assert.Greater(room.checkpoints[1].eyes[0].color.g,.9f);
  }
  [UnityTest]public IEnumerator FinalPlateOpensLiftAndTransfersUpward(){
+  MainGameProgress.StartOver();
   yield return Load();Assert.IsFalse(room.lift.Open);Place(new Vector2(25.5f,39));Snap();
   for(int i=0;i<100&&room.Phase==MainRoom.RoomPhase.Playing;i++)Step(1);Assert.AreEqual(MainRoom.RoomPhase.Exiting,room.Phase);float y=room.player.Position.y;for(int i=0;i<12;i++)Step(-1,true);Assert.Greater(room.player.Position.y,y);
   for(int i=0;i<150&&room.Phase!=MainRoom.RoomPhase.Complete;i++)Step();yield return null;
-  Assert.AreEqual("Main_Room04",SceneManager.GetActiveScene().name);
-  var arrival=Object.FindAnyObjectByType<ChapterOneRoom>();Assert.IsNotNull(arrival);arrival.AutoTick=false;
-  Assert.AreEqual(4,arrival.roomNumber);Assert.IsTrue(arrival.room.lift.arrival);Assert.AreEqual(new Vector2(2,1),arrival.room.lift.dock);
-  for(int i=0;i<300&&arrival.CurrentPhase==ChapterOneRoom.Phase.Entering;i++)arrival.Step(default,false);
-  Assert.AreEqual(ChapterOneRoom.Phase.Playing,arrival.CurrentPhase);Assert.IsFalse(arrival.room.lift.Riding);
-  Assert.That(arrival.room.player.Position.y,Is.EqualTo(1).Within(.02f));Assert.IsFalse(arrival.ReplayAvailable);
+  Assert.AreEqual("Main_Room05",SceneManager.GetActiveScene().name);
+  var arrival=Object.FindAnyObjectByType<Room4AbilityTutorial>();Assert.NotNull(arrival);arrival.AutoTick=false;
+  Assert.IsNull(arrival.room.lift);
+  for(int i=0;i<300&&arrival.CurrentPhase==Room4AbilityTutorial.Phase.Arriving;i++)arrival.Step(default,false,.02f);
+  Assert.AreEqual(Room4AbilityTutorial.Phase.Approach,arrival.CurrentPhase);
+  Assert.That(arrival.room.player.Position.y,Is.EqualTo(4).Within(.02f));Assert.IsFalse(arrival.Unlocked);
  }
 }
 }

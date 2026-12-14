@@ -21,16 +21,16 @@ public class CaveRoomTests {
  [UnityTest]public IEnumerator IndependentScenesAndSafeCheckpoints(){
   for(int n=1;n<=3;n++){yield return Load(n);Assert.AreEqual(n,room.roomNumber);Assert.IsFalse(room.Recording);Assert.IsNull(room.Memory);Assert.Greater(room.mushrooms.Length,8);Assert.GreaterOrEqual(room.checkpoints.Length,3);Assert.Greater(room.crumbles.Length,n==1?1:0);Assert.AreEqual(1,Object.FindObjectsByType<PlayerMotor2D>(FindObjectsSortMode.None).Length);Tick(15);Assert.AreEqual(0,room.Deaths);Assert.AreEqual("Cave_Room0"+n,SceneManager.GetActiveScene().name);foreach(var checkpoint in room.checkpoints){room.player.ResetAt(checkpoint.transform.position);Tick(1);Assert.That(Vector2.Distance(room.RespawnPoint,checkpoint.transform.position),Is.LessThan(.1f));room.Step(new InputFrame{retry=true},.02f);Assert.That(Vector2.Distance(room.player.Position,checkpoint.transform.position),Is.LessThan(.1f));}}
  }
- [UnityTest]public IEnumerator FreezeTraceDeathAndResetRespectSingleMemory(){
+ [UnityTest]public IEnumerator FreezeAndTraceCoexistAcrossDeathAndReset(){
   yield return Load(1);Tick(2);var position=room.player.Position;
   room.Step(new InputFrame{freeze=true},.02f);var frozen=room.Memory;Assert.AreEqual(MemoryKind.Freeze,frozen.Kind);Assert.IsTrue(room.shutter.HasSnapshot);Assert.AreEqual(position,room.player.Position);
   Tick(18);room.player.ResetAt(new Vector2(3,1));room.Step(new InputFrame{freeze=true},.02f);Assert.AreNotSame(frozen,room.Memory);Assert.That(room.Memory.FreezePose.position.y,Is.EqualTo(1));Tick(18);
   var kept=room.Memory;for(int i=0;i<10;i++){room.Step(new InputFrame{retry=true},.02f);Assert.AreSame(kept,room.Memory);}
-  TraceButton();Assert.IsTrue(room.Recording);Assert.IsFalse(room.shutter.HasSnapshot);Tick(20);TraceButton();Assert.AreEqual(MemoryKind.Trace,room.Memory.Kind);Assert.IsFalse(room.echo.Active);var trace=room.Memory;
+  TraceButton();Assert.IsTrue(room.Recording);Assert.IsTrue(room.shutter.HasSnapshot);Tick(20);TraceButton();Assert.AreEqual(MemoryKind.Trace,room.Memory.Kind);Assert.IsFalse(room.echo.Active);var trace=room.Memory;
   TraceButton();Assert.AreEqual(PlaybackState.Playing,room.Playback);Tick(3);TraceButton();Assert.That(room.PlaybackTime,Is.LessThan(.05f),"A tap restarts the replay");
   room.Step(new InputFrame{retry=true},.02f);Assert.AreSame(trace,room.Memory);Assert.AreEqual(PlaybackState.Ready,room.Playback);
-  room.Step(new InputFrame{freeze=true},.02f);Assert.AreEqual(MemoryKind.Freeze,room.Memory.Kind);Assert.IsNull(room.replay.Memory);Tick(18);
-  TraceButton();Tick(20);room.player.ResetAt(new Vector2(0,-20));Tick(1);Assert.AreEqual(RewindPlaytest.Mode.Rewinding,room.replay.State);Assert.NotNull(room.Memory);Assert.AreEqual(1,room.Deaths);Tick(120);Assert.AreEqual(RewindPlaytest.Mode.Ready,room.replay.State);
+  room.Step(new InputFrame{freeze=true},.02f);Assert.IsTrue(room.shutter.HasSnapshot);Assert.AreSame(trace,room.replay.Memory);Tick(18);
+  for(int i=0;i<14;i++)room.Step(default,.02f,true);Assert.IsTrue(room.Recording);Tick(20);room.player.ResetAt(new Vector2(0,-20));Tick(1);Assert.AreEqual(RewindPlaytest.Mode.Rewinding,room.replay.State);Assert.NotNull(room.replay.Memory);Assert.AreEqual(1,room.Deaths);Tick(120);Assert.AreEqual(RewindPlaytest.Mode.Ready,room.replay.State);Assert.IsTrue(room.shutter.HasSnapshot);
  }
  [UnityTest]public IEnumerator MushroomsLaunchWithoutJumpAndHazardsRespawn(){
   yield return Load(2);var m=room.mushrooms[0];room.player.ResetAt((Vector2)m.transform.position+Vector2.up*.2f);Tick(1);Assert.Greater(room.player.Velocity.y,15);Assert.AreEqual(1,m.Bounces);Tick(5);Assert.Greater(room.player.Position.y,m.transform.position.y+1.2f,"Releasing Space must not cancel mushroom impulse");
@@ -55,10 +55,10 @@ public class CaveRoomTests {
    Assert.IsTrue(reached,"Frozen goat must enable ledge "+pair);
   }
  }
- [UnityTest]public IEnumerator LaterRoomsStartIndependentlyAndResonanceKeepsSingleMemory(){
+ [UnityTest]public IEnumerator LaterRoomsStartIndependentlyAndResonanceKeepsFreezeDuringRecording(){
   for(int n=4;n<=5;n++){yield return Load(n);Tick(10);Assert.AreEqual(0,room.Deaths);Assert.IsFalse(room.ChapterMode);Assert.IsFalse(room.resonance.Latched);
    room.player.ResetAt(room.resonance.captureArea.center);room.Step(new InputFrame{freeze=true},.02f);Assert.IsTrue(room.resonance.Latched);Tick(18);
-   room.player.ResetAt(room.spawn);TraceButton();Assert.IsTrue(room.Recording);Assert.IsNull(room.Memory);Assert.IsTrue(room.resonance.support.enabled);Tick(20);TraceButton();Assert.AreEqual(MemoryKind.Trace,room.Memory.Kind);Assert.IsTrue(room.resonance.Latched);room.Step(new InputFrame{retry=true},.02f);Assert.IsTrue(room.resonance.Latched);
+   room.player.ResetAt(room.spawn);TraceButton();Assert.IsTrue(room.Recording);Assert.AreEqual(MemoryKind.Freeze,room.Memory.Kind);Assert.IsTrue(room.resonance.support.enabled);Tick(20);TraceButton();Assert.AreEqual(MemoryKind.Trace,room.Memory.Kind);Assert.IsTrue(room.resonance.Latched);room.Step(new InputFrame{retry=true},.02f);Assert.IsTrue(room.resonance.Latched);
   }
  }
  [UnityTest]public IEnumerator RoomFourRecordedJumpCarriesPlayerToUpperLedge(){
@@ -80,17 +80,21 @@ public class CaveRoomTests {
   room.Step(new InputFrame{retry=true},.02f);Assert.IsFalse(gate.Open);Assert.AreEqual(0,gate.Remaining);Assert.IsFalse(gate.Passed);Assert.AreEqual(PlaybackState.Ready,room.Playback);
   room.player.ResetAt(new Vector2(133,53.5f));Tick(70,new InputFrame{move=1});Assert.Less(room.player.Position.x,134.3f,"Closed stone gate must physically block the player");
  }
- [UnityTest]public IEnumerator ChapterRunsSevenScenesAndClearsRoomLocalMemories(){
-  CaveChapter.Start();yield return null;
-  for(int n=1;n<=CaveChapter.RoomCount;n++){
-   room=Object.FindAnyObjectByType<CaveRoom>();Assert.AreEqual(n,room.roomNumber);room.AutoTick=false;room.SetPaused(false);Assert.IsTrue(room.ChapterMode);Assert.IsNull(room.Memory);Assert.IsFalse(room.Recording);Assert.That(room.player.Position.x,Is.EqualTo(room.spawn.x).Within(.1f));
-   if(n==6){room.player.ResetAt(room.exploration.pickup);room.exploration.Interact();}
-   if(n==5){room.player.ResetAt(room.timedGate.plate.transform.position);Tick(2);Assert.IsTrue(room.timedGate.Open);}
-   else{room.Step(new InputFrame{freeze=true},.02f);Assert.NotNull(room.Memory);Tick(18);}
-   room.player.ResetAt(room.goal.center);Tick(1);Assert.IsTrue(room.Complete);Tick(45);yield return null;
-   if(n<CaveChapter.RoomCount)Assert.AreEqual(CaveChapter.Scene(n+1),SceneManager.GetActiveScene().name);
+ [UnityTest]public IEnumerator CampaignCaveRoomsClearBothMemoriesOnTransition(){
+  MainGameProgress.StartOver();GameStructure.StartArea(3);yield return null;
+  foreach(var scene in new[]{"Area03_Room01","Area03_Room02","Area03_Room03"}){
+   Assert.AreEqual(scene,SceneManager.GetActiveScene().name);
+   room=Object.FindAnyObjectByType<CaveRoom>();room.AutoTick=false;room.SetPaused(false);
+   Assert.IsTrue(room.ChapterMode);Assert.IsNull(room.Memory);Assert.IsFalse(room.Recording);
+   Assert.IsFalse(room.shutter.HasSnapshot);Assert.IsNull(room.replay.Memory);
+   room.Step(new InputFrame{freeze=true},.02f);Tick(18);
+   TraceButton();Tick(20);TraceButton();
+   Assert.IsTrue(room.shutter.HasSnapshot);Assert.NotNull(room.replay.Memory);
+   Assert.IsTrue(GameStructure.Advance(scene));yield return null;
   }
-  Assert.AreEqual("Cave_Room07",SceneManager.GetActiveScene().name);Assert.IsTrue(room.Complete);CaveChapter.Leave();
+  Assert.AreEqual("Area04_Room01",SceneManager.GetActiveScene().name);
+  room=Object.FindAnyObjectByType<CaveRoom>();Assert.IsFalse(room.shutter.HasSnapshot);Assert.IsNull(room.replay.Memory);
+  CaveChapter.Leave();
  }
  [UnityTest]public IEnumerator RoomThreeStonesWarnFromSafeWaitingLedges(){
   yield return Load(3);
@@ -112,7 +116,7 @@ public class CaveRoomTests {
  [UnityTest]public IEnumerator CaptureFeedbackTracksOnlySuccessfulActionsAndPauses(){
   yield return Load(4);Tick(1);room.Step(new InputFrame{freeze=true},.02f);Assert.IsTrue(room.shutter.Snapping);var position=room.player.Position;Tick(5);Assert.AreEqual(position,room.player.Position);
   room.SetPaused(true);float progress=room.shutter.SnapProgress;Tick(25);Assert.AreEqual(progress,room.shutter.SnapProgress);room.SetPaused(false);Tick(18);Assert.IsFalse(room.shutter.Snapping);
-  TraceButton();Assert.IsTrue(room.Recording);Tick(20);float duration=room.replay.RecordSeconds;room.SetPaused(true);Tick(25);Assert.AreEqual(duration,room.replay.RecordSeconds);room.SetPaused(false);TraceButton();Assert.NotNull(room.Memory);Assert.IsFalse(room.shutter.HasSnapshot);
+  TraceButton();Assert.IsTrue(room.Recording);Tick(20);float duration=room.replay.RecordSeconds;room.SetPaused(true);Tick(25);Assert.AreEqual(duration,room.replay.RecordSeconds);room.SetPaused(false);TraceButton();Assert.NotNull(room.replay.Memory);Assert.IsTrue(room.shutter.HasSnapshot);
  }
  [UnityTest]public IEnumerator MainMenuStartsJourneyWithExistingStory(){
   EditorSceneManager.LoadSceneInPlayMode("Assets/_OneMoreTime/Scenes/MainMenu.unity",new LoadSceneParameters(LoadSceneMode.Single));yield return null;

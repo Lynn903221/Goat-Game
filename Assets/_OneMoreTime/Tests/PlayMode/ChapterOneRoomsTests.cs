@@ -56,26 +56,39 @@ public class ChapterOneRoomsTests {
    Assert.IsEmpty(ceilingHits.Where(hit=>!hit.collider.isTrigger).ToArray(),"The camera boundary must not add a ceiling");
   }
  }
- [UnityTest] public IEnumerator FilterChangesBackgroundBridgesAndWorldRewindRestoresEra(){
-  yield return Load(8,debug:true,fixture:true);Assert.IsNotEmpty(chapter.eraGroups);Assert.IsFalse(chapter.Past);
+ IEnumerator LoadSummitApproach(){
+  GameStructure.OpenRoom(GameStructure.Slot("Area05_Room03"));yield return null;
+  chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
+  replay=chapter.replay;
+  for(int i=0;i<300&&chapter.CurrentPhase==ChapterOneRoom.Phase.Entering;i++)chapter.Step(default,false);
+  Assert.AreEqual(ChapterOneRoom.Phase.Playing,chapter.CurrentPhase);
+  Assert.IsTrue(chapter.FilterAvailable);
+ }
+ [UnityTest] public IEnumerator FilterChangesTerrainAndRecordingLocksTheCurrentEra(){
+  yield return LoadSummitApproach();Assert.IsNotEmpty(chapter.eraGroups);Assert.IsFalse(chapter.Past);
   var artwork=chapter.eraGroups.SelectMany(g=>g.artwork).ToArray();var colors=artwork.Select(a=>a.color).ToArray();
   foreach(var g in chapter.eraGroups)Assert.IsTrue(g.solids.All(c=>c.enabled!=g.activeInPast));
-  Record(5);Assert.IsTrue(chapter.TrySwitchEra());Assert.IsTrue(chapter.Past);
+  Assert.IsTrue(chapter.TrySwitchEra());Assert.IsTrue(chapter.Past);
   foreach(var g in chapter.eraGroups)Assert.IsTrue(g.solids.All(c=>c.enabled==g.activeInPast));
   foreach(var g in chapter.eraGroups.Where(g=>g.activeInPast))for(int i=0;i<g.artwork.Length;i++)Assert.AreEqual(g.activeColors[i],g.artwork[i].color,"Active bridges must recover their authored colors after Editor serialization");
-  for(int i=0;i<30;i++)chapter.Step(default,false);
-  Finish();Assert.IsFalse(chapter.Past,"Fast world rewind must restore the recorded starting era");
+  Record(30);Assert.IsFalse(chapter.TrySwitchEra());Assert.IsTrue(chapter.Past);
+  Finish();Assert.IsTrue(chapter.Past);Assert.IsTrue(replay.RecordedInPast);
+  Assert.IsTrue(chapter.TrySwitchEra());Assert.IsFalse(chapter.Past);
   foreach(var g in chapter.eraGroups)Assert.IsTrue(g.solids.All(c=>c.enabled!=g.activeInPast));
-  for(int i=0;i<artwork.Length;i++)Assert.AreEqual(colors[i],artwork[i].color,"State-only rewind must not tint the entire room");
+  for(int i=0;i<artwork.Length;i++)Assert.AreEqual(colors[i],artwork[i].color,"Switching back restores the original artwork");
  }
- [UnityTest] public IEnumerator FilterRefusesToMaterializeABridgeInsideThePlayer(){
-  yield return Load(8,debug:true,fixture:true);
-  var group=chapter.eraGroups.First(g=>g.activeInPast);
-  var solid=group.solids.OfType<BoxCollider2D>().First();
-  Vector2 center=solid.transform.TransformPoint(solid.offset);
+ [UnityTest] public IEnumerator SwitchingEraResolvesOverlapWithNewlySolidTerrain(){
+  yield return LoadSummitApproach();
+  Assert.IsTrue(chapter.TrySwitchEra());
+  var ice=chapter.GetComponentsInChildren<BoxCollider2D>(true).Single(c=>c.name=="Tall present ice wall");
+  Assert.IsFalse(ice.enabled);
+  var center=(Vector2)ice.transform.TransformPoint(ice.offset);
   replay.player.ResetAt(center-Vector2.up*replay.player.tuning.height*.5f);
-  Assert.IsTrue(group.WouldEmbed(new Rect(replay.player.Position-new Vector2(replay.player.tuning.width*.5f,0),new Vector2(replay.player.tuning.width,replay.player.tuning.height))));
-  Assert.IsFalse(chapter.TrySwitchEra());Assert.IsFalse(chapter.Past);Assert.IsFalse(solid.enabled);
+  Physics2D.SyncTransforms();
+  var embedded=replay.player.Position;
+  Assert.IsTrue(chapter.TrySwitchEra());Assert.IsFalse(chapter.Past);Assert.IsTrue(ice.enabled);
+  Assert.Greater(Vector2.Distance(embedded,replay.player.Position),.2f);
+  Assert.IsFalse(Physics2D.Distance(replay.player.GetComponent<BoxCollider2D>(),ice).isOverlapped);
  }
  [UnityTest] public IEnumerator CheckpointRetryKeepsSavedReplayAndRestoresSafeState(){
   yield return Load(7);
@@ -101,26 +114,28 @@ public class ChapterOneRoomsTests {
   chapter.Step(default,false);Assert.IsTrue(plate.Pressed,"Replay must press plates through the same room clock");Assert.IsTrue(platform.Active);
   replay.echo.Clear();chapter.Step(default,false);Assert.IsFalse(plate.Pressed);
  }
- [UnityTest] public IEnumerator FloatingTimberReplaysBothDirectionsWithTheDebugUpgrade(){
+ [UnityTest] public IEnumerator WaterfallTimberMovesDownstreamAndIgnoresAdvancedInputs(){
   yield return Load(8,debug:true,fixture:true);
-  Assert.IsTrue(replay.ReplayUpgradeUnlocked);Assert.IsTrue(MainGameProgress.ReplayUpgradeUnlocked);
+  Assert.IsFalse(replay.ReplayUpgradeUnlocked);Assert.IsFalse(MainGameProgress.ReplayUpgradeUnlocked);
   replay.player.ResetAt(chapter.room.start);for(int i=0;i<5;i++)chapter.Step(default,false);
   var source=replay.participants.OfType<CrateSpawner>().First();
-  Assert.AreEqual(-2,source.water.velocity);Assert.AreEqual(10,source.spawnInterval);Assert.IsTrue(source.affectedByRewind);
+  Assert.AreEqual(2,source.water.velocity);Assert.AreEqual(10,source.spawnInterval);Assert.IsTrue(source.affectedByRewind);
+  RecordingView.Frame(replay,source.spawnPoint.position);
   Record(75);var item=source.pool.First(c=>c.gameObject.activeSelf);var art=item.GetComponentsInChildren<SpriteRenderer>().First();var color=art.color;
   Finish();float initial=item.transform.position.x;
   chapter.Step(default,true);chapter.Step(default,false);for(int i=0;i<25;i++)chapter.Step(default,false);
-  float forward=item.transform.position.x;Assert.Less(forward,initial-.5f);
-  for(int i=0;i<10;i++)chapter.Step(default,false,false,false,true);Assert.That(item.transform.position.x,Is.EqualTo(forward).Within(.001f));
-  chapter.Step(default,false,false,true);for(int i=0;i<15;i++)chapter.Step(default,false);
-  Assert.Greater(item.transform.position.x,forward+.4f);Assert.AreEqual(color,art.color);
-  yield return Load(8,true,fixture:true);Assert.IsTrue(replay.ReplayUpgradeUnlocked,"The debug upgrade survives a room reload");
+  float forward=item.transform.position.x;Assert.Greater(forward,initial+.5f);
+  for(int i=0;i<10;i++)chapter.Step(default,false,false,false,true);
+  Assert.IsFalse(replay.PlaybackHeld);Assert.Greater(item.transform.position.x,forward);
+  chapter.Step(default,false,false,true);Assert.IsFalse(replay.PlaybackBackwards);
+  Assert.AreEqual(color,art.color);
+  yield return Load(8,true,fixture:true);Assert.IsFalse(replay.ReplayUpgradeUnlocked);
  }
- [UnityTest] public IEnumerator WaterfallCavernFinishesChapterWithoutInventingAChapterTwoScene(){
-  yield return Load(8);Assert.IsTrue(chapter.chapterFinale);
+ [UnityTest] public IEnumerator WaterfallPracticeEndsLocallyWithoutEnteringTheCave(){
+  yield return Load(8,debug:true);Assert.IsTrue(chapter.chapterFinale);
   var foreground=chapter.GetComponentsInChildren<WaterFeature>(true).Where(f=>f.foreground).ToArray();Assert.IsNotEmpty(foreground);
   Assert.IsTrue(foreground.All(f=>f.GetComponents<Collider2D>().Length==0));
-  chapter.nextRoomScene="ChapterTwoNotImplemented";
+  Assert.IsFalse(MainGameProgress.IsMainJourney);
   var area=chapter.exitArea;replay.player.ResetAt(new Vector2(area.center.x,area.yMin+2));
   Physics2D.SyncTransforms();
   for(int i=0;i<100&&chapter.CurrentPhase==ChapterOneRoom.Phase.Playing;i++)chapter.Step(default,false);
@@ -129,31 +144,29 @@ public class ChapterOneRoomsTests {
   Assert.AreEqual(ChapterOneRoom.Phase.Complete,chapter.CurrentPhase);Assert.AreEqual(1,chapter.Fade);
   Assert.AreEqual("Main_Room08",SceneManager.GetActiveScene().name);
  }
- [UnityTest] public IEnumerator RecordedApproachingLogCanBeBoardedReversedAndRiddenToTheNextBank(){
+ [UnityTest] public IEnumerator RecordedDownstreamTimberCarriesPlayerToTheNextBank(){
   yield return Load(8,debug:true,fixture:true);
-  // Setup only: place the goat on the authored high-stream west bank.
-  // Recording, boarding, upstream carry and the final jump all use the room clock.
+  // The waterfall now runs downstream without the advanced replay upgrade.
   replay.player.ResetAt(new Vector2(55.5f,29.51f));Physics2D.SyncTransforms();
   for(int i=0;i<5;i++)chapter.Step(default,false);
-  Assert.IsTrue(replay.ReplayUpgradeUnlocked);
+  Assert.IsFalse(replay.ReplayUpgradeUnlocked);
   var source=replay.participants.OfType<CrateSpawner>().First();
   var log=source.pool.First(c=>c.gameObject.activeSelf);var deck=log.GetComponent<BoxCollider2D>();
-  Record(0);
-  for(int i=0;i<400&&log.transform.position.x>57.9f;i++)chapter.Step(default,false);
-  Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);Assert.That(log.transform.position.x,Is.InRange(57.8f,57.95f));
-  Finish();Assert.Greater(log.transform.position.x,68.5f,"The saved route must include the far side of the authored high stream");
-
+  RecordingView.Frame(replay,source.spawnPoint.position);
+  Record(0);Assert.IsTrue(replay.IsRecorded(log));
+  for(int i=0;i<400&&log.transform.position.x<71.5f;i++)chapter.Step(default,false);
+  Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);
+  Assert.GreaterOrEqual(log.transform.position.x,71.5f);
+  Finish();Assert.Less(log.transform.position.x,59);
   chapter.Step(default,true);chapter.Step(default,false);
-  for(int i=0;i<400&&log.transform.position.x>59.1f;i++)chapter.Step(default,false);
-  // Walk off the bank onto the arriving log; do not teleport onto its collider.
   for(int i=0;i<80&&replay.player.GroundCollider!=deck;i++)chapter.Step(new InputFrame{move=1},false);
   Assert.AreEqual(ChapterOneRoom.Phase.Playing,chapter.CurrentPhase,"Boarding must stay above the drowning volume");
   Assert.AreSame(deck,replay.player.GroundCollider);Assert.IsTrue(replay.player.Grounded);
   for(int i=0;i<5;i++)chapter.Step(default,false);
   float boardX=replay.player.Position.x;
-  chapter.Step(default,false,false,true);Assert.IsTrue(replay.PlaybackBackwards);
-  for(int i=0;i<400&&log.transform.position.x<68.5f;i++)chapter.Step(default,false);
-  Assert.That(replay.player.Position.x-boardX,Is.GreaterThan(9),"Reverse replay must carry the live goat across most of the stream");
+  Assert.IsFalse(replay.PlaybackBackwards);
+  for(int i=0;i<400&&log.transform.position.x<70.5f;i++)chapter.Step(default,false);
+  Assert.That(replay.player.Position.x-boardX,Is.GreaterThan(9),"The replay must carry the goat across the stream");
   Assert.AreSame(deck,replay.player.GroundCollider);Assert.IsTrue(replay.player.Grounded);
 
   chapter.Step(new InputFrame{move=1,jump=true,held=true},false);
@@ -162,7 +175,7 @@ public class ChapterOneRoomsTests {
    chapter.Step(new InputFrame{move=replay.player.Position.x<73?1:0,held=true},false);
    if(i>5&&replay.player.Grounded){landed=true;break;}
   }
-  Assert.IsTrue(landed,"The ordinary three-unit jump must reach the far bank from the reversed log");
+  Assert.IsTrue(landed,"The ordinary three-unit jump must reach the far bank from the moving log: "+replay.player.Position+" phase="+chapter.CurrentPhase+" log="+log.transform.position);
   Assert.AreEqual(ChapterOneRoom.Phase.Playing,chapter.CurrentPhase);
   Assert.That(replay.player.Position.x,Is.InRange(72,77));Assert.That(replay.player.Position.y,Is.EqualTo(30.5f).Within(.025f));
   Assert.AreNotSame(deck,replay.player.GroundCollider);
@@ -174,7 +187,8 @@ public class ChapterOneRoomsTests {
   replay.player.ResetAt(position);Physics2D.SyncTransforms();
   for(int i=0;i<3;i++)chapter.Step(default,false);
   Assert.IsTrue(bridge.Armed);Assert.IsFalse(bridge.Collapsed);
-  Record(0);float remaining=bridge.Remaining;Assert.Greater(remaining,.1f);
+  RecordingView.Frame(replay,deck.bounds.center);
+  Record(0);Assert.IsTrue(replay.IsRecorded(bridge));float remaining=bridge.Remaining;Assert.Greater(remaining,.1f);
   replay.player.ResetAt(chapter.room.start);
   for(int i=0;i<60;i++)chapter.Step(default,false);
   Assert.IsTrue(bridge.Collapsed);Assert.IsFalse(deck.enabled);

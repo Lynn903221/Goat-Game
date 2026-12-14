@@ -1,3 +1,13 @@
+## 2026-12-14 · 瀑布 2-2 → 2-3 轉場與測試更新
+
+基於 39729d3 的本機工作目錄，Unity 6000.6.0f1。先執行 `unity test --mode PlayMode --filter WaterfallLiftLoads`，修正前 FAIL，升降梯完成仍停留 Main_Room06。修正後 PASS，從梯口上車，進入 Main_Room08 並保留主線及錄影能力。
+
+- PASS · `unity test --mode EditMode` 39/39。
+- PASS · `unity test --mode PlayMode` 388/388，無跳過。原本通過的 350 項均通過，原 38 項失敗各有對應測試，其中 17 項更名。更新雙記憶、能力進度、選關與主線轉場、回溯取景、生成間隔及操作時機。岩層 alpha 基準採用 7d554ce 尖刺接地修訂後的三張遮罩。
+- 本機 XML 與前後對照表在 `Artifacts/QA/Waterfall-20261214/`，各次命令另以 `-o` 指定輸出。Unity 自動移除 EditorBuildSettings.asset 內重複的 path 與 guid，測後已復原原檔。
+- PASS · Unity WebGL 3C7EAC391DE331E2，0 errors、10 warnings。內建瀏覽器透過本機 HTTP 載入主選單與五區十五房選單，進入 2-2 Broken Bridges，按 Esc 暫停並返回主選單，再選取 2-3 The Grand Waterfall。未觀察到瀏覽器 console error。
+- NOT RUN · 瀏覽器內從 2-2 連續玩到 2-3、全程人工通關。升降梯轉場由 PlayMode 驗證。
+
 ## 2026-12-14 · Area 5 integration on `codex/area-5-and-art-handoffs`
 
 The PR branch starts from upstream `02af8b31`. It connects 4-3 to 5-1 through 5-3 and the summit ending. The shared settings panel now includes language alongside audio and keybindings. The cave and mansion retain their puzzle conditions plus the statue height check. The Area 2 and 3 preview entries and original materials remain intact. The rebuilt gallery includes 2,633 exhibits.

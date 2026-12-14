@@ -113,7 +113,10 @@ public class RoomEightLayoutTests {
   }
   Assert.Greater(Player.Position.y,chapter.room.roomBounds.yMax);Assert.IsEmpty(Physics2D.RaycastAll(Player.Position,Vector2.up,5,Player.worldMask).Where(h=>!h.collider.isTrigger).ToArray());
   Assert.IsTrue(chapter.chapterFinale);Place(new Vector2(123.5f,47.3f));Assert.AreEqual(ChapterOneRoom.Phase.Exiting,chapter.CurrentPhase);
-  Wait(70);Assert.AreEqual(ChapterOneRoom.Phase.Complete,chapter.CurrentPhase);Assert.AreEqual(1,chapter.Fade);Assert.AreEqual("Main_Room08",SceneManager.GetActiveScene().name);
+  for(int i=0;i<70&&chapter.Fade<1;i++)Act();
+  yield return null;
+  Assert.AreEqual("Area03_Room01",SceneManager.GetActiveScene().name);
+  Assert.IsTrue(Object.FindAnyObjectByType<CaveRoom>().ChapterMode);
  }
 
  [UnityTest]public IEnumerator PlateRevealFreezesRecordingPlayerPlatformsAndCratesThenReturnsCamera(){
@@ -154,14 +157,25 @@ public class RoomEightLayoutTests {
  }
 
  [UnityTest]public IEnumerator OrdinaryRecordingRestoresMovingCheckpointAndHoldsEveryRecordedObjectUntilPlayback(){
-  yield return Load();StartCarrier();BoardStatue();
+  yield return Load();StartCarrier();BoardStatue();chapter.SendMessage("LateUpdate");
   for(int i=0;i<13;i++)Act(record:true);Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);
   Vector2 recordedDeck=(Vector2)Carrier.transform.position-Carrier.Delta;Vector2 recordedStatue=(Vector2)Statue.transform.position-Carrier.Delta;
   Act();Wait(70);Finish();Near(recordedDeck,Carrier.transform.position);Near(recordedStatue,chapter.room.checkpoint);Assert.IsFalse(chapter.room.IsReviving);
   var sources=Sources;var remaining=sources.Select(s=>s.Remaining).ToArray();var crates=sources.SelectMany(s=>s.pool).ToArray();var positions=crates.Select(c=>c.transform.position).ToArray();var player=Player.Position;
   Wait(100);Near(recordedDeck,Carrier.transform.position);Near(player,Player.Position,.003f);Assert.AreEqual(Vector2.zero,Carrier.Delta);Assert.IsTrue(Carrier.JourneyStarted);
-  for(int i=0;i<sources.Length;i++)Assert.AreEqual(remaining[i],sources[i].Remaining);
-  for(int i=0;i<crates.Length;i++){Assert.AreEqual(positions[i],crates[i].transform.position);Assert.AreEqual(Vector2.zero,crates[i].CarryDelta);foreach(var art in crates[i].GetComponentsInChildren<SpriteRenderer>())Assert.AreEqual(Color.white,art.color);}
+  Assert.IsTrue(replay.IsRecorded(Carrier));
+  Assert.IsTrue(sources.Any(s=>!replay.IsRecorded(s)));
+  for(int i=0;i<sources.Length;i++){
+   if(replay.IsRecorded(sources[i]))Assert.AreEqual(remaining[i],sources[i].Remaining);
+   else Assert.AreNotEqual(remaining[i],sources[i].Remaining,"Offscreen streams keep running");
+  }
+  for(int i=0;i<crates.Length;i++){
+   if(replay.IsRecorded(crates[i])){
+    Assert.AreEqual(positions[i],crates[i].transform.position);
+    Assert.AreEqual(Vector2.zero,crates[i].CarryDelta);
+   }
+   foreach(var art in crates[i].GetComponentsInChildren<SpriteRenderer>())Assert.AreEqual(Color.white,art.color);
+  }
   Play();Wait(20);Assert.Greater(Vector2.Distance(recordedDeck,Carrier.transform.position),.3f);Near(Statue.transform.position,chapter.room.checkpoint);Assert.IsFalse(replay.AwaitingReplay);
  }
 

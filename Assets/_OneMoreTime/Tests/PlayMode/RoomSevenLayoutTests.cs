@@ -117,7 +117,10 @@ public class RoomSevenLayoutTests {
   Assert.AreEqual(2,source.pool.Count(p=>p.InTransit));
   Place(new Vector2(7.6f,42.6f));Place(new Vector2(source.activationPlate.transform.position.x,42.6f));
   Assert.AreEqual(2,source.pool.Count(p=>p.InTransit),"A second press inside the four-second cooldown does not launch.");
-  Place(new Vector2(7.6f,42.6f));Record(20);Finish();
+  Place(new Vector2(7.6f,42.6f));
+  RecordingView.Frame(replay,new Vector2(10,25),32);
+  Record(20);Finish();
+  Assert.IsTrue(replay.IsRecorded(source));Assert.IsTrue(replay.IsRecorded(source.pool[0]));
   float remaining=source.Remaining;Assert.Greater(remaining,0);
   var positions=source.pool.Select(p=>p.transform.position).ToArray();Wait(80);
   Assert.AreEqual(remaining,source.Remaining);Assert.IsTrue(replay.AwaitingReplay);

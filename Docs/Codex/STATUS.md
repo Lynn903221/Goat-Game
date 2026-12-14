@@ -1,3 +1,7 @@
+## 2026-12-14 · 瀑布 2-2 → 2-3 轉場與測試更新
+
+瀑布 2-2 的升降梯完成後，ChapterOneRoom 先用 GameStructure.Next 將 Main_Room07 對應至 Main_Room08，再檢查並載入同一個目標。保留場景原始設定。Unity 6000.6.0f1 完整 EditMode 39/39、PlayMode 388/388 PASS。WebGL 3C7EAC391DE331E2 已建置，瀏覽器選關驗證通過。
+
 ## 2026-12-14 · Area 5 integration on `codex/area-5-and-art-handoffs`
 
 The PR branch starts from upstream `02af8b31`. It connects 4-3 to 5-1 through 5-3 and the summit ending. The shared settings panel now includes language alongside audio and keybindings. The cave and mansion retain their puzzle conditions plus the statue height check. The Area 2 and 3 preview entries and original materials remain intact. The rebuilt gallery includes 2,633 exhibits.

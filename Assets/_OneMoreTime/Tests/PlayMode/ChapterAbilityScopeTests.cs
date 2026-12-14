@@ -15,7 +15,7 @@ public class ChapterAbilityScopeTests {
   EditorSceneManager.LoadSceneInPlayMode("Assets/_OneMoreTime/"+folder+"Main_Room"+number.ToString("00")+".unity",new LoadSceneParameters(LoadSceneMode.Single));
   yield return null;
  }
- [UnityTest] public IEnumerator CampaignReplayStartsAfterAcquisitionAndNoRoomRequiresTheFilter(){
+ [UnityTest] public IEnumerator EarlyRoomsUseBasicReplayAfterAcquisitionWithoutTheFilter(){
   MainGameProgress.StartOver();
   foreach(int number in new[]{4,6,7,8}){
    yield return Load(number);
@@ -38,21 +38,22 @@ public class ChapterAbilityScopeTests {
      Assert.Less(source.spawnPoint.position.x,source.water.left+2);
     }
    }
-   MainGameProgress.GrantReplayUpgrade();Assert.IsFalse(MainGameProgress.ReplayUpgradeUnlocked,"Campaign cannot grant a debug upgrade");
+   Assert.IsFalse(MainGameProgress.ReplayUpgradeUnlocked);
   }
  }
- [UnityTest] public IEnumerator DebugChapterRetainsItsFilterAndUpgradeButNewJourneyClearsThem(){
-  MainGameProgress.BeginDebug();yield return Load(8,fixture:true);
+ [UnityTest] public IEnumerator WaterfallPracticeKeepsBasicReplayAndNewJourneyClearsEquipment(){
+  GameStructure.OpenRoom(GameStructure.Slot("Main_Room08"));yield return null;
   var chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
-  Assert.IsTrue(chapter.DebugAbilities);Assert.IsTrue(chapter.FilterAvailable);Assert.IsTrue(chapter.TrySwitchEra());
-  Assert.IsTrue(chapter.replay.ReplayUpgradeUnlocked,"The debug finale supplies the advanced replay variant on entry");
-  yield return Load(8,fixture:true);
-  chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
-  Assert.IsTrue(chapter.replay.ReplayUpgradeUnlocked);
-  Assert.AreEqual(CameraModules.Shutter|CameraModules.Replay|CameraModules.AdvancedReplay|CameraModules.PastLens,CameraEquipment.For(chapter));
-  MainGameProgress.StartOver();yield return Load(8,fixture:true);
-  chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;
+  Assert.IsTrue(MainGameProgress.IsDebugMode);Assert.IsFalse(chapter.DebugAbilities);
+  Assert.IsFalse(chapter.FilterAvailable);Assert.IsFalse(chapter.TrySwitchEra());
+  Assert.IsFalse(chapter.replay.ReplayUpgradeUnlocked);
   Assert.AreEqual(CameraModules.Shutter|CameraModules.Replay,CameraEquipment.For(chapter));
+  GameStructure.OpenRoom(GameStructure.Slot("Area05_Room03"));yield return null;
+  chapter=Object.FindFirstObjectByType<ChapterOneRoom>();
+  Assert.IsTrue(chapter.replay.ReplayUpgradeUnlocked);Assert.IsTrue(chapter.FilterAvailable);
+  MainGameProgress.StartOver();
+  Assert.IsFalse(MainGameProgress.IsDebugMode);Assert.IsFalse(MainGameProgress.BasicReplayUnlocked);
+  Assert.IsFalse(MainGameProgress.ReplayUpgradeUnlocked);
  }
  [UnityTest] public IEnumerator CameraAssemblyTracksRealAcquisitionAndExcludesUnrelatedTools(){
   MainGameProgress.StartOver();yield return Load(2);

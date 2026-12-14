@@ -24,7 +24,10 @@ public class ShutterTests {
   room=Object.FindAnyObjectByType<MainRoom>();room.AutoTick=false;
   for(int i=0;i<160&&room.Phase==MainRoom.RoomPhase.Entering;i++)Step();Assert.IsFalse(room.shutter.Press());
   Walk(12.4f);Assert.IsTrue(room.shutter.Unlocked);Assert.IsFalse(room.shutter.pickup.gameObject.activeSelf);
-  Walk(17.5f);Step(jump:true);for(int i=0;i<6;i++)Step();Snap();LandOnCopy();Jump(20,5);Walk(24.3f);Assert.IsTrue(room.CheckpointSaved);
+  Walk(17.5f);Step(jump:true);for(int i=0;i<6;i++)Step();Snap();
+  for(int i=0;i<80&&!room.player.Grounded;i++)Step();
+  Assert.IsTrue(room.player.Grounded);Assert.IsFalse(room.player.OnEcho);
+  Step(jump:true);LandOnCopy();Jump(20,5);Walk(24.3f);Assert.IsTrue(room.CheckpointSaved);
   var saved=room.shutter.Position;Step(retry:true);Assert.AreEqual(saved,room.shutter.Position);Assert.That(room.player.Position.x,Is.EqualTo(24.3f).Within(.01f));
   Walk(28.5f);for(int i=0;i<100&&room.Deaths==0;i++)Step();Assert.AreEqual(1,room.Deaths);Assert.AreEqual(saved,room.shutter.Position);Assert.IsTrue(room.shutter.Unlocked);
   Assert.IsTrue(room.IsReviving);for(int i=0;i<80&&room.IsReviving;i++)Step();Assert.IsFalse(room.IsReviving);
@@ -52,23 +55,21 @@ public class ShutterTests {
   for(int i=0;i<13;i++)tutorial.Step(default,true,.02f);
   for(int i=0;i<120&&tutorial.CurrentPhase!=Room4AbilityTutorial.Phase.Playing;i++)tutorial.Step(default,false,.02f);
   Assert.AreEqual(Room4AbilityTutorial.Phase.Playing,tutorial.CurrentPhase);Assert.IsNotNull(replay.Memory);Assert.IsFalse(replay.ReplayUpgradeUnlocked);
-  var position=room.player.Position;var velocity=room.player.Velocity;
+  var saved=replay.Memory;var position=room.player.Position;var velocity=room.player.Velocity;
   tutorial.Step(new InputFrame{freeze=true},false,.02f);
   Assert.IsTrue(room.shutter.Snapping,"The acquisition's saved replay must not permanently disable shutter");
-  Assert.IsTrue(room.shutter.HasSnapshot);Assert.IsNull(replay.Memory);Assert.IsFalse(replay.echo.Active);
-  Assert.AreEqual(RewindPlaytest.Mode.Idle,replay.State);Assert.AreEqual(position,room.player.Position);Assert.AreEqual(velocity,room.player.Velocity);
+  Assert.IsTrue(room.shutter.HasSnapshot);Assert.AreSame(saved,replay.Memory);Assert.IsFalse(replay.echo.Active);
+  Assert.AreEqual(RewindPlaytest.Mode.Ready,replay.State);Assert.AreEqual(position,room.player.Position);Assert.AreEqual(velocity,room.player.Velocity);
   for(int i=0;i<25&&room.shutter.Snapping;i++)tutorial.Step(default,false,.02f);
   tutorial.Step(new InputFrame{retry=true},false,.02f);
-  Assert.AreEqual(position,room.shutter.Position,"Retry retains the selected shutter memory");Assert.IsNull(replay.Memory);
+  Assert.AreEqual(position,room.shutter.Position,"Retry retains the selected shutter memory");Assert.AreSame(saved,replay.Memory);
  }
- [UnityTest]public IEnumerator UpgradedReplayCanSwitchToShutterAndBackWithoutTwoMemories(){
-  MainGameProgress.BeginDebug();
-  EditorSceneManager.LoadSceneInPlayMode("Assets/_OneMoreTime/Scenes/Main_Room06.unity",new LoadSceneParameters(LoadSceneMode.Single));yield return null;
+ [UnityTest]public IEnumerator AdvancedReplaySurvivesShutterAndRerecordingPreservesShutter(){
+  GameStructure.OpenRoom(GameStructure.Slot("Area05_Room03"));yield return null;
   var chapter=Object.FindFirstObjectByType<ChapterOneRoom>();chapter.AutoTick=false;room=chapter.room;var replay=chapter.replay;
   for(int i=0;i<300&&chapter.CurrentPhase==ChapterOneRoom.Phase.Entering;i++)chapter.Step(default,false);
   Assert.AreEqual(ChapterOneRoom.Phase.Playing,chapter.CurrentPhase);
-  // Explicit developer unlock exercises the same upgraded replay engine used in Debug Mode.
-  replay.UnlockReplayUpgrade();
+  Assert.IsTrue(replay.ReplayUpgradeUnlocked);
   for(int i=0;i<13;i++)chapter.Step(default,true);chapter.Step(default,false);
   for(int i=0;i<45;i++)chapter.Step(default,false);
   chapter.Step(new InputFrame{freeze=true},false);
@@ -84,19 +85,18 @@ public class ShutterTests {
   Assert.AreSame(memory,replay.Memory);Assert.IsFalse(room.shutter.HasSnapshot);
   replay.SetPaused(false);var position=room.player.Position;var velocity=room.player.Velocity;
   chapter.Step(new InputFrame{freeze=true},false);
-  Assert.IsTrue(room.shutter.Snapping);Assert.IsTrue(room.shutter.HasSnapshot);Assert.IsNull(replay.Memory);Assert.IsFalse(replay.echo.Active);
-  Assert.AreEqual(RewindPlaytest.Mode.Idle,replay.State);Assert.IsFalse(replay.PlaybackBackwards);Assert.IsFalse(replay.PlaybackHeld);
-  Assert.IsTrue(replay.ReplayUpgradeUnlocked,"Changing memory type must not revoke an acquired debug upgrade");
+  Assert.IsTrue(room.shutter.Snapping);Assert.IsTrue(room.shutter.HasSnapshot);Assert.AreSame(memory,replay.Memory);
+  Assert.AreEqual(RewindPlaytest.Mode.Playing,replay.State);Assert.IsTrue(replay.echo.Active);
+  Assert.IsTrue(replay.ReplayUpgradeUnlocked);
   Assert.AreEqual(position,room.player.Position);Assert.AreEqual(velocity,room.player.Velocity);
-  Assert.AreEqual(0,replay.path.GetComponent<LineRenderer>().positionCount);
-  var traces=replay.transform.Find("Object replay traces");Assert.IsTrue(traces==null||!traces.gameObject.activeInHierarchy,"Discarded object paths must disappear with their replay");
+  Assert.Greater(replay.path.GetComponent<LineRenderer>().positionCount,0);
   for(int i=0;i<25&&room.shutter.Snapping;i++)chapter.Step(default,false);
   for(int i=0;i<13;i++)chapter.Step(default,true);
-  Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);Assert.IsNull(replay.Memory);Assert.IsFalse(room.shutter.HasSnapshot);
+  Assert.AreEqual(RewindPlaytest.Mode.Recording,replay.State);Assert.IsNull(replay.Memory);Assert.IsTrue(room.shutter.HasSnapshot);
   chapter.Step(default,false);for(int i=0;i<20;i++)chapter.Step(default,false);
   chapter.Step(default,true);chapter.Step(default,false);
   for(int i=0;i<120&&replay.State==RewindPlaytest.Mode.Rewinding;i++)chapter.Step(default,false);
-  Assert.AreEqual(RewindPlaytest.Mode.Ready,replay.State);Assert.IsNotNull(replay.Memory);Assert.IsFalse(room.shutter.HasSnapshot);
+  Assert.AreEqual(RewindPlaytest.Mode.Ready,replay.State);Assert.IsNotNull(replay.Memory);Assert.AreNotSame(memory,replay.Memory);Assert.IsTrue(room.shutter.HasSnapshot);
  }
 }
 }

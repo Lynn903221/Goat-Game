@@ -100,6 +100,7 @@ public class FloatingTimberTests {
 
  [UnityTest] public IEnumerator TimberFollowsForwardReverseHeldReplayAndKeepsItsColors() {
   yield return LoadWithTimber();
+  RecordingView.Frame(replay,source.spawnPoint.position);
   for (int i = 0; i < 50; i++) replay.Step(default, false);
   for (int i = 0; i < 13; i++) replay.Step(default, true);
   replay.Step(default, false);

@@ -55,7 +55,7 @@ public class RoomFiveLayoutTests {
    Assert.IsFalse(chapter.TrySwitchEra());
    Assert.IsFalse(replay.ReplayUpgradeUnlocked);
    Assert.IsEmpty(chapter.eraGroups);
-   Assert.AreEqual("Main_Room07",chapter.nextRoomScene);
+   Assert.AreEqual("Main_Room08",GameStructure.Next(chapter.nextRoomScene));
    var orange=chapter.GetComponentsInChildren<Transform>().Where(t=>t.name.EndsWith(" — background only")).ToArray();
    Assert.AreEqual(7,orange.Length);
    foreach(var span in orange) {
@@ -133,7 +133,8 @@ public class RoomFiveLayoutTests {
   Act(freeze:true);FinishShutterSnap();
   Assert.IsTrue(chapter.room.shutter.HasSnapshot);Assert.IsTrue(chapter.room.shutter.echo.Pose.grounded);
 
-  // Use the grass island's right edge to catch the shuttle as it moves away.
+  // Jump on the return trip, once the frozen goat has held the plate for three seconds.
+  Step(150);
   for(int i=0;i<30&&player.Position.x<25.1f;i++)Act(1);
   Assert.IsTrue(player.Grounded,"The takeoff must still be on the grass island");
   Act(1,jump:true);Assert.Greater(player.Velocity.y,0);
@@ -161,9 +162,9 @@ public class RoomFiveLayoutTests {
   Assert.AreEqual(0,MainGameProgress.DeathCount,"The route must finish without a hidden death or respawn");
  }
 
- [UnityTest] public IEnumerator CratesTravelAtTwoPointFiveUnitsPerSecondAndSpawnTenSecondsApart() {
+ [UnityTest] public IEnumerator CratesTravelAtTwoPointFiveUnitsPerSecondAndSpawnFiveSecondsApart() {
   yield return Load();
-  var source=Source();Assert.AreEqual(10,source.spawnInterval);Assert.AreEqual(2.5f,source.water.velocity);
+  var source=Source();Assert.AreEqual(5,source.spawnInterval);Assert.AreEqual(2.5f,source.water.velocity);
   Assert.AreEqual(2.5f,source.initialHorizontalVelocity);
   Assert.That(source.spawnPoint.position.x,Is.EqualTo(33.5f).Within(.01f));
   var first=FirstCrate();float start=first.transform.position.x;
@@ -171,7 +172,7 @@ public class RoomFiveLayoutTests {
   Step(50);Assert.That(first.transform.position.x-start,Is.EqualTo(2.5f).Within(.01f));
   Assert.AreEqual(1,source.ActiveCount);
   int ticks=50;
-  while(source.ActiveCount==1&&ticks<505){Step(1);ticks++;}
+  while(source.ActiveCount==1&&ticks<255){Step(1);ticks++;}
   Assert.AreEqual(2,source.ActiveCount,"The second crate should appear before the first reaches the whirlpool");
   Assert.That(ticks*RewindPlaytest.StepSeconds,Is.EqualTo(remaining).Within(.041f));
   var second=source.pool.Single(c=>c.gameObject.activeSelf&&c!=first);
@@ -204,19 +205,19 @@ public class RoomFiveLayoutTests {
   var hits=Physics2D.RaycastAll(room.player.Position,Vector2.up,5,room.player.worldMask);
   Assert.IsEmpty(hits.Where(h=>!h.collider.isTrigger).ToArray(),"The camera boundary must not stop the goat's head");
  }
- [UnityTest] public IEnumerator BridgeExitLiftAscendsIntoRoomSeven() {
-  yield return Load();var lift=chapter.room.lift;
+ [UnityTest] public IEnumerator WaterfallLiftLoadsThirdRoomAndPreservesReplay() {
+  yield return Load();Assert.IsTrue(MainGameProgress.BasicReplayUnlocked);var lift=chapter.room.lift;
   Assert.IsNotNull(lift);Assert.IsFalse(lift.arrival);Assert.IsTrue(lift.automaticGate);Assert.IsNull(lift.plate);
-  Assert.AreEqual(new Vector2(88,9),lift.dock);Assert.AreEqual("Main_Room07",chapter.nextRoomScene);
+  Assert.AreEqual(new Vector2(88,9),lift.dock);Assert.AreEqual("Main_Room08",GameStructure.Next(chapter.nextRoomScene));
   replay.player.ResetAt(lift.dock+Vector2.up*.01f);Physics2D.SyncTransforms();Step(3);
   Assert.AreEqual(ChapterOneRoom.Phase.Exiting,chapter.CurrentPhase);Assert.IsTrue(lift.Riding);
   float y=replay.player.Position.y;Step(50);
   Assert.Greater(replay.player.Position.y,y+3.8f);Assert.Greater(chapter.Fade,0);
   for(int i=0;i<150&&chapter!=null&&chapter.CurrentPhase==ChapterOneRoom.Phase.Exiting;i++)Act();
   yield return null;
-  Assert.AreEqual("Main_Room07",SceneManager.GetActiveScene().name);
+  Assert.AreEqual("Main_Room08",SceneManager.GetActiveScene().name);
   var next=Object.FindFirstObjectByType<ChapterOneRoom>();Assert.IsNotNull(next);next.AutoTick=false;
-  Assert.AreEqual(7,next.roomNumber);Assert.IsTrue(MainGameProgress.BasicReplayUnlocked);
+  Assert.AreEqual(8,next.roomNumber);Assert.IsTrue(MainGameProgress.IsMainJourney);Assert.IsTrue(MainGameProgress.BasicReplayUnlocked);
  }
 
 }
